@@ -1,18 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Inter_Tight, JetBrains_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { profile } from "@/lib/content/profile";
 import { MotionProvider } from "@/components/motion/motion-provider";
-import { SmoothScroll } from "@/components/motion/smooth-scroll";
-import { Cursor } from "@/components/motion/cursor";
+// Disabled for speed: Lenis smooth scroll, custom cursor (native CSS smooth scrolling is used instead — see globals.css).
+// import { SmoothScroll } from "@/components/motion/smooth-scroll";
+// import { LazyCursor } from "@/components/motion/cursor-lazy";
 import { MochiProvider } from "@/components/mochi/mochi-provider";
-import { MochiCompanion } from "@/components/mochi/mochi-companion";
+// import { MochiCompanion } from "@/components/mochi/mochi-companion";
 import { Nav } from "@/components/sections/nav";
 
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-// Variable font: covers the light accent words (≈300) and the extra-bold caps (800).
-const display = Inter_Tight({ subsets: ["latin"], variable: "--font-display", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
+// Fonts trimmed for speed: Inter Tight was dropped — display text now uses Inter (variable, 300–800),
+// mapped via --font-display in globals.css. Mono is only for small labels, so it is not preloaded.
+// const display = Inter_Tight({ subsets: ["latin"], variable: "--font-display", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap", preload: false });
 
 const title = `${profile.name} — ${profile.focus}`;
 const description =
@@ -54,7 +56,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${sans.variable} ${display.variable} ${mono.variable}`}>
+    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${sans.variable} ${mono.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -64,12 +66,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <MochiProvider>
             <Nav />
             <main id="main">{children}</main>
-            <MochiCompanion />
-            <Cursor />
-            <SmoothScroll />
+            {/* Mochi disabled — uncomment (and the import above) to bring back the floating companion + chat. */}
+            {/* <MochiCompanion /> */}
+            {/* <LazyCursor /> */}
+            {/* <SmoothScroll /> */}
           </MochiProvider>
         </MotionProvider>
-        <div className="grain" aria-hidden />
+        {/* Grain texture disabled for speed — uncomment to bring it back. */}
+        {/* <div className="grain" aria-hidden /> */}
       </body>
     </html>
   );

@@ -68,7 +68,7 @@ export function TextLink({ href, children, className = "", color = "violet" }: B
 
 export function Tag({ children, color = "violet" }: { children: ReactNode; color?: Accent }) {
   return (
-    <span className={`inline-flex h-7 items-center rounded-full border px-3 font-mono text-[11.5px] uppercase tracking-[0.04em] ${accentBorder[color]} ${accentSoft[color]} ${accentText[color]}`}>
+    <span className={`inline-flex h-7 items-center rounded-full border px-3 font-mono text-[12px] uppercase tracking-[0.04em] ${accentBorder[color]} ${accentSoft[color]} ${accentText[color]}`}>
       {children}
     </span>
   );
@@ -100,7 +100,7 @@ export function RingBadge({ text, className = "", size = 132 }: { text: string; 
         <defs>
           <path id={`ring-${size}`} d={`M${c - r} ${c} a${r} ${r} 0 1 1 ${2 * r} 0 a${r} ${r} 0 1 1 ${-2 * r} 0`} />
         </defs>
-        <text className="fill-fg font-mono text-[9.5px] uppercase" letterSpacing="3">
+        <text className="fill-fg font-mono text-[12px] uppercase" letterSpacing="3">
           <textPath href={`#ring-${size}`}>{text}</textPath>
         </text>
       </svg>

@@ -34,7 +34,7 @@ export function Toc({ items }: { items: { id: string; label: string }[] }) {
           <li key={it.id}>
             <a href={`#${it.id}`} className={`flex items-center gap-3 text-[14px] transition-colors ${active === it.id ? "text-fg" : "text-muted hover:text-fg"}`}>
               <span className={`h-px transition-all ${active === it.id ? "w-5 bg-pink" : "w-0"}`} />
-              <span className={`font-mono text-[10px] ${active === it.id ? "text-pink" : "text-subtle"}`}>{String(i + 1).padStart(2, "0")}</span>
+              <span className={`font-mono text-[12px] ${active === it.id ? "text-pink" : "text-subtle"}`}>{String(i + 1).padStart(2, "0")}</span>
               {it.label}
             </a>
           </li>

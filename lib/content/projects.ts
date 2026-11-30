@@ -328,10 +328,10 @@ export const projects: Project[] = [
 ];
 
 export const archive = [
-  { year: "2025", name: "Anomaly Detection in Road Accidents", category: "Research · ENASE", color: "lavender" as Accent, built: "Python · YOLOv8 · OpenCV · PaddleOCR", link: "Paper" },
-  { year: "2024", name: "Job Portal Application", category: "Full-stack", color: "aqua" as Accent, built: "Spring Boot · Angular · MySQL", link: "GitHub" },
-  { year: "2024", name: "Sensitive Data Detection Tool", category: "Security", color: "magenta" as Accent, built: "Flask · SQLAlchemy · Docker", link: "GitHub" },
-  { year: "2026", name: "This portfolio (and Mochi)", category: "Open source", color: "pink" as Accent, built: "Next.js · Framer Motion · GSAP", link: "Source" },
+  { year: "2025", name: "Anomaly Detection in Road Accidents", category: "Research · ENASE", color: "lavender" as Accent, built: "Python · YOLOv8 · OpenCV · PaddleOCR", link: "Paper", href: undefined as string | undefined }, // TODO: add the ENASE paper DOI / link
+  { year: "2024", name: "Job Portal Application", category: "Full-stack", color: "aqua" as Accent, built: "Spring Boot · Angular · MySQL", link: "GitHub", href: undefined }, // TODO: add repo URL
+  { year: "2024", name: "Sensitive Data Detection Tool", category: "Security", color: "magenta" as Accent, built: "Flask · SQLAlchemy · Docker", link: "GitHub", href: undefined }, // TODO: add repo URL
+  { year: "2026", name: "This portfolio (and Mochi)", category: "Open source", color: "pink" as Accent, built: "Next.js · Framer Motion · GSAP", link: "Source", href: "https://github.com/urjamodi24/portfolio-26" },
 ];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

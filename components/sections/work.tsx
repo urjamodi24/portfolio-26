@@ -114,7 +114,14 @@ export function Work() {
                 <span className={`inline-flex rounded-full border px-3 py-1 text-[12.5px] font-semibold ${accentBorder[a.color]} ${accentSoft[a.color]} ${accentText[a.color]}`}>{a.category}</span>
               </span>
               <span className="label col-start-2 md:col-start-auto">{a.built}</span>
-              <span className="col-start-2 text-[14px] font-semibold group-hover:text-pink md:col-start-auto md:text-right">{a.link} →</span>
+              {a.href ? (
+                <a href={a.href} target="_blank" rel="noreferrer" className="col-start-2 text-[14px] font-semibold underline-offset-4 hover:text-pink hover:underline md:col-start-auto md:text-right">
+                  {a.link} ↗<span className="sr-only"> — {a.name} (opens in a new tab)</span>
+                </a>
+              ) : (
+                // No URL yet: don't pretend to be a link.
+                <span className="col-start-2 text-[14px] text-subtle md:col-start-auto md:text-right">{a.link} · soon</span>
+              )}
             </div>
           ))}
         </div>

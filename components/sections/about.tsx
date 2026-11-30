@@ -1,5 +1,5 @@
 import { MochiSection } from "@/components/mochi/mochi-provider";
-import { Reveal, ScrubWords } from "@/components/motion/primitives";
+import { Reveal } from "@/components/motion/primitives";
 import { SectionHeader } from "@/components/ui";
 import { accentBg, accentText, profile, story, type Accent } from "@/lib/content/profile";
 
@@ -9,18 +9,19 @@ export function About() {
       <SectionHeader n="01" label="About — the story so far" right="2021 → now" />
       <h2 id="about-title" className="sr-only">About Urja</h2>
 
-      <ScrubWords
-        className="mt-14 max-w-[1240px] text-[clamp(34px,5.2vw,74px)] leading-[1.08] tracking-[-0.02em]"
-        parts={story.statement.map((p) => ({
-          text: p.text,
-          className: p.kind === "serif" ? "serif-it" : `caps text-[0.82em] ${p.accent ? "text-pink" : ""}`,
-        }))}
-      />
+      {/* Plain server-rendered text; `.scroll-lit` is a single CSS scroll-driven fade (no per-word JS). */}
+      <p className="scroll-lit mt-14 max-w-[1240px] text-[clamp(34px,5.2vw,74px)] leading-[1.08] tracking-[-0.02em]">
+        {story.statement.map((p, i) => (
+          <span key={i} className={p.kind === "serif" ? "serif-it" : `caps text-[0.82em] ${p.accent ? "text-pink" : ""}`}>
+            {p.text}
+          </span>
+        ))}
+      </p>
 
       <div className="mt-20 grid gap-12 lg:grid-cols-12">
         <Reveal className="lg:col-span-4">
           <aside className="card relative overflow-hidden p-7 md:p-8" aria-label="At a glance">
-            <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-pink/15 blur-3xl" />
+            <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 bg-[radial-gradient(closest-side,rgb(var(--pink)/0.15),transparent)]" />
             <span className="hero-pill absolute inset-x-0 top-0 h-1.5" aria-hidden />
             <div className="relative flex items-center gap-4">
               <span className="hero-pill grid h-14 w-14 shrink-0 place-items-center rounded-2xl font-mono text-[18px] font-semibold text-white">UM</span>

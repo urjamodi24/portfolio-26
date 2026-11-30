@@ -72,10 +72,12 @@ export function Nav() {
               <span className="h-1.5 w-1.5 rounded-full bg-aqua" />
               {profile.available}
             </span>
+            {/* Mochi disabled — uncomment to bring back the "Ask Mochi" button.
             <button type="button" onClick={askMochi} className="hidden items-center gap-2 rounded-full border border-cyan/50 bg-cyan/10 px-4 py-1.5 text-[13px] font-bold text-fg transition-colors hover:bg-cyan/20 md:flex">
               <span className="h-2 w-2 rounded-full bg-cyan" />
               Ask Mochi
             </button>
+            */}
             <ThemeToggle />
             <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open} aria-controls="mobile-menu" className="grid h-10 w-12 place-items-center rounded-full border border-line2 lg:hidden">
               <span className="block h-[1.5px] w-4 bg-fg shadow-[0_5px_0_rgb(var(--fg))]" />
@@ -145,6 +147,7 @@ export function Nav() {
                 </m.li>
               ))}
             </ul>
+            {/* Mochi disabled — uncomment to bring back "Ask Mochi anything" in the mobile menu.
             <button
               type="button"
               onClick={() => {
@@ -155,6 +158,7 @@ export function Nav() {
             >
               <MochiSvg mood="happy" shadow={false} className="h-8 w-8" aria-hidden /> Ask Mochi anything
             </button>
+            */}
           </m.div>
         )}
       </AnimatePresence>

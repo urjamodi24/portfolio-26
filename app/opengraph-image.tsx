@@ -3,8 +3,6 @@ import { ImageResponse } from "next/og";
 export const alt = "Urja Modi — Software Engineer, full-stack & frontend.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-// Note: next@14.2 + @vercel/og cannot render this locally on Windows (font path bug);
-// it renders fine on Linux hosts such as Netlify/Vercel.
 export const runtime = "edge";
 
 export default function OgImage() {
@@ -18,7 +16,9 @@ export default function OgImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: "radial-gradient(circle at 85% 15%, rgba(255,46,136,0.35), transparent 50%), radial-gradient(circle at 10% 100%, rgba(139,61,255,0.35), transparent 50%), #0E0D10",
+          // Satori rejects a plain colour inside a multi-layer `background`, so colour and gradients are separate.
+          backgroundColor: "#0E0D10",
+          backgroundImage: "radial-gradient(circle at 85% 15%, rgba(255,46,136,0.35), transparent 50%), radial-gradient(circle at 10% 100%, rgba(139,61,255,0.35), transparent 50%)",
           color: "#F7F1EA",
           fontFamily: "sans-serif",
         }}

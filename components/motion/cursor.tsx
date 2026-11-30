@@ -79,7 +79,7 @@ export function Cursor() {
     <div aria-hidden className="pointer-events-none fixed inset-0 z-[70]">
       <div ref={ring} className="absolute left-0 top-0 will-change-transform">
         <div className={`grid place-items-center rounded-full border transition-[width,height,margin,background-color] duration-300 ease-out-quint ${ringClass}`}>
-          {variant === "media" && <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-bg">{label || "View"}</span>}
+          {variant === "media" && <span className="font-mono text-[12px] font-semibold uppercase tracking-wider text-bg">{label || "View"}</span>}
         </div>
       </div>
       <div ref={dot} className="absolute left-0 top-0 will-change-transform">

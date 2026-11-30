@@ -4,6 +4,10 @@
 
 /* ------------------------------------------------------------------ tokens
    Values are RGB triplets so Tailwind can apply alpha: bg-pink/10 */
+:root {
+  /* Display text uses Inter (Inter Tight was dropped to save a font download). */
+  --font-display: var(--font-sans);
+}
 :root,
 [data-theme="dark"] {
   --bg: 14 13 16;
@@ -113,6 +117,12 @@
   .grid > * {
     min-width: 0;
   }
+  /* Native smooth anchor scrolling (replaces Lenis — no JS). Reduced motion turns it off below. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
   html.lenis,
   html.lenis body {
     height: auto;
@@ -203,10 +213,52 @@
   z-index: 60;
   opacity: var(--grain-opacity);
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  mix-blend-mode: overlay;
+  /* No mix-blend-mode: blending a full-screen fixed layer forces the whole page to
+     re-composite on every scroll frame. A plain low-opacity texture costs ~nothing. */
+  contain: strict;
 }
-[data-theme="light"] .grain {
-  mix-blend-mode: multiply;
+/* Phones: skip the texture entirely — invisible at that size, and GPU memory is tight. */
+@media (max-width: 767px) {
+  .grain {
+    display: none;
+  }
+}
+
+/* ------------------------------------------------------------------ hero entrance (CSS only)
+   Text is painted on the first frame; only a short transform animates, so LCP never
+   waits for hydration. Under reduced motion nothing moves. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-rise {
+    animation: hero-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .hero-in {
+    animation: hero-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+@keyframes hero-rise {
+  from { transform: translateY(35%); }
+  to { transform: none; }
+}
+@keyframes hero-in {
+  from { transform: translateY(12px); }
+  to { transform: none; }
+}
+
+/* ------------------------------------------------------------------ scroll-lit statement (About)
+   One scroll-driven CSS animation on the whole paragraph instead of a JS listener per word.
+   Browsers without scroll timelines just show the text at full strength. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scroll-lit {
+      animation: scroll-lit linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 45%;
+    }
+  }
+}
+@keyframes scroll-lit {
+  from { opacity: 0.45; }
+  to { opacity: 1; }
 }
 
 /* hero code pill: slowly drifting accent gradient */

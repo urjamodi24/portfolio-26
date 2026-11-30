@@ -4,8 +4,11 @@ import { AnimatePresence, m, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { MochiSvg } from "./mochi-svg";
 import { useMochi } from "./mochi-provider";
-import { MochiChat } from "./mochi-chat";
+import dynamic from "next/dynamic";
 import type { Visitor } from "@/lib/mochi/knowledge";
+
+// The chat panel (and its API client code) is only downloaded when someone opens it.
+const MochiChat = dynamic(() => import("./mochi-chat").then((mod) => mod.MochiChat), { ssr: false });
 
 const VISITORS: { id: Visitor; label: string }[] = [
   { id: "recruiter", label: "Recruiter" },

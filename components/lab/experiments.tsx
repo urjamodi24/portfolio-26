@@ -142,7 +142,7 @@ export function PromptToUI() {
           <span className="h-12 w-44 animate-pulse rounded-full bg-line" />
         )}
       </div>
-      <code className="block rounded-xl bg-surface px-4 py-3 font-mono text-[11.5px] text-muted">
+      <code className="block rounded-xl bg-surface px-4 py-3 font-mono text-[12px] text-muted">
         &lt;<span className="text-violet">Button</span> variant=<span className="text-pink">&quot;{p.variant}&quot;</span>&gt;{p.label}&lt;/<span className="text-violet">Button</span>&gt;
       </code>
     </div>
@@ -212,11 +212,11 @@ export function TokenStream() {
     <div className="flex h-full min-h-[260px] flex-col justify-center gap-3.5 rounded-[20px] bg-deep p-6" aria-label="Tokens streaming with their probabilities">
       {TOKENS.map(([w, p], i) => (
         <div key={w} className={`grid grid-cols-[110px_1fr_40px] items-center gap-3 transition-opacity duration-300 ${i < n ? "opacity-100" : "opacity-15"}`}>
-          <span className={`font-mono text-[11px] uppercase ${p > 0.5 ? "text-fg" : "text-cyan"}`}>{w}</span>
+          <span className={`font-mono text-[12px] uppercase ${p > 0.5 ? "text-fg" : "text-cyan"}`}>{w}</span>
           <span className="h-2 overflow-hidden rounded-full bg-line">
             <span className="block h-full rounded-full bg-cyan transition-[width] duration-500" style={{ width: i < n ? `${p * 100}%` : "0%", opacity: 0.35 + p * 0.65 }} />
           </span>
-          <span className="text-right font-mono text-[10px] text-subtle">{p.toFixed(2)}</span>
+          <span className="text-right font-mono text-[12px] text-subtle">{p.toFixed(2)}</span>
         </div>
       ))}
     </div>
@@ -269,7 +269,7 @@ export function SpringLab() {
         <label key={label as string} className="grid grid-cols-[86px_1fr_36px] items-center gap-3">
           <span className="label">{label as string}</span>
           <input type="range" min={min as number} max={max as number} value={val as number} onChange={(e) => (set as (n: number) => void)(+e.target.value)} className="accent-[rgb(var(--pink))]" />
-          <span className="text-right font-mono text-[11px]">{val as number}</span>
+          <span className="text-right font-mono text-[12px]">{val as number}</span>
         </label>
       ))}
     </div>

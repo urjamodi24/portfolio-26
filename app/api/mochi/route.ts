@@ -1,3 +1,13 @@
+/*
+ * Mochi is disabled (the companion + chat are commented out in app/layout.tsx and nav.tsx).
+ * The whole API route is commented out so it cannot be called or cost anything.
+ * To bring Mochi back: remove this comment wrapper, and before going live
+ *   1. switch the model to "claude-haiku-5-5" (cheaper and faster for an FAQ bot), and
+ *   2. replace the in-memory rate limit with a shared store (Upstash / Netlify Blobs),
+ *      since memory resets on every serverless cold start.
+ */
+
+/*
 import Anthropic from "@anthropic-ai/sdk";
 import { MOCHI_PERSONA, buildKnowledge, type Visitor } from "@/lib/mochi/knowledge";
 import { offlineAnswer } from "@/lib/mochi/offline";
@@ -114,3 +124,7 @@ export async function POST(req: Request) {
 
   return new Response(stream, { headers: { ...headers, "X-Mochi-Mode": "claude" } });
 }
+*/
+
+// No handlers exported: /api/mochi now answers 405 Method Not Allowed.
+export {};

@@ -11,7 +11,9 @@ export function HeroField() {
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Touch devices have no pointer to follow: draw one static frame instead of a 60fps loop.
+    const reduce =
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches || !window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     const GAP = 24;
     let w = 0;
     let h = 0;
@@ -96,13 +98,18 @@ export function HeroField() {
       resize();
       if (!visible || reduce) draw();
     };
-    resize();
-    draw();
-    io.observe(canvas);
+    // Start after first paint, when the browser is idle, so the canvas never delays LCP.
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 300));
+    const idle = ric(() => {
+      resize();
+      draw();
+      io.observe(canvas);
+    });
     mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-accent"] });
     window.addEventListener("resize", onResize);
     if (!reduce) window.addEventListener("pointermove", onMove, { passive: true });
     return () => {
+      (window.cancelIdleCallback ?? window.clearTimeout)(idle as number);
       cancelAnimationFrame(raf);
       io.disconnect();
       mo.disconnect();

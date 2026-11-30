@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const SRC = "/urja-modi-resume.html";
+const PDF = "/Urja-Modi-Resume.pdf";
 const COLLAPSED = 760; // px shown before "Show full résumé"
 
 /**
@@ -48,7 +49,6 @@ export function ResumeEmbed() {
     };
   }, [measure, onLoad]);
 
-  const print = () => frame.current?.contentWindow?.print();
   const shown = expanded ? height : Math.min(height, COLLAPSED);
 
   return (
@@ -72,13 +72,14 @@ export function ResumeEmbed() {
           >
             Open full page ↗
           </a>
-          <button
-            type="button"
-            onClick={print}
+          {/* Real file download — works on phones, unlike window.print(). Regenerate the PDF whenever the HTML résumé changes. */}
+          <a
+            href={PDF}
+            download="Urja-Modi-Resume.pdf"
             className="inline-flex min-h-[44px] items-center rounded-full bg-pink px-5 text-[14px] font-bold text-bg transition-colors hover:bg-neon"
           >
             Download PDF
-          </button>
+          </a>
         </div>
       </div>
 
@@ -87,6 +88,7 @@ export function ResumeEmbed() {
           <iframe
             ref={frame}
             src={SRC}
+            loading="lazy"
             title="Urja Modi — résumé"
             onLoad={onLoad}
             scrolling="no"

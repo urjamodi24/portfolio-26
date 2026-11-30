@@ -45,7 +45,7 @@ export function Experience() {
               </div>
 
               <article className={`card relative overflow-hidden p-6 md:p-8 ${e.current ? "border-line2" : "opacity-80"}`}>
-                {e.current && <div aria-hidden className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-pink/10 blur-3xl" />}
+                {e.current && <div aria-hidden className="pointer-events-none absolute -left-28 -top-28 h-96 w-96 bg-[radial-gradient(closest-side,rgb(var(--pink)/0.1),transparent)]" />}
                 <div className="relative flex flex-wrap items-start gap-4">
                   <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-[24px] font-extrabold text-bg ${accentBg[e.color]}`}>{e.logo}</span>
                   <div className="min-w-0 flex-1">

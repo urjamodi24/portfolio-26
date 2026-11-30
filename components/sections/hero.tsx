@@ -1,21 +1,42 @@
-"use client";
-
-import { m } from "framer-motion";
 import { HeroField } from "./hero-field";
 import { MochiSection } from "@/components/mochi/mochi-provider";
-import { MaskLines } from "@/components/motion/primitives";
 import { ButtonPrimary, ButtonSecondary, RingBadge, TextLink } from "@/components/ui";
 import { LocalTime } from "@/components/ui/client";
 import { profile } from "@/lib/content/profile";
 
+/**
+ * Server component. Everything here is in the HTML and painted on the first frame;
+ * entrance motion is CSS-only (`.hero-rise` / `.hero-in` in globals.css) and never hides text,
+ * so LCP doesn't wait for JavaScript. Client islands: HeroField (canvas), LocalTime, MochiSection.
+ */
 export function Hero() {
+  const lines = [
+    <span key="1" className="flex items-center gap-[2vw]">
+      <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">I craft</span>
+      {/* Code mark pill — animated gradient, no photo needed */}
+      <span className="hero-pill relative inline-grid h-[clamp(34px,7.2vw,104px)] w-[clamp(80px,18.7vw,270px)] place-items-center overflow-hidden rounded-full ring-1 ring-fg/15">
+        <span className="font-mono text-[clamp(16px,3.6vw,52px)] font-semibold leading-none tracking-[-0.04em] text-white">&lt;/&gt;</span>
+      </span>
+    </span>,
+    <span key="2" className="relative block">
+      <span className="caps block text-[clamp(30px,9.15vw,132px)]">Products</span>
+    </span>,
+    <span key="3" className="flex items-baseline gap-[2.2vw]">
+      <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">that</span>
+      <span className="caps whitespace-nowrap text-[clamp(30px,9.15vw,132px)] text-pink">
+        Think<span className="ml-1 inline-block h-[0.18em] w-[0.18em] rounded-full bg-cyan align-baseline" />
+      </span>
+    </span>,
+  ];
+
   return (
     <MochiSection id="hero" className="relative flex min-h-[100svh] flex-col overflow-hidden pt-[92px]">
-      {/* Fades out at the bottom so the hero blends into the next section (no hard seam). */}
+      {/* Fades out at the bottom so the hero blends into the next section (no hard seam).
+          Soft glows are radial gradients, not `filter: blur()` — same look, nearly free to paint. */}
       <div aria-hidden className="pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_bottom,black_65%,transparent)]">
-        <div className="absolute -right-[10%] -top-[10%] h-[620px] w-[620px] rounded-full bg-pink/20 blur-[120px]" />
-        <div className="absolute -bottom-[25%] -left-[10%] h-[640px] w-[640px] rounded-full bg-purple/20 blur-[130px]" />
-        <div className="absolute -bottom-[10%] right-[5%] h-[300px] w-[300px] rounded-full bg-cyan/10 blur-[110px]" />
+        <div className="absolute -right-[22%] -top-[25%] h-[860px] w-[860px] bg-[radial-gradient(closest-side,rgb(var(--pink)/0.2),transparent)]" />
+        <div className="absolute -bottom-[40%] -left-[22%] h-[900px] w-[900px] bg-[radial-gradient(closest-side,rgb(var(--purple)/0.2),transparent)]" />
+        <div className="absolute -bottom-[22%] right-[0%] h-[520px] w-[520px] bg-[radial-gradient(closest-side,rgb(var(--cyan)/0.1),transparent)]" />
         <HeroField />
       </div>
 
@@ -31,43 +52,28 @@ export function Hero() {
 
         <h1 className="relative mt-8 flex-1 md:mt-10" aria-label="I craft products that think.">
           <span aria-hidden className="block">
-            <MaskLines onLoad delay={0.15} stagger={0.12}>
-              {[
-                <span key="1" className="flex items-center gap-[2vw]">
-                  <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">I craft</span>
-                  {/* Code mark pill — animated gradient, no photo needed */}
-                  <span className="hero-pill relative inline-grid h-[clamp(34px,7.2vw,104px)] w-[clamp(80px,18.7vw,270px)] place-items-center overflow-hidden rounded-full ring-1 ring-fg/15">
-                    <span className="font-mono text-[clamp(16px,3.6vw,52px)] font-semibold leading-none tracking-[-0.04em] text-white">
-                      &lt;/&gt;
-                    </span>
-                  </span>
-                </span>,
-                <span key="2" className="relative block">
-                  <span className="caps block text-[clamp(30px,9.15vw,132px)]">Products</span>
-                </span>,
-                <span key="3" className="flex items-baseline gap-[2.2vw]">
-                  <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">that</span>
-                  <span className="caps whitespace-nowrap text-[clamp(30px,9.15vw,132px)] text-pink">
-                    Think<span className="ml-1 inline-block h-[0.18em] w-[0.18em] rounded-full bg-cyan align-baseline" />
-                  </span>
-                </span>,
-              ]}
-            </MaskLines>
+            {lines.map((line, i) => (
+              <span key={i} className="block overflow-hidden">
+                <span className="hero-rise block [&>*]:pb-[0.14em]" style={{ animationDelay: `${i * 80}ms` }}>
+                  {line}
+                </span>
+              </span>
+            ))}
           </span>
           <RingBadge text={`${profile.available} ✦ ${profile.available} ✦ `} className="absolute bottom-[4%] right-[4%] hidden xl:block" size={140} />
         </h1>
 
         <div className="mt-10 grid gap-8 pb-8 md:grid-cols-12 md:items-center">
-          <m.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.8, duration: 0.8 }} className="max-w-[440px] text-[17px] leading-relaxed text-muted md:col-span-4">
+          <p className="hero-in max-w-[440px] text-[17px] leading-relaxed text-muted md:col-span-4">
             <span className="font-semibold text-fg">I&apos;m Urja — a software engineer in Bengaluru.</span> I build full-stack web products: React, Next.js and
             TypeScript on the front, Spring Boot and REST APIs behind them.
-          </m.p>
-          <m.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.95, duration: 0.8 }} className="flex flex-wrap items-center gap-3 md:col-span-5">
+          </p>
+          <div className="hero-in flex flex-wrap items-center gap-3 md:col-span-5" style={{ animationDelay: "60ms" }}>
             <ButtonPrimary href="/#work">View projects</ButtonPrimary>
             <ButtonSecondary href={profile.resumeUrl}>Résumé</ButtonSecondary>
             <TextLink href="/#contact" className="ml-2">Contact</TextLink>
-          </m.div>
-          <m.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1, duration: 0.8 }} className="space-y-3 md:col-span-3">
+          </div>
+          <div className="hero-in space-y-3 md:col-span-3" style={{ animationDelay: "120ms" }}>
             <div>
               <p className="label">Now</p>
               <p className="serif-it text-[19px]">{profile.now}</p>
@@ -76,7 +82,7 @@ export function Hero() {
               <p className="label">Exploring</p>
               <p className="serif-it text-[19px]">{profile.exploring}</p>
             </div>
-          </m.div>
+          </div>
         </div>
 
         <div className="flex items-center justify-between border-t border-line py-6">

@@ -1,6 +1,6 @@
 "use client";
 
-import { m, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "framer-motion";
+import { m, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
 import { useRef, type ReactNode } from "react";
 import { EASE_OUT_EXPO } from "./motion-provider";
 
@@ -116,27 +116,3 @@ export function Parallax({ children, className, amount = 8 }: { children: ReactN
   );
 }
 
-/** Words light up as the block scrolls through the viewport (scrubbed, not timed). */
-export function ScrubWords({ parts, className }: { parts: { text: string; className?: string }[]; className?: string }) {
-  const ref = useRef<HTMLParagraphElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.45"] });
-  const words = parts.flatMap((p, pi) => p.text.split(/(?<=\s)/).map((w) => ({ w, className: p.className, pi })));
-  return (
-    <p ref={ref} className={className}>
-      {words.map((word, i) => (
-        <Word key={i} progress={scrollYProgress} range={[i / words.length, (i + 1) / words.length]} className={word.className}>
-          {word.w}
-        </Word>
-      ))}
-    </p>
-  );
-}
-
-function Word({ children, progress, range, className }: { children: string; progress: MotionValue<number>; range: [number, number]; className?: string }) {
-  const opacity = useTransform(progress, range, [0.16, 1]);
-  return (
-    <m.span style={{ opacity }} className={className}>
-      {children}
-    </m.span>
-  );
-}

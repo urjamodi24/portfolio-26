@@ -8,7 +8,7 @@ const LEVEL = ["", "Familiar", "Often", "Daily"];
 
 function Dots({ level, color }: { level: number; color: Accent }) {
   return (
-    <span className="flex gap-1.5" aria-label={LEVEL[level]} title={LEVEL[level]}>
+    <span className="flex gap-1.5" role="img" aria-label={`Level: ${LEVEL[level]}`} title={LEVEL[level]}>
       {[1, 2, 3].map((i) => (
         <span key={i} className={`h-2 w-2 rounded-full ${i <= level ? accentBg[color] : "bg-line2"}`} />
       ))}
@@ -77,7 +77,9 @@ export function Skills() {
       <Reveal className="mt-5">
         <div className="card overflow-hidden py-7">
           <p className="label px-7 !text-neon">N°06 · Tools</p>
-          <div className="group mt-5 flex overflow-hidden" aria-label={`Tools: ${tools.join(", ")}`}>
+          {/* Screen readers get a plain list; the scrolling marquee is decorative. */}
+          <p className="sr-only">Tools: {tools.join(", ")}</p>
+          <div className="group mt-5 flex overflow-hidden" aria-hidden>
             <div className="flex shrink-0 animate-marquee items-baseline gap-10 pr-10 group-hover:[animation-play-state:paused]">
               {[...tools, ...tools].map((t, i) => (
                 <span key={i} className="flex items-baseline gap-10 whitespace-nowrap" aria-hidden>

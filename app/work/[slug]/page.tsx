@@ -160,7 +160,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                   <h3 className={`mt-2 text-[17px] font-bold ${b.hot ? "text-pink" : ""}`}>{b.title}</h3>
                   <ul className="mt-3 space-y-1">
                     {b.lines.map((l) => (
-                      <li key={l} className="font-mono text-[10.5px] uppercase tracking-[0.04em] text-muted">{l}</li>
+                      <li key={l} className="font-mono text-[12px] uppercase tracking-[0.04em] text-muted">{l}</li>
                     ))}
                   </ul>
                 </Reveal>
@@ -176,10 +176,10 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
               <div className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
                 {cs.database.map((t) => (
                   <div key={t.table} className="overflow-hidden rounded-[18px] border border-line2 bg-surface">
-                    <p className="border-b border-line2 bg-surface2 px-4 py-3 font-mono text-[11px] font-semibold uppercase">{t.table}</p>
+                    <p className="border-b border-line2 bg-surface2 px-4 py-3 font-mono text-[12px] font-semibold uppercase">{t.table}</p>
                     <ul className="space-y-2 px-4 py-4">
                       {t.cols.map((c) => (
-                        <li key={c} className={`font-mono text-[10.5px] uppercase ${c.includes("PK") ? "text-pink" : c.includes("→") ? "text-cyan" : "text-muted"}`}>{c}</li>
+                        <li key={c} className={`font-mono text-[12px] uppercase ${c.includes("PK") ? "text-pink" : c.includes("→") ? "text-cyan" : "text-muted"}`}>{c}</li>
                       ))}
                     </ul>
                   </div>
