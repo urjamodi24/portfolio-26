@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1640" viewBox="0 0 1600 1640">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#CDBEFF" fill-opacity="0.10"/></pattern></defs>
+<rect width="1600" height="1640" fill="#0E0D10"/>
+<circle cx="1400" cy="160" r="260" fill="#FF2E88" opacity="0.18" filter="url(#soft)"/><circle cx="200" cy="1500" r="300" fill="#8B3DFF" opacity="0.16" filter="url(#soft)"/>
+<text x="80" y="92" class="mn" font-size="10" fill="#FF2E88" >N°01 — FOUNDATIONS / COLOUR</text>
+<text x="1520" y="92" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >MIDNIGHT · PULSE · NEON, USED SPARINGLY</text>
+<line x1="80" y1="112" x2="1520" y2="112" stroke="#29242E"/>
+<text x="76" y="230" class="sr" font-size="110" fill="#F7F1EA" letter-spacing="-2" font-style="italic" >Midnight,</text><text x="580" y="222" class="ss" font-size="72" fill="#FF2E88" font-weight="800" letter-spacing="-0.5" >WITH A PULSE.</text>
+<text x="80" y="290" class="ss" font-size="17" fill="#ABA2B3" >Matte black carries the page. Hot pink is the heartbeat — one per screen. Neon secondaries are reserved for meaning:</text>
+<text x="80" y="316" class="ss" font-size="17" fill="#ABA2B3" >cyan is always Mochi / AI, aqua is always live, violet is always focus. Cream keeps it warm, so it never feels like a gaming rig.</text>
+<text x="80" y="380" class="mn" font-size="10" fill="#F7F1EA" >PRIMARY</text>
+<rect x="80" y="400" width="276" height="200" rx="18" fill="#0E0D10" stroke="#3A3340" /><text x="98" y="434" class="ss" font-size="17" fill="#F7F1EA" font-weight="700" >Matte Black</text><text x="98" y="562" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#0E0D10</text><text x="98" y="580" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >--bg</text>
+<rect x="372" y="400" width="276" height="200" rx="18" fill="#070608" stroke="#3A3340" /><text x="390" y="434" class="ss" font-size="17" fill="#F7F1EA" font-weight="700" >Deep Black</text><text x="390" y="562" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#070608</text><text x="390" y="580" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >--bg-deep</text>
+<rect x="664" y="400" width="276" height="200" rx="18" fill="#151318" stroke="#3A3340" /><text x="682" y="434" class="ss" font-size="17" fill="#F7F1EA" font-weight="700" >Charcoal</text><text x="682" y="562" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#151318</text><text x="682" y="580" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >--surface</text>
+<rect x="956" y="400" width="276" height="200" rx="18" fill="#FF2E88" /><text x="974" y="434" class="ss" font-size="17" fill="#F7F1EA" font-weight="700" >Hot Pink</text><text x="974" y="562" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#FF2E88</text><text x="974" y="580" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >--accent · 5.6:1</text>
+<rect x="1248" y="400" width="276" height="200" rx="18" fill="#C2185B" /><text x="1266" y="434" class="ss" font-size="17" fill="#F7F1EA" font-weight="700" >Deep Rose</text><text x="1266" y="562" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#C2185B</text><text x="1266" y="580" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >--accent-deep</text>
+<text x="80" y="660" class="mn" font-size="10" fill="#F7F1EA" >SECONDARY — NEON, WITH A JOB</text>
+<rect x="80" y="680" width="170" height="150" rx="18" fill="#8B3DFF" /><text x="98" y="714" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Electric Purple</text><text x="98" y="792" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#8B3DFF</text><text x="98" y="810" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >expressive</text>
+<rect x="262" y="680" width="170" height="150" rx="18" fill="#A57BFF" /><text x="280" y="714" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Violet</text><text x="280" y="792" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#A57BFF</text><text x="280" y="810" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >--focus</text>
+<rect x="444" y="680" width="170" height="150" rx="18" fill="#E62BD0" /><text x="462" y="714" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Magenta</text><text x="462" y="792" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#E62BD0</text><text x="462" y="810" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >playground</text>
+<rect x="626" y="680" width="170" height="150" rx="18" fill="#FF5CC8" /><text x="644" y="714" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Neon Pink</text><text x="644" y="792" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#FF5CC8</text><text x="644" y="810" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >--hover-glow</text>
+<rect x="808" y="680" width="170" height="150" rx="18" fill="#2B4BFF" /><text x="826" y="714" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Royal Blue</text><text x="826" y="792" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#2B4BFF</text><text x="826" y="810" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >blueprints</text>
+<rect x="990" y="680" width="170" height="150" rx="18" fill="#19E3FF" /><text x="1008" y="714" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Electric Cyan</text><text x="1008" y="792" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#19E3FF</text><text x="1008" y="810" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >--ai · Mochi</text>
+<rect x="1172" y="680" width="170" height="150" rx="18" fill="#5FF5D6" /><text x="1190" y="714" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Aqua</text><text x="1190" y="792" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#5FF5D6</text><text x="1190" y="810" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >--live</text>
+<rect x="1354" y="680" width="170" height="150" rx="18" fill="#3B2A8F" /><text x="1372" y="714" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Indigo</text><text x="1372" y="792" class="mn" font-size="9.5" fill="#F7F1EA" opacity="0.8" >#3B2A8F</text><text x="1372" y="810" class="mn" font-size="8" fill="#F7F1EA" opacity="0.6" >deep panels</text>
+<text x="80" y="890" class="mn" font-size="10" fill="#F7F1EA" >SUPPORTING — WARMTH</text>
+<rect x="80" y="910" width="231" height="130" rx="18" fill="#F6EFE6" /><text x="98" y="944" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Warm Cream</text><text x="98" y="1002" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#F6EFE6</text><text x="98" y="1020" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >light --bg · Mochi</text>
+<rect x="323" y="910" width="231" height="130" rx="18" fill="#E9DFD3" /><text x="341" y="944" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Soft Beige</text><text x="341" y="1002" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#E9DFD3</text><text x="341" y="1020" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >shadows</text>
+<rect x="566" y="910" width="231" height="130" rx="18" fill="#F7F1EA" /><text x="584" y="944" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Pearl White</text><text x="584" y="1002" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#F7F1EA</text><text x="584" y="1020" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >--fg · 17.6:1</text>
+<rect x="809" y="910" width="231" height="130" rx="18" fill="#CDBEFF" /><text x="827" y="944" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Lavender</text><text x="827" y="1002" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#CDBEFF</text><text x="827" y="1020" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >links · notes</text>
+<rect x="1052" y="910" width="231" height="130" rx="18" fill="#C9C3CE" /><text x="1070" y="944" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Soft Gray</text><text x="1070" y="1002" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#C9C3CE</text><text x="1070" y="1020" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >dividers (light)</text>
+<rect x="1295" y="910" width="231" height="130" rx="18" fill="#ABA2B3" /><text x="1313" y="944" class="ss" font-size="15" fill="#0E0D10" font-weight="700" >Fog Lilac</text><text x="1313" y="1002" class="mn" font-size="9.5" fill="#0E0D10" opacity="0.8" >#ABA2B3</text><text x="1313" y="1020" class="mn" font-size="8" fill="#0E0D10" opacity="0.6" >--fg-muted · 7.6:1</text>
+<text x="80" y="1100" class="mn" font-size="10" fill="#F7F1EA" >INTERACTIVE ROLES</text>
+<rect x="80" y="1120" width="276" height="120" rx="18" fill="#151318" stroke="#29242E" />
+<circle cx="110" cy="1152" r="9" fill="#FF2E88" /><circle cx="110" cy="1152" r="18" fill="#FF2E88" opacity="0.2" filter="url(#glow)"/>
+<text x="130" y="1157" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Primary CTA</text>
+<text x="100" y="1196" class="ss" font-size="12.5" fill="#ABA2B3" >fill hot pink → neon glow on hover</text>
+<rect x="372" y="1120" width="276" height="120" rx="18" fill="#151318" stroke="#29242E" />
+<circle cx="402" cy="1152" r="9" fill="#19E3FF" /><circle cx="402" cy="1152" r="18" fill="#19E3FF" opacity="0.2" filter="url(#glow)"/>
+<text x="422" y="1157" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Mochi / AI</text>
+<text x="392" y="1196" class="ss" font-size="12.5" fill="#ABA2B3" >bubbles, streaming text, ⌘K answers</text>
+<rect x="664" y="1120" width="276" height="120" rx="18" fill="#151318" stroke="#29242E" />
+<circle cx="694" cy="1152" r="9" fill="#5FF5D6" /><circle cx="694" cy="1152" r="18" fill="#5FF5D6" opacity="0.2" filter="url(#glow)"/>
+<text x="714" y="1157" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Live / success</text>
+<text x="684" y="1196" class="ss" font-size="12.5" fill="#ABA2B3" >status dots, 'copied', live demos</text>
+<rect x="956" y="1120" width="276" height="120" rx="18" fill="#151318" stroke="#29242E" />
+<circle cx="986" cy="1152" r="9" fill="#A57BFF" /><circle cx="986" cy="1152" r="18" fill="#A57BFF" opacity="0.2" filter="url(#glow)"/>
+<text x="1006" y="1157" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Focus</text>
+<text x="976" y="1196" class="ss" font-size="12.5" fill="#ABA2B3" >2px ring, 3px offset — always visible</text>
+<rect x="1248" y="1120" width="276" height="120" rx="18" fill="#151318" stroke="#29242E" />
+<circle cx="1278" cy="1152" r="9" fill="#CDBEFF" /><circle cx="1278" cy="1152" r="18" fill="#CDBEFF" opacity="0.2" filter="url(#glow)"/>
+<text x="1298" y="1157" class="ss" font-size="15" fill="#F7F1EA" font-weight="700" >Links</text>
+<text x="1268" y="1196" class="ss" font-size="12.5" fill="#ABA2B3" >underline draws in, hover → pink</text>
+<text x="80" y="1300" class="mn" font-size="10" fill="#F7F1EA" >CONTRAST ON MATTE BLACK (WCAG)</text>
+<text x="80" y="1352" class="sr" font-size="46" fill="#F7F1EA" font-style="italic" >17.3</text><text x="172" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="80" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >PEARL</text><text x="80" y="1392" class="mn" font-size="8" fill="#5FF5D6" >AA</text>
+<text x="262" y="1352" class="sr" font-size="46" fill="#ABA2B3" font-style="italic" >7.9</text><text x="354" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="262" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >FOG LILAC</text><text x="262" y="1392" class="mn" font-size="8" fill="#5FF5D6" >AA</text>
+<text x="444" y="1352" class="sr" font-size="46" fill="#FF2E88" font-style="italic" >5.5</text><text x="536" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="444" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >HOT PINK</text><text x="444" y="1392" class="mn" font-size="8" fill="#5FF5D6" >AA</text>
+<text x="626" y="1352" class="sr" font-size="46" fill="#19E3FF" font-style="italic" >12.4</text><text x="718" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="626" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >CYAN</text><text x="626" y="1392" class="mn" font-size="8" fill="#5FF5D6" >AA</text>
+<text x="808" y="1352" class="sr" font-size="46" fill="#5FF5D6" font-style="italic" >14.3</text><text x="900" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="808" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >AQUA</text><text x="808" y="1392" class="mn" font-size="8" fill="#5FF5D6" >AA</text>
+<text x="990" y="1352" class="sr" font-size="46" fill="#A57BFF" font-style="italic" >6.3</text><text x="1082" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="990" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >VIOLET</text><text x="990" y="1392" class="mn" font-size="8" fill="#5FF5D6" >AA</text>
+<text x="1172" y="1352" class="sr" font-size="46" fill="#8B3DFF" font-style="italic" >3.9</text><text x="1264" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="1172" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >PURPLE</text><text x="1172" y="1392" class="mn" font-size="8" fill="#CDBEFF" >AA LARGE</text>
+<text x="1354" y="1352" class="sr" font-size="46" fill="#6E6676" font-style="italic" >3.5</text><text x="1446" y="1352" class="ss" font-size="14" fill="#ABA2B3" >: 1</text>
+<text x="1354" y="1374" class="mn" font-size="8.5" fill="#ABA2B3" >ASH</text><text x="1354" y="1392" class="mn" font-size="8" fill="#CDBEFF" >AA LARGE</text>
+<text x="80" y="1460" class="mn" font-size="10" fill="#F7F1EA" >USAGE RATIO</text>
+<rect x="80" y="1480" width="835.2" height="36" rx="0" fill="#0E0D10" stroke="#3A3340" />
+<text x="80" y="1540" class="mn" font-size="8.5" fill="#ABA2B3" >58% MATTE BLACK</text>
+<rect x="915.2" y="1480" width="259.2" height="36" rx="0" fill="#151318" />
+<text x="915.2" y="1540" class="mn" font-size="8.5" fill="#ABA2B3" >18% CHARCOAL</text>
+<rect x="1174.4" y="1480" width="172.8" height="36" rx="0" fill="#F7F1EA" />
+<text x="1174.4" y="1540" class="mn" font-size="8.5" fill="#F7F1EA" >12% TYPE</text>
+<rect x="1347.2" y="1480" width="86.4" height="36" rx="0" fill="#FF2E88" />
+<text x="1347.2" y="1540" class="mn" font-size="8.5" fill="#FF2E88" >6% PINK</text>
+<rect x="1433.6000000000001" y="1480" width="43.2" height="36" rx="0" fill="#19E3FF" />
+<text x="1433.6000000000001" y="1540" class="mn" font-size="8.5" fill="#19E3FF" >3% CYAN</text>
+<rect x="1476.8000000000002" y="1480" width="28.8" height="36" rx="0" fill="#A57BFF" />
+<rect x="1505.6000000000001" y="1480" width="14.4" height="36" rx="0" fill="#5FF5D6" />
+<text x="1180" y="1600" class="hd" font-size="28" fill="#FF5CC8" transform="rotate(-2 1180 1600)">neon is a highlighter, not a paint bucket ✦</text>
+<rect width="1600" height="1640" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>

@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="6500" viewBox="0 0 1440 6500">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+.sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+.ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/></filter><radialGradient id="g1" cx="0.85" cy="0.05" r="0.9"><stop offset="0" stop-color="#FF5B2E" stop-opacity="0.12"/><stop offset="1" stop-color="#FF5B2E" stop-opacity="0"/></radialGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9A978F"/></marker>
+<marker id="arrE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#FF5B2E"/></marker></defs>
+<rect width="1440" height="6500" fill="#0B0B0C"/>
+<text x="72" y="54" class="ss" font-size="14" fill="#EDEAE3">← All work</text>
+<text x="720" y="54" class="mn" font-size="10" fill="#5E5C57" text-anchor="middle">CASE 01 / 04 — AI CONVERSATION COACH</text>
+<text x="1368" y="54" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">Next case →</text>
+<line x1="0" y1="84" x2="1440" y2="84" stroke="#1A1A1D"/>
+<rect x="0" y="83" width="144" height="2" rx="0" fill="#FF5B2E" />
+<text x="72" y="190" class="mn" font-size="11" fill="#FF5B2E">CASE STUDY — AI PRODUCT · 2026</text>
+<text x="62" y="340" class="ss" font-size="150" fill="#EDEAE3" font-weight="500" letter-spacing="-6.5">AI Conversation</text>
+<text x="66" y="490" class="sr" font-size="176" fill="#EDEAE3" letter-spacing="-2" font-style="italic">Coach.</text>
+<text x="1368" y="420" class="ss" font-size="22" fill="#EDEAE3" text-anchor="end">A real-time speaking coach that listens,</text>
+<text x="1368" y="450" class="ss" font-size="22" fill="#9A978F" text-anchor="end">analyses and helps you say it better.</text>
+<line x1="72" y1="580" x2="1368" y2="580" stroke="#232327"/>
+<text x="72" y="616" class="mn" font-size="10" fill="#5E5C57">ROLE</text>
+<text x="72" y="646" class="ss" font-size="15" fill="#EDEAE3">Design + frontend lead</text>
+<text x="72" y="670" class="ss" font-size="15" fill="#9A978F">Prompt &amp; eval design</text>
+<text x="336" y="616" class="mn" font-size="10" fill="#5E5C57">TIMELINE</text>
+<text x="336" y="646" class="ss" font-size="15" fill="#EDEAE3">8 weeks</text>
+<text x="336" y="670" class="ss" font-size="15" fill="#9A978F">Jan — Mar 2026</text>
+<text x="600" y="616" class="mn" font-size="10" fill="#5E5C57">TEAM</text>
+<text x="600" y="646" class="ss" font-size="15" fill="#EDEAE3">Solo build</text>
+<text x="600" y="670" class="ss" font-size="15" fill="#9A978F">6 beta testers</text>
+<text x="864" y="616" class="mn" font-size="10" fill="#5E5C57">STACK</text>
+<text x="864" y="646" class="ss" font-size="15" fill="#EDEAE3">Next.js 15 · TypeScript</text>
+<text x="864" y="670" class="ss" font-size="15" fill="#9A978F">Web Audio · LLM API · Postgres</text>
+<text x="1128" y="616" class="mn" font-size="10" fill="#5E5C57">LINKS</text>
+<text x="1128" y="646" class="ss" font-size="15" fill="#EDEAE3">Live demo ↗</text>
+<text x="1128" y="670" class="ss" font-size="15" fill="#9A978F">GitHub ↗</text>
+<line x1="72" y1="710" x2="1368" y2="710" stroke="#232327"/>
+<g transform="translate(72 760) scale(1.514018691588785)"><rect x="0" y="0" width="856" height="560" rx="12" fill="#121214" stroke="#232327" /><rect x="0" y="0" width="856" height="560" rx="12" fill="url(#g1)" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#0E0E10" stroke="#26262A" /><circle cx="60" cy="60" r="4" fill="#2A2A2E"/><circle cx="74" cy="60" r="4" fill="#2A2A2E"/><circle cx="88" cy="60" r="4" fill="#2A2A2E"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#5E5C57" text-anchor="middle">COACH — MOCK INTERVIEW · SYSTEM DESIGN</text><line x1="40" y1="80" x2="816" y2="80" stroke="#1E1E22"/><rect x="684" y="50" width="112" height="22" rx="11" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.12" stroke-opacity="0.4" /><circle cx="698" cy="61" r="3.5" fill="#FF5B2E"/><text x="708" y="65" class="mn" font-size="9.5" fill="#FF5B2E">LIVE 02:14</text><rect x="64" y="104" width="392" height="66" rx="14" fill="#B9C7FF" fill-opacity="0.08" /><text x="80" y="126" class="mn" font-size="9.5" fill="#B9C7FF">COACH</text><text x="80" y="152" class="ss" font-size="14" fill="#EDEAE3">Walk me through how you'd design a URL shortener.</text><rect x="140" y="184" width="380" height="92" rx="14" fill="#1C1C20" /><text x="156" y="212" class="ss" font-size="14" fill="#EDEAE3">So, <tspan fill="#FF5B2E" text-decoration="underline">um</tspan>, I think the main thing is the</text><text x="156" y="234" class="ss" font-size="14" fill="#EDEAE3">hashing strategy, <tspan fill="#FF5B2E" text-decoration="underline">like</tspan>, base62 on an ID…</text><text x="156" y="262" class="mn" font-size="9.5" fill="#5E5C57">142 WPM · 2 FILLERS · 0:41</text><rect x="64" y="292" width="456" height="62" rx="14" fill="#B9C7FF" stroke="#B9C7FF" fill-opacity="0.05" stroke-opacity="0.35" /><text x="80" y="314" class="mn" font-size="9.5" fill="#B9C7FF">LIVE TIP ✦</text><text x="80" y="338" class="ss" font-size="14" fill="#EDEAE3">Lead with the decision, then the why. Drop “um”.</text><rect x="64" y="421.0" width="3" height="18.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="70" y="415.2" width="3" height="29.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="76" y="410.1" width="3" height="39.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="82" y="397.8" width="3" height="64.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="88" y="392.9" width="3" height="74.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="94" y="410.5" width="3" height="39.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="100" y="413.8" width="3" height="32.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="106" y="397.4" width="3" height="65.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="112" y="417.3" width="3" height="25.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="118" y="422.8" width="3" height="14.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="124" y="402.4" width="3" height="55.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="130" y="404.4" width="3" height="51.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="136" y="388.1" width="3" height="83.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="142" y="397.0" width="3" height="65.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="148" y="393.2" width="3" height="73.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="154" y="411.5" width="3" height="37.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="160" y="406.6" width="3" height="46.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="166" y="414.0" width="3" height="32.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="172" y="415.3" width="3" height="29.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="178" y="401.9" width="3" height="56.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="184" y="395.8" width="3" height="68.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="190" y="410.8" width="3" height="38.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="196" y="388.2" width="3" height="83.6" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="202" y="396.9" width="3" height="66.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="208" y="410.2" width="3" height="39.6" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="214" y="421.1" width="3" height="17.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="220" y="416.8" width="3" height="26.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="226" y="411.7" width="3" height="36.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="232" y="397.9" width="3" height="64.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="238" y="386.8" width="3" height="86.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="244" y="389.3" width="3" height="81.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="250" y="384.5" width="3" height="91.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="256" y="405.1" width="3" height="49.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="262" y="403.5" width="3" height="53.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="268" y="419.0" width="3" height="22.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="274" y="409.4" width="3" height="41.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="280" y="398.6" width="3" height="62.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="286" y="411.9" width="3" height="36.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="292" y="408.5" width="3" height="43.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="298" y="405.7" width="3" height="48.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="304" y="386.0" width="3" height="88.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="310" y="407.2" width="3" height="45.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="316" y="411.9" width="3" height="36.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="322" y="421.9" width="3" height="16.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="328" y="410.9" width="3" height="38.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="334" y="406.3" width="3" height="47.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="340" y="402.8" width="3" height="54.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="346" y="393.5" width="3" height="73.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="352" y="395.1" width="3" height="69.8" rx="1.5" fill="#FF5B2E" /><rect x="358" y="391.6" width="3" height="76.8" rx="1.5" fill="#FF5B2E" /><rect x="364" y="406.1" width="3" height="47.9" rx="1.5" fill="#FF5B2E" /><rect x="370" y="413.8" width="3" height="32.5" rx="1.5" fill="#FF5B2E" /><rect x="376" y="410.3" width="3" height="39.4" rx="1.5" fill="#FF5B2E" /><rect x="382" y="395.9" width="3" height="68.1" rx="1.5" fill="#FF5B2E" /><rect x="388" y="395.5" width="3" height="68.9" rx="1.5" fill="#FF5B2E" /><rect x="394" y="407.6" width="3" height="44.8" rx="1.5" fill="#FF5B2E" /><rect x="400" y="385.0" width="3" height="90.1" rx="1.5" fill="#FF5B2E" /><rect x="406" y="386.1" width="3" height="87.7" rx="1.5" fill="#FF5B2E" /><rect x="412" y="396.4" width="3" height="67.3" rx="1.5" fill="#FF5B2E" /><rect x="418" y="413.0" width="3" height="34.1" rx="1.5" fill="#FF5B2E" /><rect x="424" y="417.8" width="3" height="24.5" rx="1.5" fill="#FF5B2E" /><rect x="430" y="416.2" width="3" height="27.7" rx="1.5" fill="#FF5B2E" /><rect x="436" y="394.7" width="3" height="70.5" rx="1.5" fill="#FF5B2E" /><rect x="442" y="395.9" width="3" height="68.1" rx="1.5" fill="#FF5B2E" /><rect x="448" y="403.2" width="3" height="53.5" rx="1.5" fill="#FF5B2E" /><rect x="454" y="411.3" width="3" height="37.4" rx="1.5" fill="#FF5B2E" /><rect x="460" y="393.1" width="3" height="73.8" rx="1.5" fill="#FF5B2E" /><rect x="466" y="400.2" width="3" height="59.5" rx="1.5" fill="#FF5B2E" /><rect x="472" y="423.2" width="3" height="13.7" rx="1.5" fill="#FF5B2E" /><rect x="478" y="410.9" width="3" height="38.3" rx="1.5" fill="#FF5B2E" /><rect x="484" y="408.7" width="3" height="42.5" rx="1.5" fill="#FF5B2E" /><rect x="490" y="410.3" width="3" height="39.4" rx="1.5" fill="#FF5B2E" /><rect x="496" y="403.4" width="3" height="53.3" rx="1.5" fill="#FF5B2E" /><rect x="502" y="387.9" width="3" height="84.1" rx="1.5" fill="#FF5B2E" /><rect x="508" y="388.9" width="3" height="82.1" rx="1.5" fill="#FF5B2E" /><rect x="514" y="416.5" width="3" height="27.0" rx="1.5" fill="#FF5B2E" /><line x1="540" y1="80" x2="540" y2="520" stroke="#1E1E22"/><text x="564" y="104" class="mn" font-size="9.5" fill="#5E5C57">SESSION SCORE</text><circle cx="668" cy="196" r="62" fill="none" stroke="#232327" stroke-width="10"/><circle cx="668" cy="196" r="62" fill="none" stroke="#FF5B2E" stroke-width="10" stroke-linecap="round" stroke-dasharray="335.0 389.6" transform="rotate(-90 668 196)"/><text x="668" y="208" class="ss" font-size="40" fill="#EDEAE3" font-weight="500" text-anchor="middle" letter-spacing="-1.5">86</text><text x="668" y="228" class="mn" font-size="9" fill="#5E5C57" text-anchor="middle">CLARITY</text><line x1="564" y1="280" x2="796" y2="280" stroke="#1E1E22"/><text x="564" y="304" class="ss" font-size="14" fill="#9A978F">Pace</text><text x="796" y="304" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">142 wpm</text><line x1="564" y1="324" x2="796" y2="324" stroke="#1E1E22"/><text x="564" y="348" class="ss" font-size="14" fill="#9A978F">Filler words</text><text x="796" y="348" class="ss" font-size="14" fill="#7BD88F" text-anchor="end">3 ↓</text><line x1="564" y1="368" x2="796" y2="368" stroke="#1E1E22"/><text x="564" y="392" class="ss" font-size="14" fill="#9A978F">Confidence</text><text x="796" y="392" class="ss" font-size="14" fill="#7BD88F" text-anchor="end">rising</text><line x1="564" y1="412" x2="796" y2="412" stroke="#1E1E22"/><text x="564" y="436" class="ss" font-size="14" fill="#9A978F">Structure</text><text x="796" y="436" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">STAR ✓</text><rect x="564" y="470" width="232" height="36" rx="18" fill="#EDEAE3" /><text x="680" y="493" class="ss" font-size="13" fill="#0B0B0C" font-weight="500" text-anchor="middle">End &amp; get report</text></g>
+<text x="72" y="1720" class="mn" font-size="10" fill="#5E5C57">CONTENTS</text>
+<rect x="72" y="1751" width="20" height="1.5" rx="0" fill="#FF5B2E" />
+<text x="100" y="1756" class="mn" font-size="10" fill="#FF5B2E">01</text>
+<text x="134" y="1756" class="ss" font-size="14" fill="#EDEAE3">Overview</text>
+<text x="72" y="1786" class="mn" font-size="10" fill="#5E5C57">02</text>
+<text x="106" y="1786" class="ss" font-size="14" fill="#9A978F">Problem</text>
+<text x="72" y="1816" class="mn" font-size="10" fill="#5E5C57">03</text>
+<text x="106" y="1816" class="ss" font-size="14" fill="#9A978F">Users</text>
+<text x="72" y="1846" class="mn" font-size="10" fill="#5E5C57">04</text>
+<text x="106" y="1846" class="ss" font-size="14" fill="#9A978F">Wireframes</text>
+<text x="72" y="1876" class="mn" font-size="10" fill="#5E5C57">05</text>
+<text x="106" y="1876" class="ss" font-size="14" fill="#9A978F">Architecture</text>
+<text x="72" y="1906" class="mn" font-size="10" fill="#5E5C57">06</text>
+<text x="106" y="1906" class="ss" font-size="14" fill="#9A978F">Database</text>
+<text x="72" y="1936" class="mn" font-size="10" fill="#5E5C57">07</text>
+<text x="106" y="1936" class="ss" font-size="14" fill="#9A978F">Tech decisions</text>
+<text x="72" y="1966" class="mn" font-size="10" fill="#5E5C57">08</text>
+<text x="106" y="1966" class="ss" font-size="14" fill="#9A978F">Screens</text>
+<text x="72" y="1996" class="mn" font-size="10" fill="#5E5C57">09</text>
+<text x="106" y="1996" class="ss" font-size="14" fill="#9A978F">Results</text>
+<text x="72" y="2026" class="mn" font-size="10" fill="#5E5C57">10</text>
+<text x="106" y="2026" class="ss" font-size="14" fill="#9A978F">Lessons</text>
+<text x="72" y="2076" class="mn" font-size="9" fill="#3A3935">STICKY · SCROLL-SPY</text>
+<text x="512" y="1720" class="mn" font-size="11" fill="#FF5B2E">01 — OVERVIEW</text>
+<text x="512" y="1776" class="ss" font-size="34" fill="#EDEAE3" letter-spacing="-1">Most people rehearse important conversations in</text>
+<text x="512" y="1820" class="ss" font-size="34" fill="#EDEAE3" letter-spacing="-1">their head. Coach lets you rehearse them out loud,</text>
+<text x="512" y="1864" class="ss" font-size="34" fill="#9A978F" letter-spacing="-1">with an AI that listens in real time and gives</text>
+<text x="512" y="1908" class="ss" font-size="34" fill="#9A978F" letter-spacing="-1">feedback you can act on before the moment matters.</text>
+<text x="512" y="2020" class="mn" font-size="11" fill="#FF5B2E">02 — PROBLEM</text>
+<text x="512" y="2086" class="sr" font-size="50" fill="#EDEAE3" font-style="italic">“I know what I want to say.</text>
+<text x="512" y="2142" class="sr" font-size="50" fill="#EDEAE3" font-style="italic">It just doesn't come out that way.”</text>
+<text x="512" y="2180" class="mn" font-size="10" fill="#5E5C57">— INTERVIEW PARTICIPANT, 24, SOFTWARE ENGINEER</text>
+<rect x="512" y="2216" width="270" height="170" rx="20" fill="#121214" stroke="#232327" />
+<text x="536" y="2276" class="ss" font-size="44" fill="#EDEAE3" font-weight="500" letter-spacing="-1.6">7 / 10</text>
+<text x="536" y="2320" class="ss" font-size="14" fill="#9A978F">rehearse interviews only</text>
+<text x="536" y="2340" class="ss" font-size="14" fill="#9A978F">in their head*</text>
+<rect x="798" y="2216" width="270" height="170" rx="20" fill="#121214" stroke="#232327" />
+<text x="822" y="2276" class="ss" font-size="44" fill="#EDEAE3" font-weight="500" letter-spacing="-1.6">1×</text>
+<text x="822" y="2320" class="ss" font-size="14" fill="#9A978F">feedback per mock interview —</text>
+<text x="822" y="2340" class="ss" font-size="14" fill="#9A978F">and it arrives days later*</text>
+<rect x="1084" y="2216" width="270" height="170" rx="20" fill="#121214" stroke="#232327" />
+<text x="1108" y="2276" class="ss" font-size="44" fill="#EDEAE3" font-weight="500" letter-spacing="-1.6">0</text>
+<text x="1108" y="2320" class="ss" font-size="14" fill="#9A978F">tools that coach delivery</text>
+<text x="1108" y="2340" class="ss" font-size="14" fill="#9A978F">while you speak*</text>
+<text x="512" y="2416" class="mn" font-size="9" fill="#3A3935">* DISCOVERY SURVEY, N=40 — SAMPLE FIGURES, REPLACE WITH YOUR RESEARCH</text>
+<text x="512" y="2500" class="mn" font-size="11" fill="#FF5B2E">03 — USERS</text>
+<text x="512" y="2550" class="ss" font-size="26" fill="#EDEAE3" font-weight="500" letter-spacing="-0.6">Three people, one need: practice without judgement.</text>
+<rect x="512" y="2584" width="270" height="230" rx="20" fill="#121214" stroke="#232327" />
+<circle cx="562" cy="2640" r="26" fill="#FF5B2E" fill-opacity="0.14"/>
+<text x="562" y="2648" class="sr" font-size="26" fill="#FF5B2E" text-anchor="middle" font-style="italic">A</text>
+<text x="536" y="2706" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">The Interviewee</text>
+<text x="536" y="2738" class="mn" font-size="9" fill="#5E5C57">GOAL</text>
+<text x="536" y="2758" class="ss" font-size="14" fill="#9A978F">Preparing for FAANG loops.</text>
+<text x="536" y="2782" class="mn" font-size="9" fill="#5E5C57">PAIN</text>
+<text x="536" y="2800" class="ss" font-size="14" fill="#9A978F">Needs structure (STAR) and pace.</text>
+<rect x="798" y="2584" width="270" height="230" rx="20" fill="#121214" stroke="#232327" />
+<circle cx="848" cy="2640" r="26" fill="#B9C7FF" fill-opacity="0.14"/>
+<text x="848" y="2648" class="sr" font-size="26" fill="#B9C7FF" text-anchor="middle" font-style="italic">B</text>
+<text x="822" y="2706" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">The Fluency Builder</text>
+<text x="822" y="2738" class="mn" font-size="9" fill="#5E5C57">GOAL</text>
+<text x="822" y="2758" class="ss" font-size="14" fill="#9A978F">Non-native English speaker.</text>
+<text x="822" y="2782" class="mn" font-size="9" fill="#5E5C57">PAIN</text>
+<text x="822" y="2800" class="ss" font-size="14" fill="#9A978F">Needs confidence, not grammar drills.</text>
+<rect x="1084" y="2584" width="270" height="230" rx="20" fill="#121214" stroke="#232327" />
+<circle cx="1134" cy="2640" r="26" fill="#7BD88F" fill-opacity="0.14"/>
+<text x="1134" y="2648" class="sr" font-size="26" fill="#7BD88F" text-anchor="middle" font-style="italic">C</text>
+<text x="1108" y="2706" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">The New Manager</text>
+<text x="1108" y="2738" class="mn" font-size="9" fill="#5E5C57">GOAL</text>
+<text x="1108" y="2758" class="ss" font-size="14" fill="#9A978F">First hard-feedback convos.</text>
+<text x="1108" y="2782" class="mn" font-size="9" fill="#5E5C57">PAIN</text>
+<text x="1108" y="2800" class="ss" font-size="14" fill="#9A978F">Needs tone and empathy cues.</text>
+<text x="512" y="2900" class="mn" font-size="11" fill="#FF5B2E">04 — WIREFRAMES</text>
+<text x="512" y="2950" class="ss" font-size="26" fill="#EDEAE3" font-weight="500" letter-spacing="-0.6">Paper first. Three screens, one loop: set up → speak → reflect.</text>
+<g transform="translate(72 3000)" ><rect x="0" y="0" width="416" height="300" rx="14" fill="#EDEAE3" stroke="#34343A" fill-opacity="0.04" stroke-dasharray="4 4"/>
+<rect x="24" y="24" width="180" height="14" rx="4" fill="#34343A" />
+<rect x="24" y="60" width="368" height="44" rx="8" fill="none" stroke="#34343A" />
+<rect x="24" y="116" width="368" height="44" rx="8" fill="none" stroke="#34343A" />
+<rect x="24" y="172" width="368" height="44" rx="8" fill="none" stroke="#34343A" />
+<rect x="24" y="244" width="140" height="36" rx="18" fill="#9A978F" />
+<path d="M0 0 L416 300 M416 0 L0 300" fill="none" stroke="#232327" opacity="0.0" /></g>
+<text x="72" y="3330" class="mn" font-size="10" fill="#9A978F">01 SETUP</text>
+<g transform="translate(512 3000)" ><rect x="0" y="0" width="416" height="300" rx="14" fill="#EDEAE3" stroke="#34343A" fill-opacity="0.04" stroke-dasharray="4 4"/>
+<rect x="24" y="24" width="230" height="40" rx="8" fill="none" stroke="#34343A" />
+<rect x="150" y="76" width="242" height="50" rx="8" fill="none" stroke="#34343A" />
+<rect x="24" y="138" width="260" height="40" rx="8" fill="none" stroke="#B9C7FF" stroke-opacity="0.5" />
+<circle cx="208" cy="240" r="36" fill="none" stroke="#34343A"/>
+<circle cx="208" cy="240" r="12" fill="#FF5B2E" fill-opacity="0.6"/>
+<path d="M0 0 L416 300 M416 0 L0 300" fill="none" stroke="#232327" opacity="0.0" /></g>
+<text x="512" y="3330" class="mn" font-size="10" fill="#9A978F">02 LIVE SESSION</text>
+<g transform="translate(952 3000)" ><rect x="0" y="0" width="416" height="300" rx="14" fill="#EDEAE3" stroke="#34343A" fill-opacity="0.04" stroke-dasharray="4 4"/>
+<circle cx="80" cy="80" r="50" fill="none" stroke="#34343A" stroke-width="8"/>
+<rect x="160" y="40" width="220" height="12" rx="4" fill="#34343A" />
+<rect x="160" y="66" width="180" height="12" rx="4" fill="#34343A" />
+<rect x="160" y="92" width="200" height="12" rx="4" fill="#34343A" />
+<rect x="24" y="160" width="368" height="1" rx="0" fill="#34343A" />
+<rect x="24" y="190" width="368" height="1" rx="0" fill="#34343A" />
+<rect x="24" y="220" width="368" height="1" rx="0" fill="#34343A" />
+<rect x="24" y="250" width="368" height="1" rx="0" fill="#34343A" />
+<path d="M0 0 L416 300 M416 0 L0 300" fill="none" stroke="#232327" opacity="0.0" /></g>
+<text x="952" y="3330" class="mn" font-size="10" fill="#9A978F">03 REPORT</text>
+<text x="512" y="3420" class="mn" font-size="11" fill="#FF5B2E">05 — ARCHITECTURE</text>
+<text x="512" y="3470" class="ss" font-size="26" fill="#EDEAE3" font-weight="500" letter-spacing="-0.6">Stream everything. Never block the speaker.</text>
+<rect x="72" y="3530" width="1296" height="420" rx="24" fill="#121214" stroke="#232327" />
+<rect x="104" y="3570" width="260" height="150" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="122" y="3602" class="ss" font-size="16" fill="#EDEAE3" font-weight="500">Browser · Next.js</text>
+<text x="122" y="3626" class="mn" font-size="9.5" fill="#9A978F">MEDIARECORDER / WEB AUDIO</text>
+<text x="122" y="3644" class="mn" font-size="9.5" fill="#9A978F">CANVAS WAVEFORM 60FPS</text>
+<text x="122" y="3662" class="mn" font-size="9.5" fill="#9A978F">FRAMER MOTION UI</text>
+<rect x="104" y="3760" width="260" height="150" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="122" y="3792" class="ss" font-size="16" fill="#EDEAE3" font-weight="500">Report · RSC</text>
+<text x="122" y="3816" class="mn" font-size="9.5" fill="#9A978F">SERVER COMPONENT</text>
+<text x="122" y="3834" class="mn" font-size="9.5" fill="#9A978F">ZERO CLIENT JS</text>
+<text x="122" y="3852" class="mn" font-size="9.5" fill="#9A978F">CHART ISLAND (LAZY)</text>
+<rect x="470" y="3570" width="260" height="150" rx="14" fill="#17171A" stroke="#FF5B2E" stroke-opacity="0.6" />
+<text x="488" y="3602" class="ss" font-size="16" fill="#EDEAE3" font-weight="500">Edge route</text>
+<text x="488" y="3626" class="mn" font-size="9.5" fill="#9A978F">/API/SESSION · WEBSOCKET</text>
+<text x="488" y="3644" class="mn" font-size="9.5" fill="#9A978F">AUTH + RATE LIMIT</text>
+<text x="488" y="3662" class="mn" font-size="9.5" fill="#9A978F">UPSTASH REDIS</text>
+<rect x="836" y="3570" width="220" height="150" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="854" y="3602" class="ss" font-size="16" fill="#EDEAE3" font-weight="500">Speech-to-text</text>
+<text x="854" y="3626" class="mn" font-size="9.5" fill="#9A978F">STREAMING STT</text>
+<text x="854" y="3644" class="mn" font-size="9.5" fill="#9A978F">PARTIAL TRANSCRIPTS</text>
+<text x="854" y="3662" class="mn" font-size="9.5" fill="#9A978F">WORD TIMESTAMPS</text>
+<rect x="836" y="3760" width="220" height="150" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="854" y="3792" class="ss" font-size="16" fill="#B9C7FF" font-weight="500">Coach LLM</text>
+<text x="854" y="3816" class="mn" font-size="9.5" fill="#9A978F">TOOL USE → TYPED JSON</text>
+<text x="854" y="3834" class="mn" font-size="9.5" fill="#9A978F">TIPS · SCORES · STAR</text>
+<text x="854" y="3852" class="mn" font-size="9.5" fill="#9A978F">PROMPT EVALS IN CI</text>
+<rect x="1132" y="3570" width="204" height="150" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="1150" y="3602" class="ss" font-size="16" fill="#EDEAE3" font-weight="500">Postgres</text>
+<text x="1150" y="3626" class="mn" font-size="9.5" fill="#9A978F">NEON · DRIZZLE ORM</text>
+<text x="1150" y="3644" class="mn" font-size="9.5" fill="#9A978F">SESSIONS · FEEDBACK</text>
+<rect x="1132" y="3760" width="204" height="150" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="1150" y="3792" class="ss" font-size="16" fill="#EDEAE3" font-weight="500">Blob storage</text>
+<text x="1150" y="3816" class="mn" font-size="9.5" fill="#9A978F">AUDIO (OPT-IN)</text>
+<text x="1150" y="3834" class="mn" font-size="9.5" fill="#9A978F">30-DAY TTL</text>
+<line x1="364" y1="3630" x2="470" y2="3630" stroke="#FF5B2E" stroke-width="1.5" marker-end="url(#arrE)"/>
+<line x1="730" y1="3630" x2="836" y2="3630" stroke="#FF5B2E" stroke-width="1.5" marker-end="url(#arrE)"/>
+<line x1="946" y1="3720" x2="946" y2="3760" stroke="#FF5B2E" stroke-width="1.5" marker-end="url(#arrE)"/>
+<line x1="836" y1="3830" x2="600" y2="3830" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="600" y1="3830" x2="600" y2="3720" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="1056" y1="3645" x2="1132" y2="3645" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="1056" y1="3830" x2="1132" y2="3830" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M600 3830 L600 3875 L364 3875" fill="none" stroke="#9A978F" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+<text x="376" y="3618" class="mn" font-size="9" fill="#FF5B2E">AUDIO 250MS</text>
+<text x="612" y="3790" class="mn" font-size="9" fill="#B9C7FF">TIPS STREAM BACK</text>
+<text x="104" y="3934" class="mn" font-size="9.5" fill="#5E5C57">HOT PATH IN EMBER: SPEECH → TIP ON SCREEN &lt; 300MS P95*</text>
+<text x="512" y="4040" class="mn" font-size="11" fill="#FF5B2E">06 — DATABASE</text>
+<text x="512" y="4090" class="ss" font-size="26" fill="#EDEAE3" font-weight="500" letter-spacing="-0.6">Four tables. Feedback is data, not prose.</text>
+<rect x="72" y="4140" width="312" height="176" rx="14" fill="#121214" stroke="#34343A" />
+<rect x="72" y="4140" width="312" height="44" rx="14" fill="#17171A" />
+<line x1="72" y1="4184" x2="384" y2="4184" stroke="#34343A"/>
+<text x="90" y="4168" class="mn" font-size="11" fill="#EDEAE3">USERS</text>
+<text x="90" y="4214" class="mn" font-size="10" fill="#FF5B2E">ID  UUID  PK</text>
+<text x="90" y="4244" class="mn" font-size="10" fill="#9A978F">NAME  TEXT</text>
+<text x="90" y="4274" class="mn" font-size="10" fill="#9A978F">EMAIL  CITEXT</text>
+<text x="90" y="4304" class="mn" font-size="10" fill="#9A978F">CREATED_AT  TIMESTAMPTZ</text>
+<rect x="400" y="4140" width="312" height="206" rx="14" fill="#121214" stroke="#34343A" />
+<rect x="400" y="4140" width="312" height="44" rx="14" fill="#17171A" />
+<line x1="400" y1="4184" x2="712" y2="4184" stroke="#34343A"/>
+<text x="418" y="4168" class="mn" font-size="11" fill="#EDEAE3">SESSIONS</text>
+<text x="418" y="4214" class="mn" font-size="10" fill="#FF5B2E">ID  UUID  PK</text>
+<text x="418" y="4244" class="mn" font-size="10" fill="#B9C7FF">USER_ID  → USERS</text>
+<text x="418" y="4274" class="mn" font-size="10" fill="#9A978F">SCENARIO  ENUM</text>
+<text x="418" y="4304" class="mn" font-size="10" fill="#9A978F">DURATION_S  INT</text>
+<text x="418" y="4334" class="mn" font-size="10" fill="#9A978F">CREATED_AT  TIMESTAMPTZ</text>
+<rect x="728" y="4140" width="312" height="206" rx="14" fill="#121214" stroke="#34343A" />
+<rect x="728" y="4140" width="312" height="44" rx="14" fill="#17171A" />
+<line x1="728" y1="4184" x2="1040" y2="4184" stroke="#34343A"/>
+<text x="746" y="4168" class="mn" font-size="11" fill="#EDEAE3">UTTERANCES</text>
+<text x="746" y="4214" class="mn" font-size="10" fill="#FF5B2E">ID  UUID  PK</text>
+<text x="746" y="4244" class="mn" font-size="10" fill="#B9C7FF">SESSION_ID  → SESSIONS</text>
+<text x="746" y="4274" class="mn" font-size="10" fill="#9A978F">T_START_MS  INT</text>
+<text x="746" y="4304" class="mn" font-size="10" fill="#9A978F">TEXT  TEXT</text>
+<text x="746" y="4334" class="mn" font-size="10" fill="#9A978F">FILLERS  INT · WPM  INT</text>
+<rect x="1056" y="4140" width="312" height="206" rx="14" fill="#121214" stroke="#34343A" />
+<rect x="1056" y="4140" width="312" height="44" rx="14" fill="#17171A" />
+<line x1="1056" y1="4184" x2="1368" y2="4184" stroke="#34343A"/>
+<text x="1074" y="4168" class="mn" font-size="11" fill="#EDEAE3">FEEDBACK</text>
+<text x="1074" y="4214" class="mn" font-size="10" fill="#FF5B2E">ID  UUID  PK</text>
+<text x="1074" y="4244" class="mn" font-size="10" fill="#B9C7FF">SESSION_ID  → SESSIONS</text>
+<text x="1074" y="4274" class="mn" font-size="10" fill="#9A978F">CLARITY  SMALLINT</text>
+<text x="1074" y="4304" class="mn" font-size="10" fill="#9A978F">SCORES  JSONB</text>
+<text x="1074" y="4334" class="mn" font-size="10" fill="#9A978F">TIPS  JSONB[]</text>
+<line x1="384" y1="4244" x2="400" y2="4244" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="712" y1="4244" x2="728" y2="4244" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M712 4274 L720 4274 L720 4390 L1040 4390 L1040 4244 L1056 4244" fill="none" stroke="#9A978F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="512" y="4520" class="mn" font-size="11" fill="#FF5B2E">07 — TECH DECISIONS</text>
+<text x="512" y="4570" class="ss" font-size="26" fill="#EDEAE3" font-weight="500" letter-spacing="-0.6">Every choice had a cost. Here's what I paid.</text>
+<text x="72" y="4624" class="mn" font-size="10" fill="#5E5C57">DECISION</text>
+<text x="512" y="4624" class="mn" font-size="10" fill="#5E5C57">WHY</text>
+<text x="952" y="4624" class="mn" font-size="10" fill="#5E5C57">TRADE-OFF</text>
+<line x1="72" y1="4640" x2="1368" y2="4640" stroke="#34343A"/>
+<text x="72" y="4684" class="ss" font-size="18" fill="#EDEAE3" font-weight="500">Streaming STT over batch</text>
+<text x="512" y="4684" class="ss" font-size="16" fill="#9A978F">Feedback under 300ms feels live</text>
+<text x="952" y="4684" class="ss" font-size="16" fill="#9A978F">Harder socket + reconnect state</text>
+<line x1="72" y1="4710" x2="1368" y2="4710" stroke="#232327"/>
+<text x="72" y="4748" class="ss" font-size="18" fill="#EDEAE3" font-weight="500">Server Components for reports</text>
+<text x="512" y="4748" class="ss" font-size="16" fill="#9A978F">Zero JS for read-only pages</text>
+<text x="952" y="4748" class="ss" font-size="16" fill="#9A978F">Charts become client islands</text>
+<line x1="72" y1="4774" x2="1368" y2="4774" stroke="#232327"/>
+<text x="72" y="4812" class="ss" font-size="18" fill="#EDEAE3" font-weight="500">LLM output as typed JSON (tool use)</text>
+<text x="512" y="4812" class="ss" font-size="16" fill="#9A978F">Renderable, testable feedback</text>
+<text x="952" y="4812" class="ss" font-size="16" fill="#9A978F">Stricter prompt contracts + evals</text>
+<line x1="72" y1="4838" x2="1368" y2="4838" stroke="#232327"/>
+<text x="72" y="4876" class="ss" font-size="18" fill="#EDEAE3" font-weight="500">Canvas waveform, not React state</text>
+<text x="512" y="4876" class="ss" font-size="16" fill="#9A978F">60fps with zero re-renders</text>
+<text x="952" y="4876" class="ss" font-size="16" fill="#9A978F">Manual ARIA live-region labels</text>
+<line x1="72" y1="4902" x2="1368" y2="4902" stroke="#232327"/>
+<text x="512" y="4980" class="mn" font-size="11" fill="#FF5B2E">08 — SCREENS</text>
+<g transform="translate(72 5020) scale(0.98)"><rect x="0" y="0" width="856" height="560" rx="16" fill="#121214" stroke="#232327" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#0E0E10" stroke="#26262A" /><circle cx="60" cy="60" r="4" fill="#2A2A2E"/><circle cx="74" cy="60" r="4" fill="#2A2A2E"/><circle cx="88" cy="60" r="4" fill="#2A2A2E"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#5E5C57" text-anchor="middle">COACH — MOCK INTERVIEW · SYSTEM DESIGN</text><line x1="40" y1="80" x2="816" y2="80" stroke="#1E1E22"/><rect x="684" y="50" width="112" height="22" rx="11" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.12" stroke-opacity="0.4" /><circle cx="698" cy="61" r="3.5" fill="#FF5B2E"/><text x="708" y="65" class="mn" font-size="9.5" fill="#FF5B2E">LIVE 02:14</text><rect x="64" y="104" width="392" height="66" rx="14" fill="#B9C7FF" fill-opacity="0.08" /><text x="80" y="126" class="mn" font-size="9.5" fill="#B9C7FF">COACH</text><text x="80" y="152" class="ss" font-size="14" fill="#EDEAE3">Walk me through how you'd design a URL shortener.</text><rect x="140" y="184" width="380" height="92" rx="14" fill="#1C1C20" /><text x="156" y="212" class="ss" font-size="14" fill="#EDEAE3">So, <tspan fill="#FF5B2E" text-decoration="underline">um</tspan>, I think the main thing is the</text><text x="156" y="234" class="ss" font-size="14" fill="#EDEAE3">hashing strategy, <tspan fill="#FF5B2E" text-decoration="underline">like</tspan>, base62 on an ID…</text><text x="156" y="262" class="mn" font-size="9.5" fill="#5E5C57">142 WPM · 2 FILLERS · 0:41</text><rect x="64" y="292" width="456" height="62" rx="14" fill="#B9C7FF" stroke="#B9C7FF" fill-opacity="0.05" stroke-opacity="0.35" /><text x="80" y="314" class="mn" font-size="9.5" fill="#B9C7FF">LIVE TIP ✦</text><text x="80" y="338" class="ss" font-size="14" fill="#EDEAE3">Lead with the decision, then the why. Drop “um”.</text><rect x="64" y="421.0" width="3" height="18.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="70" y="415.2" width="3" height="29.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="76" y="410.1" width="3" height="39.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="82" y="397.8" width="3" height="64.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="88" y="392.9" width="3" height="74.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="94" y="410.5" width="3" height="39.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="100" y="413.8" width="3" height="32.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="106" y="397.4" width="3" height="65.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="112" y="417.3" width="3" height="25.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="118" y="422.8" width="3" height="14.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="124" y="402.4" width="3" height="55.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="130" y="404.4" width="3" height="51.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="136" y="388.1" width="3" height="83.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="142" y="397.0" width="3" height="65.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="148" y="393.2" width="3" height="73.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="154" y="411.5" width="3" height="37.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="160" y="406.6" width="3" height="46.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="166" y="414.0" width="3" height="32.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="172" y="415.3" width="3" height="29.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="178" y="401.9" width="3" height="56.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="184" y="395.8" width="3" height="68.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="190" y="410.8" width="3" height="38.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="196" y="388.2" width="3" height="83.6" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="202" y="396.9" width="3" height="66.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="208" y="410.2" width="3" height="39.6" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="214" y="421.1" width="3" height="17.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="220" y="416.8" width="3" height="26.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="226" y="411.7" width="3" height="36.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="232" y="397.9" width="3" height="64.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="238" y="386.8" width="3" height="86.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="244" y="389.3" width="3" height="81.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="250" y="384.5" width="3" height="91.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="256" y="405.1" width="3" height="49.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="262" y="403.5" width="3" height="53.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="268" y="419.0" width="3" height="22.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="274" y="409.4" width="3" height="41.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="280" y="398.6" width="3" height="62.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="286" y="411.9" width="3" height="36.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="292" y="408.5" width="3" height="43.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="298" y="405.7" width="3" height="48.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="304" y="386.0" width="3" height="88.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="310" y="407.2" width="3" height="45.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="316" y="411.9" width="3" height="36.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="322" y="421.9" width="3" height="16.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="328" y="410.9" width="3" height="38.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="334" y="406.3" width="3" height="47.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="340" y="402.8" width="3" height="54.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="346" y="393.5" width="3" height="73.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="352" y="395.1" width="3" height="69.8" rx="1.5" fill="#FF5B2E" /><rect x="358" y="391.6" width="3" height="76.8" rx="1.5" fill="#FF5B2E" /><rect x="364" y="406.1" width="3" height="47.9" rx="1.5" fill="#FF5B2E" /><rect x="370" y="413.8" width="3" height="32.5" rx="1.5" fill="#FF5B2E" /><rect x="376" y="410.3" width="3" height="39.4" rx="1.5" fill="#FF5B2E" /><rect x="382" y="395.9" width="3" height="68.1" rx="1.5" fill="#FF5B2E" /><rect x="388" y="395.5" width="3" height="68.9" rx="1.5" fill="#FF5B2E" /><rect x="394" y="407.6" width="3" height="44.8" rx="1.5" fill="#FF5B2E" /><rect x="400" y="385.0" width="3" height="90.1" rx="1.5" fill="#FF5B2E" /><rect x="406" y="386.1" width="3" height="87.7" rx="1.5" fill="#FF5B2E" /><rect x="412" y="396.4" width="3" height="67.3" rx="1.5" fill="#FF5B2E" /><rect x="418" y="413.0" width="3" height="34.1" rx="1.5" fill="#FF5B2E" /><rect x="424" y="417.8" width="3" height="24.5" rx="1.5" fill="#FF5B2E" /><rect x="430" y="416.2" width="3" height="27.7" rx="1.5" fill="#FF5B2E" /><rect x="436" y="394.7" width="3" height="70.5" rx="1.5" fill="#FF5B2E" /><rect x="442" y="395.9" width="3" height="68.1" rx="1.5" fill="#FF5B2E" /><rect x="448" y="403.2" width="3" height="53.5" rx="1.5" fill="#FF5B2E" /><rect x="454" y="411.3" width="3" height="37.4" rx="1.5" fill="#FF5B2E" /><rect x="460" y="393.1" width="3" height="73.8" rx="1.5" fill="#FF5B2E" /><rect x="466" y="400.2" width="3" height="59.5" rx="1.5" fill="#FF5B2E" /><rect x="472" y="423.2" width="3" height="13.7" rx="1.5" fill="#FF5B2E" /><rect x="478" y="410.9" width="3" height="38.3" rx="1.5" fill="#FF5B2E" /><rect x="484" y="408.7" width="3" height="42.5" rx="1.5" fill="#FF5B2E" /><rect x="490" y="410.3" width="3" height="39.4" rx="1.5" fill="#FF5B2E" /><rect x="496" y="403.4" width="3" height="53.3" rx="1.5" fill="#FF5B2E" /><rect x="502" y="387.9" width="3" height="84.1" rx="1.5" fill="#FF5B2E" /><rect x="508" y="388.9" width="3" height="82.1" rx="1.5" fill="#FF5B2E" /><rect x="514" y="416.5" width="3" height="27.0" rx="1.5" fill="#FF5B2E" /><line x1="540" y1="80" x2="540" y2="520" stroke="#1E1E22"/><text x="564" y="104" class="mn" font-size="9.5" fill="#5E5C57">SESSION SCORE</text><circle cx="668" cy="196" r="62" fill="none" stroke="#232327" stroke-width="10"/><circle cx="668" cy="196" r="62" fill="none" stroke="#FF5B2E" stroke-width="10" stroke-linecap="round" stroke-dasharray="335.0 389.6" transform="rotate(-90 668 196)"/><text x="668" y="208" class="ss" font-size="40" fill="#EDEAE3" font-weight="500" text-anchor="middle" letter-spacing="-1.5">86</text><text x="668" y="228" class="mn" font-size="9" fill="#5E5C57" text-anchor="middle">CLARITY</text><line x1="564" y1="280" x2="796" y2="280" stroke="#1E1E22"/><text x="564" y="304" class="ss" font-size="14" fill="#9A978F">Pace</text><text x="796" y="304" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">142 wpm</text><line x1="564" y1="324" x2="796" y2="324" stroke="#1E1E22"/><text x="564" y="348" class="ss" font-size="14" fill="#9A978F">Filler words</text><text x="796" y="348" class="ss" font-size="14" fill="#7BD88F" text-anchor="end">3 ↓</text><line x1="564" y1="368" x2="796" y2="368" stroke="#1E1E22"/><text x="564" y="392" class="ss" font-size="14" fill="#9A978F">Confidence</text><text x="796" y="392" class="ss" font-size="14" fill="#7BD88F" text-anchor="end">rising</text><line x1="564" y1="412" x2="796" y2="412" stroke="#1E1E22"/><text x="564" y="436" class="ss" font-size="14" fill="#9A978F">Structure</text><text x="796" y="436" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">STAR ✓</text><rect x="564" y="470" width="232" height="36" rx="18" fill="#EDEAE3" /><text x="680" y="493" class="ss" font-size="13" fill="#0B0B0C" font-weight="500" text-anchor="middle">End &amp; get report</text></g>
+<g transform="translate(952 5020) scale(0.48598130841121495)"><rect x="0" y="0" width="856" height="560" rx="16" fill="#121214" stroke="#232327" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#0E0E10" stroke="#26262A" /><circle cx="60" cy="60" r="4" fill="#2A2A2E"/><circle cx="74" cy="60" r="4" fill="#2A2A2E"/><circle cx="88" cy="60" r="4" fill="#2A2A2E"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#5E5C57" text-anchor="middle">COACH — MOCK INTERVIEW · SYSTEM DESIGN</text><line x1="40" y1="80" x2="816" y2="80" stroke="#1E1E22"/><rect x="684" y="50" width="112" height="22" rx="11" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.12" stroke-opacity="0.4" /><circle cx="698" cy="61" r="3.5" fill="#FF5B2E"/><text x="708" y="65" class="mn" font-size="9.5" fill="#FF5B2E">LIVE 02:14</text><rect x="64" y="104" width="392" height="66" rx="14" fill="#B9C7FF" fill-opacity="0.08" /><text x="80" y="126" class="mn" font-size="9.5" fill="#B9C7FF">COACH</text><text x="80" y="152" class="ss" font-size="14" fill="#EDEAE3">Walk me through how you'd design a URL shortener.</text><rect x="140" y="184" width="380" height="92" rx="14" fill="#1C1C20" /><text x="156" y="212" class="ss" font-size="14" fill="#EDEAE3">So, <tspan fill="#FF5B2E" text-decoration="underline">um</tspan>, I think the main thing is the</text><text x="156" y="234" class="ss" font-size="14" fill="#EDEAE3">hashing strategy, <tspan fill="#FF5B2E" text-decoration="underline">like</tspan>, base62 on an ID…</text><text x="156" y="262" class="mn" font-size="9.5" fill="#5E5C57">142 WPM · 2 FILLERS · 0:41</text><rect x="64" y="292" width="456" height="62" rx="14" fill="#B9C7FF" stroke="#B9C7FF" fill-opacity="0.05" stroke-opacity="0.35" /><text x="80" y="314" class="mn" font-size="9.5" fill="#B9C7FF">LIVE TIP ✦</text><text x="80" y="338" class="ss" font-size="14" fill="#EDEAE3">Lead with the decision, then the why. Drop “um”.</text><rect x="64" y="421.0" width="3" height="18.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="70" y="415.2" width="3" height="29.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="76" y="410.1" width="3" height="39.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="82" y="397.8" width="3" height="64.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="88" y="392.9" width="3" height="74.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="94" y="410.5" width="3" height="39.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="100" y="413.8" width="3" height="32.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="106" y="397.4" width="3" height="65.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="112" y="417.3" width="3" height="25.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="118" y="422.8" width="3" height="14.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="124" y="402.4" width="3" height="55.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="130" y="404.4" width="3" height="51.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="136" y="388.1" width="3" height="83.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="142" y="397.0" width="3" height="65.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="148" y="393.2" width="3" height="73.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="154" y="411.5" width="3" height="37.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="160" y="406.6" width="3" height="46.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="166" y="414.0" width="3" height="32.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="172" y="415.3" width="3" height="29.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="178" y="401.9" width="3" height="56.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="184" y="395.8" width="3" height="68.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="190" y="410.8" width="3" height="38.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="196" y="388.2" width="3" height="83.6" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="202" y="396.9" width="3" height="66.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="208" y="410.2" width="3" height="39.6" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="214" y="421.1" width="3" height="17.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="220" y="416.8" width="3" height="26.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="226" y="411.7" width="3" height="36.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="232" y="397.9" width="3" height="64.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="238" y="386.8" width="3" height="86.5" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="244" y="389.3" width="3" height="81.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="250" y="384.5" width="3" height="91.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="256" y="405.1" width="3" height="49.9" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="262" y="403.5" width="3" height="53.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="268" y="419.0" width="3" height="22.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="274" y="409.4" width="3" height="41.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="280" y="398.6" width="3" height="62.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="286" y="411.9" width="3" height="36.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="292" y="408.5" width="3" height="43.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="298" y="405.7" width="3" height="48.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="304" y="386.0" width="3" height="88.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="310" y="407.2" width="3" height="45.7" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="316" y="411.9" width="3" height="36.2" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="322" y="421.9" width="3" height="16.1" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="328" y="410.9" width="3" height="38.3" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="334" y="406.3" width="3" height="47.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="340" y="402.8" width="3" height="54.4" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="346" y="393.5" width="3" height="73.0" rx="1.5" fill="#EDEAE3" fill-opacity="0.25" /><rect x="352" y="395.1" width="3" height="69.8" rx="1.5" fill="#FF5B2E" /><rect x="358" y="391.6" width="3" height="76.8" rx="1.5" fill="#FF5B2E" /><rect x="364" y="406.1" width="3" height="47.9" rx="1.5" fill="#FF5B2E" /><rect x="370" y="413.8" width="3" height="32.5" rx="1.5" fill="#FF5B2E" /><rect x="376" y="410.3" width="3" height="39.4" rx="1.5" fill="#FF5B2E" /><rect x="382" y="395.9" width="3" height="68.1" rx="1.5" fill="#FF5B2E" /><rect x="388" y="395.5" width="3" height="68.9" rx="1.5" fill="#FF5B2E" /><rect x="394" y="407.6" width="3" height="44.8" rx="1.5" fill="#FF5B2E" /><rect x="400" y="385.0" width="3" height="90.1" rx="1.5" fill="#FF5B2E" /><rect x="406" y="386.1" width="3" height="87.7" rx="1.5" fill="#FF5B2E" /><rect x="412" y="396.4" width="3" height="67.3" rx="1.5" fill="#FF5B2E" /><rect x="418" y="413.0" width="3" height="34.1" rx="1.5" fill="#FF5B2E" /><rect x="424" y="417.8" width="3" height="24.5" rx="1.5" fill="#FF5B2E" /><rect x="430" y="416.2" width="3" height="27.7" rx="1.5" fill="#FF5B2E" /><rect x="436" y="394.7" width="3" height="70.5" rx="1.5" fill="#FF5B2E" /><rect x="442" y="395.9" width="3" height="68.1" rx="1.5" fill="#FF5B2E" /><rect x="448" y="403.2" width="3" height="53.5" rx="1.5" fill="#FF5B2E" /><rect x="454" y="411.3" width="3" height="37.4" rx="1.5" fill="#FF5B2E" /><rect x="460" y="393.1" width="3" height="73.8" rx="1.5" fill="#FF5B2E" /><rect x="466" y="400.2" width="3" height="59.5" rx="1.5" fill="#FF5B2E" /><rect x="472" y="423.2" width="3" height="13.7" rx="1.5" fill="#FF5B2E" /><rect x="478" y="410.9" width="3" height="38.3" rx="1.5" fill="#FF5B2E" /><rect x="484" y="408.7" width="3" height="42.5" rx="1.5" fill="#FF5B2E" /><rect x="490" y="410.3" width="3" height="39.4" rx="1.5" fill="#FF5B2E" /><rect x="496" y="403.4" width="3" height="53.3" rx="1.5" fill="#FF5B2E" /><rect x="502" y="387.9" width="3" height="84.1" rx="1.5" fill="#FF5B2E" /><rect x="508" y="388.9" width="3" height="82.1" rx="1.5" fill="#FF5B2E" /><rect x="514" y="416.5" width="3" height="27.0" rx="1.5" fill="#FF5B2E" /><line x1="540" y1="80" x2="540" y2="520" stroke="#1E1E22"/><text x="564" y="104" class="mn" font-size="9.5" fill="#5E5C57">SESSION SCORE</text><circle cx="668" cy="196" r="62" fill="none" stroke="#232327" stroke-width="10"/><circle cx="668" cy="196" r="62" fill="none" stroke="#FF5B2E" stroke-width="10" stroke-linecap="round" stroke-dasharray="335.0 389.6" transform="rotate(-90 668 196)"/><text x="668" y="208" class="ss" font-size="40" fill="#EDEAE3" font-weight="500" text-anchor="middle" letter-spacing="-1.5">86</text><text x="668" y="228" class="mn" font-size="9" fill="#5E5C57" text-anchor="middle">CLARITY</text><line x1="564" y1="280" x2="796" y2="280" stroke="#1E1E22"/><text x="564" y="304" class="ss" font-size="14" fill="#9A978F">Pace</text><text x="796" y="304" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">142 wpm</text><line x1="564" y1="324" x2="796" y2="324" stroke="#1E1E22"/><text x="564" y="348" class="ss" font-size="14" fill="#9A978F">Filler words</text><text x="796" y="348" class="ss" font-size="14" fill="#7BD88F" text-anchor="end">3 ↓</text><line x1="564" y1="368" x2="796" y2="368" stroke="#1E1E22"/><text x="564" y="392" class="ss" font-size="14" fill="#9A978F">Confidence</text><text x="796" y="392" class="ss" font-size="14" fill="#7BD88F" text-anchor="end">rising</text><line x1="564" y1="412" x2="796" y2="412" stroke="#1E1E22"/><text x="564" y="436" class="ss" font-size="14" fill="#9A978F">Structure</text><text x="796" y="436" class="ss" font-size="14" fill="#EDEAE3" text-anchor="end">STAR ✓</text><rect x="564" y="470" width="232" height="36" rx="18" fill="#EDEAE3" /><text x="680" y="493" class="ss" font-size="13" fill="#0B0B0C" font-weight="500" text-anchor="middle">End &amp; get report</text></g>
+<rect x="952" y="5320" width="416" height="254" rx="16" fill="#121214" stroke="#232327" />
+<text x="976" y="5352" class="mn" font-size="9.5" fill="#5E5C57">REPORT · SHAREABLE</text>
+<text x="976" y="5400" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">You led with decisions 4× more</text>
+<text x="976" y="5426" class="ss" font-size="20" fill="#9A978F" font-weight="500">often than last week.</text>
+<path d="M976 5540 L1036 5528 L1096 5532 L1156 5500 L1216 5492 L1276 5470 L1336 5456" fill="none" stroke="#FF5B2E" stroke-width="2" />
+<circle cx="976" cy="5540" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<circle cx="1036" cy="5528" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<circle cx="1096" cy="5532" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<circle cx="1156" cy="5500" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<circle cx="1216" cy="5492" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<circle cx="1276" cy="5470" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<circle cx="1336" cy="5456" r="3.5" fill="#0B0B0C" stroke="#FF5B2E" stroke-width="1.5"/>
+<text x="72" y="5620" class="mn" font-size="9.5" fill="#3A3935">GALLERY · IMAGES REVEAL WITH CLIP-PATH, CLICK TO EXPAND (SHARED LAYOUT)</text>
+<text x="512" y="5720" class="mn" font-size="11" fill="#FF5B2E">09 — RESULTS</text>
+<line x1="72" y1="5760" x2="378" y2="5760" stroke="#34343A"/>
+<text x="69" y="5850" class="ss" font-size="76" fill="#FF5B2E" font-weight="500" letter-spacing="-3.4">&lt;300ms</text>
+<text x="72" y="5886" class="mn" font-size="10" fill="#5E5C57">P95 SPEECH → TIP</text>
+<line x1="402" y1="5760" x2="708" y2="5760" stroke="#34343A"/>
+<text x="399" y="5850" class="ss" font-size="76" fill="#EDEAE3" font-weight="500" letter-spacing="-3.4">98</text>
+<text x="402" y="5886" class="mn" font-size="10" fill="#5E5C57">LIGHTHOUSE PERF</text>
+<line x1="732" y1="5760" x2="1038" y2="5760" stroke="#34343A"/>
+<text x="729" y="5850" class="ss" font-size="76" fill="#EDEAE3" font-weight="500" letter-spacing="-3.4">4.7/5</text>
+<text x="732" y="5886" class="mn" font-size="10" fill="#5E5C57">BETA TESTER RATING</text>
+<line x1="1062" y1="5760" x2="1368" y2="5760" stroke="#34343A"/>
+<text x="1059" y="5850" class="ss" font-size="76" fill="#EDEAE3" font-weight="500" letter-spacing="-3.4">−41%</text>
+<text x="1062" y="5886" class="mn" font-size="10" fill="#5E5C57">FILLER WORDS · 5 SESSIONS</text>
+<text x="72" y="5926" class="mn" font-size="9" fill="#3A3935">ALL FIGURES ARE SAMPLE PLACEHOLDERS — REPLACE WITH MEASURED VALUES</text>
+<text x="512" y="6000" class="mn" font-size="11" fill="#FF5B2E">10 — LESSONS LEARNED</text>
+<text x="512" y="6056" class="sr" font-size="28" fill="#FF5B2E" font-style="italic">1.</text>
+<text x="552" y="6056" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">Latency is the UX.</text>
+<text x="552" y="6080" class="ss" font-size="15" fill="#9A978F">A great tip that arrives after you've moved on is noise. I cut scope to hit 300ms.</text>
+<text x="512" y="6118" class="sr" font-size="28" fill="#FF5B2E" font-style="italic">2.</text>
+<text x="552" y="6118" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">Design for the model being wrong.</text>
+<text x="552" y="6142" class="ss" font-size="15" fill="#9A978F">Every tip shows its evidence (the exact words), so users can disagree.</text>
+<text x="512" y="6180" class="sr" font-size="28" fill="#FF5B2E" font-style="italic">3.</text>
+<text x="552" y="6180" class="ss" font-size="20" fill="#EDEAE3" font-weight="500">Evals are tests.</text>
+<text x="552" y="6204" class="ss" font-size="15" fill="#9A978F">Prompt changes ship behind a 40-case eval suite, just like code ships behind CI.</text>
+<line x1="72" y1="6300" x2="1368" y2="6300" stroke="#34343A"/>
+<text x="72" y="6344" class="mn" font-size="10" fill="#5E5C57">NEXT CASE — 02 / 04</text>
+<text x="62" y="6460" class="ss" font-size="110" fill="#EDEAE3" font-weight="500" letter-spacing="-4.5">Financial Peace India <tspan fill="#FF5B2E">→</tspan></text>
+</svg>

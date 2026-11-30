@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2360" viewBox="0 0 1600 2360">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5E5C57"/></marker></defs>
+<rect width="1600" height="2360" fill="#0E0D10"/>
+<text x="80" y="92" class="mn" font-size="10" fill="#FF2E88" >19 · ENGINEERING ARCHITECTURE</text>
+<text x="1520" y="92" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >NEXT.JS 15 · APP ROUTER · RSC-FIRST</text>
+<line x1="80" y1="112" x2="1520" y2="112" stroke="#29242E"/>
+<text x="76" y="200" class="ss" font-size="60" fill="#F7F1EA" font-weight="800" >BUILT LIKE A <tspan class="sr" font-style="italic" font-weight="400" font-size="88" fill="#FF2E88">product.</tspan></text>
+<rect x="80" y="260" width="640" height="1300" rx="20" fill="#151318" stroke="#29242E" />
+<text x="112" y="300" class="mn" font-size="11" fill="#F7F1EA" >FOLDER STRUCTURE</text>
+<text x="112" y="340" class="mn" font-size="11" fill="#F7F1EA" >app/</text>
+<line x1="122" y1="368" x2="134" y2="368" stroke="#3A3340"/>
+<text x="140" y="373" class="mn" font-size="11" fill="#F7F1EA" >(site)/</text>
+<line x1="150" y1="401" x2="162" y2="401" stroke="#3A3340"/>
+<text x="168" y="406" class="mn" font-size="11" fill="#ABA2B3" >layout.tsx</text>
+<text x="688" y="406" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >nav, footer, providers</text>
+<line x1="150" y1="434" x2="162" y2="434" stroke="#3A3340"/>
+<text x="168" y="439" class="mn" font-size="11" fill="#ABA2B3" >page.tsx</text>
+<text x="688" y="439" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >home — RSC</text>
+<line x1="150" y1="467" x2="162" y2="467" stroke="#3A3340"/>
+<text x="168" y="472" class="mn" font-size="11" fill="#ABA2B3" >work/[slug]/page.tsx</text>
+<text x="688" y="472" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >case study</text>
+<line x1="150" y1="500" x2="162" y2="500" stroke="#3A3340"/>
+<text x="168" y="505" class="mn" font-size="11" fill="#ABA2B3" >writing/[slug]/page.tsx</text>
+<text x="688" y="505" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >MDX article</text>
+<line x1="150" y1="533" x2="162" y2="533" stroke="#3A3340"/>
+<text x="168" y="538" class="mn" font-size="11" fill="#ABA2B3" >lab/[slug]/page.tsx</text>
+<line x1="150" y1="566" x2="162" y2="566" stroke="#3A3340"/>
+<text x="168" y="571" class="mn" font-size="11" fill="#ABA2B3" >about/page.tsx</text>
+<line x1="122" y1="599" x2="134" y2="599" stroke="#3A3340"/>
+<text x="140" y="604" class="mn" font-size="11" fill="#19E3FF" >api/mochi/route.ts</text>
+<text x="688" y="604" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >edge · Mochi's brain</text>
+<line x1="122" y1="632" x2="134" y2="632" stroke="#3A3340"/>
+<text x="140" y="637" class="mn" font-size="11" fill="#ABA2B3" >og/[slug]/route.tsx</text>
+<text x="688" y="637" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >OG images</text>
+<line x1="122" y1="665" x2="134" y2="665" stroke="#3A3340"/>
+<text x="140" y="670" class="mn" font-size="11" fill="#ABA2B3" >sitemap.ts · robots.ts · rss.xml/</text>
+<text x="112" y="703" class="mn" font-size="11" fill="#F7F1EA" >components/</text>
+<line x1="122" y1="731" x2="134" y2="731" stroke="#3A3340"/>
+<text x="140" y="736" class="mn" font-size="11" fill="#F7F1EA" >ui/</text>
+<text x="688" y="736" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >shadcn, restyled</text>
+<line x1="150" y1="764" x2="162" y2="764" stroke="#3A3340"/>
+<text x="168" y="769" class="mn" font-size="11" fill="#ABA2B3" >button · badge · dialog · command</text>
+<line x1="122" y1="797" x2="134" y2="797" stroke="#3A3340"/>
+<text x="140" y="802" class="mn" font-size="11" fill="#F7F1EA" >sections/</text>
+<text x="688" y="802" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >Hero, About, Work…</text>
+<line x1="122" y1="830" x2="134" y2="830" stroke="#3A3340"/>
+<text x="140" y="835" class="mn" font-size="11" fill="#F7F1EA" >motion/</text>
+<text x="688" y="835" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >client islands</text>
+<line x1="150" y1="863" x2="162" y2="863" stroke="#3A3340"/>
+<text x="168" y="868" class="mn" font-size="11" fill="#ABA2B3" >reveal.tsx · magnetic.tsx · cursor.tsx</text>
+<line x1="150" y1="896" x2="162" y2="896" stroke="#3A3340"/>
+<text x="168" y="901" class="mn" font-size="11" fill="#ABA2B3" >tilt-card.tsx · page-transition.tsx</text>
+<line x1="122" y1="929" x2="134" y2="929" stroke="#3A3340"/>
+<text x="140" y="934" class="mn" font-size="11" fill="#19E3FF" >mochi/</text>
+<text x="688" y="934" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >the AI dog</text>
+<line x1="150" y1="962" x2="162" y2="962" stroke="#3A3340"/>
+<text x="168" y="967" class="mn" font-size="11" fill="#ABA2B3" >mochi.riv · mochi-svg.tsx</text>
+<text x="688" y="967" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >Rive + SVG fallback</text>
+<line x1="150" y1="995" x2="162" y2="995" stroke="#3A3340"/>
+<text x="168" y="1000" class="mn" font-size="11" fill="#ABA2B3" >use-mochi.ts · mochi-provider.tsx</text>
+<text x="688" y="1000" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >state machine</text>
+<line x1="122" y1="1028" x2="134" y2="1028" stroke="#3A3340"/>
+<text x="140" y="1033" class="mn" font-size="11" fill="#F7F1EA" >canvas/</text>
+<text x="688" y="1033" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >lazy, ssr:false</text>
+<line x1="150" y1="1061" x2="162" y2="1061" stroke="#3A3340"/>
+<text x="168" y="1066" class="mn" font-size="11" fill="#ABA2B3" >neural-field.tsx (R3F)</text>
+<text x="112" y="1099" class="mn" font-size="11" fill="#F7F1EA" >content/</text>
+<text x="688" y="1099" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >MDX + typed data</text>
+<line x1="122" y1="1127" x2="134" y2="1127" stroke="#3A3340"/>
+<text x="140" y="1132" class="mn" font-size="11" fill="#ABA2B3" >work/*.mdx · writing/*.mdx · lab/*.mdx</text>
+<line x1="122" y1="1160" x2="134" y2="1160" stroke="#3A3340"/>
+<text x="140" y="1165" class="mn" font-size="11" fill="#ABA2B3" >profile.ts · experience.ts</text>
+<text x="112" y="1198" class="mn" font-size="11" fill="#F7F1EA" >lib/</text>
+<line x1="122" y1="1226" x2="134" y2="1226" stroke="#3A3340"/>
+<text x="140" y="1231" class="mn" font-size="11" fill="#ABA2B3" >motion.ts</text>
+<text x="688" y="1231" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >easings, variants</text>
+<line x1="122" y1="1259" x2="134" y2="1259" stroke="#3A3340"/>
+<text x="140" y="1264" class="mn" font-size="11" fill="#ABA2B3" >lenis.ts · gsap.ts</text>
+<line x1="122" y1="1292" x2="134" y2="1292" stroke="#3A3340"/>
+<text x="140" y="1297" class="mn" font-size="11" fill="#F7F1EA" >ai/</text>
+<text x="688" y="1297" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >prompt, retrieval</text>
+<line x1="122" y1="1325" x2="134" y2="1325" stroke="#3A3340"/>
+<text x="140" y="1330" class="mn" font-size="11" fill="#ABA2B3" >seo.ts · utils.ts</text>
+<text x="112" y="1363" class="mn" font-size="11" fill="#F7F1EA" >styles/</text>
+<line x1="122" y1="1391" x2="134" y2="1391" stroke="#3A3340"/>
+<text x="140" y="1396" class="mn" font-size="11" fill="#ABA2B3" >tokens.css</text>
+<text x="688" y="1396" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >CSS vars → Tailwind</text>
+<text x="112" y="1429" class="mn" font-size="11" fill="#F7F1EA" >public/</text>
+<line x1="122" y1="1457" x2="134" y2="1457" stroke="#3A3340"/>
+<text x="140" y="1462" class="mn" font-size="11" fill="#ABA2B3" >fonts/ · images/ · Urja-Modi-Resume.pdf</text>
+<text x="112" y="1495" class="mn" font-size="11" fill="#F7F1EA" >tests/</text>
+<text x="688" y="1495" class="ss" font-size="12.5" fill="#6E6676" text-anchor="end" >Playwright + axe</text>
+<rect x="760" y="260" width="760" height="600" rx="20" fill="#151318" stroke="#29242E" />
+<text x="792" y="300" class="mn" font-size="11" fill="#F7F1EA" >RENDERING MODEL — SERVER FIRST, CLIENT ISLANDS</text>
+<rect x="792" y="330" width="696" height="300" rx="14" fill="#5FF5D6" stroke="#5FF5D6" fill-opacity="0.04" stroke-opacity="0.3" />
+<text x="812" y="360" class="mn" font-size="10" fill="#5FF5D6" >SERVER COMPONENTS (0 KB JS)</text>
+<text x="812" y="394" class="ss" font-size="15" fill="#ABA2B3" >Layout · Nav shell · Sections</text>
+<text x="812" y="420" class="ss" font-size="15" fill="#ABA2B3" >Case-study MDX · Articles</text>
+<text x="812" y="446" class="ss" font-size="15" fill="#ABA2B3" >Experience · Archive table</text>
+<text x="812" y="472" class="ss" font-size="15" fill="#ABA2B3" >Metadata · JSON-LD</text>
+<rect x="1192" y="360" width="108" height="44" rx="12" fill="#FF2E88" stroke="#FF2E88" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1246" y="388" class="ss" font-size="13" fill="#F7F1EA" text-anchor="middle" >Reveal</text>
+<rect x="1310" y="360" width="108" height="44" rx="12" fill="#FF2E88" stroke="#FF2E88" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1364" y="388" class="ss" font-size="13" fill="#F7F1EA" text-anchor="middle" >Magnetic</text>
+<rect x="1192" y="420" width="108" height="44" rx="12" fill="#FF2E88" stroke="#FF2E88" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1246" y="448" class="ss" font-size="13" fill="#F7F1EA" text-anchor="middle" >Cursor</text>
+<rect x="1310" y="420" width="108" height="44" rx="12" fill="#FF2E88" stroke="#FF2E88" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1364" y="448" class="ss" font-size="13" fill="#F7F1EA" text-anchor="middle" >Tilt</text>
+<rect x="1192" y="480" width="108" height="44" rx="12" fill="#FF2E88" stroke="#FF2E88" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1246" y="508" class="ss" font-size="13" fill="#F7F1EA" text-anchor="middle" >Mochi</text>
+<rect x="1310" y="480" width="108" height="44" rx="12" fill="#FF2E88" stroke="#FF2E88" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1364" y="508" class="ss" font-size="13" fill="#F7F1EA" text-anchor="middle" >Theme</text>
+<text x="1192" y="600" class="mn" font-size="9.5" fill="#FF2E88" >CLIENT ISLANDS · 'USE CLIENT'</text>
+<rect x="792" y="650" width="696" height="180" rx="14" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.04" stroke-opacity="0.3" />
+<text x="812" y="680" class="mn" font-size="10" fill="#19E3FF" >LAZY (DYNAMIC IMPORT, IN-VIEW)</text>
+<text x="812" y="714" class="ss" font-size="15" fill="#ABA2B3" >R3F neural field — next/dynamic, ssr:false, poster first</text>
+<text x="812" y="740" class="ss" font-size="15" fill="#ABA2B3" >GSAP + ScrollTrigger — loaded on first scroll</text>
+<text x="812" y="766" class="ss" font-size="15" fill="#ABA2B3" >Lab experiments — per-route chunks</text>
+<text x="812" y="792" class="ss" font-size="15" fill="#ABA2B3" >Charts in case studies — island on visibility</text>
+<rect x="760" y="880" width="760" height="680" rx="20" fill="#151318" stroke="#29242E" />
+<text x="792" y="920" class="mn" font-size="11" fill="#F7F1EA" >FRAMER MOTION + GSAP + LENIS — IMPLEMENTATION PLAN</text>
+<text x="792" y="972" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >1</text>
+<text x="832" y="966" class="mn" font-size="13" fill="#F7F1EA" >LazyMotion + domAnimation</text>
+<text x="832" y="990" class="ss" font-size="14" fill="#ABA2B3" >Use m.* components; ~15 KB instead of ~34 KB.</text>
+<text x="792" y="1036" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >2</text>
+<text x="832" y="1030" class="mn" font-size="13" fill="#F7F1EA" >&lt;MotionConfig reducedMotion="user"&gt;</text>
+<text x="832" y="1054" class="ss" font-size="14" fill="#ABA2B3" >One switch honours OS settings everywhere.</text>
+<text x="792" y="1100" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >3</text>
+<text x="832" y="1094" class="mn" font-size="13" fill="#F7F1EA" >lib/motion.ts</text>
+<text x="832" y="1118" class="ss" font-size="14" fill="#ABA2B3" >Shared easings, durations, variants (fadeUp, mask, stagger).</text>
+<text x="792" y="1164" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >4</text>
+<text x="832" y="1158" class="mn" font-size="13" fill="#F7F1EA" >&lt;Reveal&gt; primitive</text>
+<text x="832" y="1182" class="ss" font-size="14" fill="#ABA2B3" >whileInView + viewport {once, margin −10%} for every block.</text>
+<text x="792" y="1228" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >5</text>
+<text x="832" y="1222" class="mn" font-size="13" fill="#F7F1EA" >layoutId + View Transitions</text>
+<text x="832" y="1246" class="ss" font-size="14" fill="#ABA2B3" >Card → case-study title morph; nav pill highlight.</text>
+<text x="792" y="1292" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >6</text>
+<text x="832" y="1286" class="mn" font-size="13" fill="#F7F1EA" >useSpring for pointer FX</text>
+<text x="832" y="1310" class="ss" font-size="14" fill="#ABA2B3" >Magnetic, cursor, tilt — no React re-render per frame.</text>
+<text x="792" y="1356" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >7</text>
+<text x="832" y="1350" class="mn" font-size="13" fill="#F7F1EA" >GSAP only for scrub</text>
+<text x="832" y="1374" class="ss" font-size="14" fill="#ABA2B3" >ScrollTrigger: text scrub, timeline rail, parallax.</text>
+<text x="792" y="1420" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >8</text>
+<text x="832" y="1414" class="mn" font-size="13" fill="#F7F1EA" >Lenis ↔ GSAP ticker</text>
+<text x="832" y="1438" class="ss" font-size="14" fill="#ABA2B3" >lenis.raf on gsap.ticker; ScrollTrigger.update on scroll.</text>
+<text x="792" y="1484" class="sr" font-size="26" fill="#FF2E88" font-style="italic" >9</text>
+<text x="832" y="1478" class="mn" font-size="13" fill="#F7F1EA" >Kill switches</text>
+<text x="832" y="1502" class="ss" font-size="14" fill="#ABA2B3" >Disable on touch, reduced motion, offscreen, low-power.</text>
+<rect x="80" y="1600" width="468" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<text x="108" y="1640" class="mn" font-size="11" fill="#5FF5D6" >PERFORMANCE BUDGET</text>
+<text x="108" y="1682" class="ss" font-size="15" fill="#ABA2B3" >— Lighthouse ≥ 95 every category</text>
+<text x="108" y="1714" class="ss" font-size="15" fill="#ABA2B3" >— LCP &lt; 1.8s · CLS &lt; 0.02 · INP &lt; 150ms</text>
+<text x="108" y="1746" class="ss" font-size="15" fill="#ABA2B3" >— Initial JS &lt; 120 KB gz</text>
+<text x="108" y="1778" class="ss" font-size="15" fill="#ABA2B3" >— next/image AVIF + blur placeholders</text>
+<text x="108" y="1810" class="ss" font-size="15" fill="#ABA2B3" >— next/font self-hosted, subset</text>
+<text x="108" y="1842" class="ss" font-size="15" fill="#ABA2B3" >— Bundle analyzer + Lighthouse CI on PR</text>
+<rect x="566" y="1600" width="468" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<text x="594" y="1640" class="mn" font-size="11" fill="#19E3FF" >SEO</text>
+<text x="594" y="1682" class="ss" font-size="15" fill="#ABA2B3" >— Metadata API per route</text>
+<text x="594" y="1714" class="ss" font-size="15" fill="#ABA2B3" >— Dynamic OG images (edge)</text>
+<text x="594" y="1746" class="ss" font-size="15" fill="#ABA2B3" >— JSON-LD: Person, Article, CreativeWork</text>
+<text x="594" y="1778" class="ss" font-size="15" fill="#ABA2B3" >— sitemap.ts, robots.ts, RSS</text>
+<text x="594" y="1810" class="ss" font-size="15" fill="#ABA2B3" >— Canonical URLs, semantic headings</text>
+<text x="594" y="1842" class="ss" font-size="15" fill="#ABA2B3" >— Fast TTFB via static generation</text>
+<rect x="1052" y="1600" width="468" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<text x="1080" y="1640" class="mn" font-size="11" fill="#FF2E88" >ACCESSIBILITY AA</text>
+<text x="1080" y="1682" class="ss" font-size="15" fill="#ABA2B3" >— Contrast ≥ 4.5:1 for all body text</text>
+<text x="1080" y="1714" class="ss" font-size="15" fill="#ABA2B3" >— Visible :focus-visible rings</text>
+<text x="1080" y="1746" class="ss" font-size="15" fill="#ABA2B3" >— Skip link · landmark regions</text>
+<text x="1080" y="1778" class="ss" font-size="15" fill="#ABA2B3" >— Menu + ⌘K are focus-trapped dialogs</text>
+<text x="1080" y="1810" class="ss" font-size="15" fill="#ABA2B3" >— aria-live for AI answers, toasts</text>
+<text x="1080" y="1842" class="ss" font-size="15" fill="#ABA2B3" >— axe + Playwright in CI</text>
+<rect x="80" y="1950" width="1440" height="330" rx="20" fill="#151318" stroke="#29242E" />
+<text x="112" y="1990" class="mn" font-size="11" fill="#F7F1EA" >CONTENT + AI DATA FLOW</text>
+<rect x="112" y="2030" width="240" height="100" rx="14" fill="#1C1920" stroke="#3A3340" />
+<text x="130" y="2068" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >MDX + typed TS data</text>
+<text x="130" y="2094" class="mn" font-size="9" fill="#6E6676" >CONTENT/ · GIT = CMS</text>
+<line x1="352" y1="2080" x2="392" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="392" y="2030" width="240" height="100" rx="14" fill="#1C1920" stroke="#3A3340" />
+<text x="410" y="2068" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Velite / content-collections</text>
+<text x="410" y="2094" class="mn" font-size="9" fill="#6E6676" >ZOD-VALIDATED AT BUILD</text>
+<line x1="632" y1="2080" x2="672" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="672" y="2030" width="240" height="100" rx="14" fill="#1C1920" stroke="#3A3340" />
+<text x="690" y="2068" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >RSC pages</text>
+<text x="690" y="2094" class="mn" font-size="9" fill="#6E6676" >STATIC HTML AT DEPLOY</text>
+<line x1="912" y1="2080" x2="952" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="952" y="2030" width="240" height="100" rx="14" fill="#1C1920" stroke="#3A3340" />
+<text x="970" y="2068" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Vercel edge CDN</text>
+<text x="970" y="2094" class="mn" font-size="9" fill="#6E6676" >GLOBAL, CACHED</text>
+<line x1="1192" y1="2080" x2="1232" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="1232" y="2030" width="240" height="100" rx="14" fill="#1C1920" stroke="#FF2E88" stroke-opacity="0.6" />
+<text x="1250" y="2068" class="ss" font-size="15" fill="#19E3FF" font-weight="500" >Mochi · /api/mochi</text>
+<text x="1250" y="2094" class="mn" font-size="9" fill="#6E6676" >RAG OVER CONTENT → STREAM</text>
+<text x="112" y="2186" class="ss" font-size="15" fill="#ABA2B3" >Mochi is grounded only in your own content (résumé, case studies, posts) — retrieval over build-time embeddings, streamed with citations,</text>
+<text x="112" y="2212" class="ss" font-size="15" fill="#ABA2B3" >rate-limited at the edge. Deploy: Vercel · preview per PR · Lighthouse CI + Playwright + axe as required checks.</text>
+<rect width="1600" height="2360" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>

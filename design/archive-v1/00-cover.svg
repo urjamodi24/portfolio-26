@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+.sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+.ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/></filter><radialGradient id="cg" cx="1250" cy="300" r="600" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF5B2E" stop-opacity="0.16"/><stop offset="1" stop-color="#FF5B2E" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#EDEAE3" fill-opacity="0.07"/></pattern></defs>
+<rect width="1600" height="1000" fill="#0B0B0C"/>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="url(#dots)" />
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="url(#cg)" />
+<text x="80" y="92" class="mn" font-size="11" fill="#5E5C57">URJA MODI — PORTFOLIO '26 · DESIGN SYSTEM &amp; UI</text>
+<text x="1520" y="92" class="mn" font-size="11" fill="#5E5C57" text-anchor="end">V1.0 · OCT 2026</text>
+<text x="72" y="310" class="ss" font-size="200" fill="#EDEAE3" font-weight="500" letter-spacing="-9">Quiet</text>
+<text x="72" y="490" class="ss" font-size="200" fill="#EDEAE3" font-weight="500" letter-spacing="-9">canvas, <tspan class="sr" font-style="italic" font-weight="400" font-size="220" letter-spacing="-2" fill="#FF5B2E">one signal.</tspan></text>
+<text x="80" y="570" class="ss" font-size="22" fill="#EDEAE3">An editorial, product-minded portfolio for an AI-focused frontend engineer.</text>
+<text x="80" y="602" class="ss" font-size="22" fill="#9A978F">Warm near-black, bone type, one ember accent. Serif italics as the voice. Motion that explains.</text>
+<line x1="80" y1="680" x2="1520" y2="680" stroke="#232327"/>
+<text x="80" y="724" class="mn" font-size="10.5" fill="#FF5B2E">00</text>
+<text x="120" y="725" class="ss" font-size="17" fill="#9A978F">Cover</text>
+<text x="80" y="764" class="mn" font-size="10.5" fill="#FF5B2E">01</text>
+<text x="120" y="765" class="ss" font-size="17" fill="#EDEAE3">Color</text>
+<text x="80" y="804" class="mn" font-size="10.5" fill="#FF5B2E">02</text>
+<text x="120" y="805" class="ss" font-size="17" fill="#EDEAE3">Typography</text>
+<text x="80" y="844" class="mn" font-size="10.5" fill="#FF5B2E">03</text>
+<text x="120" y="845" class="ss" font-size="17" fill="#EDEAE3">Space &amp; grid</text>
+<text x="80" y="884" class="mn" font-size="10.5" fill="#FF5B2E">04</text>
+<text x="120" y="885" class="ss" font-size="17" fill="#EDEAE3">Components</text>
+<text x="440" y="724" class="mn" font-size="10.5" fill="#FF5B2E">05</text>
+<text x="480" y="725" class="ss" font-size="17" fill="#EDEAE3">Home hero</text>
+<text x="440" y="764" class="mn" font-size="10.5" fill="#FF5B2E">06</text>
+<text x="480" y="765" class="ss" font-size="17" fill="#EDEAE3">About</text>
+<text x="440" y="804" class="mn" font-size="10.5" fill="#FF5B2E">07</text>
+<text x="480" y="805" class="ss" font-size="17" fill="#EDEAE3">Experience</text>
+<text x="440" y="844" class="mn" font-size="10.5" fill="#FF5B2E">08</text>
+<text x="480" y="845" class="ss" font-size="17" fill="#EDEAE3">Projects</text>
+<text x="440" y="884" class="mn" font-size="10.5" fill="#FF5B2E">09</text>
+<text x="480" y="885" class="ss" font-size="17" fill="#EDEAE3">Case study</text>
+<text x="800" y="724" class="mn" font-size="10.5" fill="#FF5B2E">10</text>
+<text x="840" y="725" class="ss" font-size="17" fill="#EDEAE3">Skills</text>
+<text x="800" y="764" class="mn" font-size="10.5" fill="#FF5B2E">11</text>
+<text x="840" y="765" class="ss" font-size="17" fill="#EDEAE3">Playground</text>
+<text x="800" y="804" class="mn" font-size="10.5" fill="#FF5B2E">12</text>
+<text x="840" y="805" class="ss" font-size="17" fill="#EDEAE3">Writing</text>
+<text x="800" y="844" class="mn" font-size="10.5" fill="#FF5B2E">13</text>
+<text x="840" y="845" class="ss" font-size="17" fill="#EDEAE3">Contact</text>
+<text x="800" y="884" class="mn" font-size="10.5" fill="#FF5B2E">14</text>
+<text x="840" y="885" class="ss" font-size="17" fill="#EDEAE3">Light mode</text>
+<text x="1160" y="724" class="mn" font-size="10.5" fill="#FF5B2E">15</text>
+<text x="1200" y="725" class="ss" font-size="17" fill="#EDEAE3">Mobile</text>
+<text x="1160" y="764" class="mn" font-size="10.5" fill="#FF5B2E">16</text>
+<text x="1200" y="765" class="ss" font-size="17" fill="#EDEAE3">Wireframes</text>
+<text x="1160" y="804" class="mn" font-size="10.5" fill="#FF5B2E">17</text>
+<text x="1200" y="805" class="ss" font-size="17" fill="#EDEAE3">Sitemap</text>
+<text x="1160" y="844" class="mn" font-size="10.5" fill="#FF5B2E">18</text>
+<text x="1200" y="845" class="ss" font-size="17" fill="#EDEAE3">Motion</text>
+<text x="1160" y="884" class="mn" font-size="10.5" fill="#FF5B2E">19</text>
+<text x="1200" y="885" class="ss" font-size="17" fill="#EDEAE3">Architecture</text>
+</svg>

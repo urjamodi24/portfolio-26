@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2620" viewBox="0 0 1600 2620">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<rect width="1600" height="2620" fill="#0E0D10"/>
+<text x="80" y="92" class="mn" font-size="10" fill="#FF2E88" >18 · MOTION SPECIFICATIONS</text>
+<text x="1520" y="92" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >60FPS · TRANSFORM + OPACITY ONLY · REDUCED-MOTION AWARE</text>
+<line x1="80" y1="112" x2="1520" y2="112" stroke="#29242E"/>
+<text x="76" y="200" class="ss" font-size="60" fill="#F7F1EA" font-weight="800" >MOTION WITH <tspan class="sr" font-style="italic" font-weight="400" font-size="88" fill="#FF2E88">intent.</tspan></text>
+<text x="80" y="270" class="mn" font-size="11" fill="#F7F1EA" >EASING TOKENS</text>
+<rect x="80" y="296" width="272" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<rect x="126" y="326" width="180" height="180" rx="0" fill="none" stroke="#29242E" stroke-dasharray="3 4"/>
+<line x1="126" y1="506" x2="154.8" y2="326" stroke="#6E6676"/>
+<line x1="306" y1="326" x2="180.0" y2="326" stroke="#6E6676"/>
+<circle cx="154.8" cy="326" r="4" fill="#F7F1EA" />
+<circle cx="180.0" cy="326" r="4" fill="#F7F1EA" />
+<path d="M126 506 C154.8 326 180.0 326 306 326" fill="none" stroke="#FF2E88" stroke-width="2.5" />
+<text x="104" y="540" class="ss" font-size="16" fill="#F7F1EA" font-weight="500" >ease-out-expo</text>
+<text x="104" y="562" class="mn" font-size="9" fill="#6E6676" >cubic-bezier(.16,1,.3,1)</text>
+<text x="104" y="584" class="ss" font-size="13" fill="#ABA2B3" >Reveals, entrances</text>
+<rect x="372" y="296" width="272" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<rect x="418" y="326" width="180" height="180" rx="0" fill="none" stroke="#29242E" stroke-dasharray="3 4"/>
+<line x1="418" y1="506" x2="554.8" y2="506" stroke="#6E6676"/>
+<line x1="598" y1="326" x2="461.2" y2="326" stroke="#6E6676"/>
+<circle cx="554.8" cy="506" r="4" fill="#F7F1EA" />
+<circle cx="461.2" cy="326" r="4" fill="#F7F1EA" />
+<path d="M418 506 C554.8 506 461.2 326 598 326" fill="none" stroke="#FF2E88" stroke-width="2.5" />
+<text x="396" y="540" class="ss" font-size="16" fill="#F7F1EA" font-weight="500" >ease-in-out-quart</text>
+<text x="396" y="562" class="mn" font-size="9" fill="#6E6676" >cubic-bezier(.76,0,.24,1)</text>
+<text x="396" y="584" class="ss" font-size="13" fill="#ABA2B3" >Page curtain, wipes</text>
+<rect x="664" y="296" width="272" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<rect x="710" y="326" width="180" height="180" rx="0" fill="none" stroke="#29242E" stroke-dasharray="3 4"/>
+<line x1="710" y1="506" x2="749.6" y2="326" stroke="#6E6676"/>
+<line x1="890" y1="326" x2="774.8" y2="326" stroke="#6E6676"/>
+<circle cx="749.6" cy="326" r="4" fill="#F7F1EA" />
+<circle cx="774.8" cy="326" r="4" fill="#F7F1EA" />
+<path d="M710 506 C749.6 326 774.8 326 890 326" fill="none" stroke="#FF2E88" stroke-width="2.5" />
+<text x="688" y="540" class="ss" font-size="16" fill="#F7F1EA" font-weight="500" >ease-out-quint</text>
+<text x="688" y="562" class="mn" font-size="9" fill="#6E6676" >cubic-bezier(.22,1,.36,1)</text>
+<text x="688" y="584" class="ss" font-size="13" fill="#ABA2B3" >Hover, micro</text>
+<rect x="956" y="296" width="272" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<rect x="1002" y="326" width="180" height="180" rx="0" fill="none" stroke="#29242E" stroke-dasharray="3 4"/>
+<path d="M1002.0 506.0 L1005.0 487.0 L1008.0 460.5 L1011.0 429.7 L1014.0 397.9 L1017.0 367.9 L1020.0 341.6 L1023.0 320.7 L1026.0 305.9 L1029.0 297.3 L1032.0 294.7 L1035.0 297.2 L1038.0 303.8 L1041.0 313.2 L1044.0 324.2 L1047.0 335.7 L1050.0 346.7 L1053.0 356.4 L1056.0 364.1 L1059.0 369.7 L1062.0 373.0 L1065.0 374.1 L1068.0 373.3 L1071.0 371.1 L1074.0 367.7 L1077.0 363.8 L1080.0 359.6 L1083.0 355.6 L1086.0 352.1 L1089.0 349.2 L1092.0 347.1 L1095.0 345.8 L1098.0 345.4 L1101.0 345.6 L1104.0 346.4 L1107.0 347.5 L1110.0 349.0 L1113.0 350.5 L1116.0 351.9 L1119.0 353.2 L1122.0 354.3 L1125.0 355.1 L1128.0 355.6 L1131.0 355.8 L1134.0 355.7 L1137.0 355.4 L1140.0 355.0 L1143.0 354.5 L1146.0 354.0 L1149.0 353.4 L1152.0 353.0 L1155.0 352.6 L1158.0 352.3 L1161.0 352.1 L1164.0 352.0 L1167.0 352.0 L1170.0 352.1 L1173.0 352.3 L1176.0 352.4 L1179.0 352.6 L1182.0 352.8" fill="none" stroke="#FF2E88" stroke-width="2.5" />
+<text x="980" y="540" class="ss" font-size="16" fill="#F7F1EA" font-weight="500" >spring-soft</text>
+<text x="980" y="562" class="mn" font-size="9" fill="#6E6676" >stiffness 260 · damping 24</text>
+<text x="980" y="584" class="ss" font-size="13" fill="#ABA2B3" >Magnetic, layout</text>
+<rect x="1248" y="296" width="272" height="300" rx="20" fill="#151318" stroke="#29242E" />
+<rect x="1294" y="326" width="180" height="180" rx="0" fill="none" stroke="#29242E" stroke-dasharray="3 4"/>
+<line x1="1294" y1="506" x2="1294" y2="506" stroke="#6E6676"/>
+<line x1="1474" y1="326" x2="1474" y2="326" stroke="#6E6676"/>
+<circle cx="1294" cy="506" r="4" fill="#F7F1EA" />
+<circle cx="1474" cy="326" r="4" fill="#F7F1EA" />
+<path d="M1294 506 C1294 506 1474 326 1474 326" fill="none" stroke="#FF2E88" stroke-width="2.5" />
+<text x="1272" y="540" class="ss" font-size="16" fill="#F7F1EA" font-weight="500" >linear-scrub</text>
+<text x="1272" y="562" class="mn" font-size="9" fill="#6E6676" >scroll-linked</text>
+<text x="1272" y="584" class="ss" font-size="13" fill="#ABA2B3" >Parallax, text scrub</text>
+<text x="80" y="660" class="mn" font-size="11" fill="#F7F1EA" >DURATION TOKENS</text>
+<text x="80" y="706" class="mn" font-size="10" fill="#ABA2B3" >INSTANT</text>
+<rect x="240" y="696" width="72.0" height="14" rx="7" fill="#FF2E88" fill-opacity="0.25" />
+<text x="326.0" y="707" class="mn" font-size="10" fill="#F7F1EA" >120MS</text>
+<text x="1240" y="708" class="ss" font-size="14" fill="#ABA2B3" >Toggles, focus</text>
+<text x="80" y="750" class="mn" font-size="10" fill="#ABA2B3" >FAST</text>
+<rect x="240" y="740" width="120.0" height="14" rx="7" fill="#FF2E88" fill-opacity="0.4" />
+<text x="374.0" y="751" class="mn" font-size="10" fill="#F7F1EA" >200MS</text>
+<text x="1240" y="752" class="ss" font-size="14" fill="#ABA2B3" >Hover, press</text>
+<text x="80" y="794" class="mn" font-size="10" fill="#ABA2B3" >BASE</text>
+<rect x="240" y="784" width="240.0" height="14" rx="7" fill="#FF2E88" fill-opacity="0.55" />
+<text x="494.0" y="795" class="mn" font-size="10" fill="#F7F1EA" >400MS</text>
+<text x="1240" y="796" class="ss" font-size="14" fill="#ABA2B3" >Cards, menus</text>
+<text x="80" y="838" class="mn" font-size="10" fill="#ABA2B3" >SLOW</text>
+<rect x="240" y="828" width="420.0" height="14" rx="7" fill="#FF2E88" fill-opacity="0.7" />
+<text x="674.0" y="839" class="mn" font-size="10" fill="#F7F1EA" >700MS</text>
+<text x="1240" y="840" class="ss" font-size="14" fill="#ABA2B3" >Text + image reveal</text>
+<text x="80" y="882" class="mn" font-size="10" fill="#ABA2B3" >CINEMATIC</text>
+<rect x="240" y="872" width="720.0" height="14" rx="7" fill="#FF2E88" fill-opacity="0.85" />
+<text x="974.0" y="883" class="mn" font-size="10" fill="#F7F1EA" >1200MS</text>
+<text x="1240" y="884" class="ss" font-size="14" fill="#ABA2B3" >Page transition, hero intro</text>
+<text x="80" y="960" class="mn" font-size="11" fill="#F7F1EA" >INTERACTION SPECS</text>
+<rect x="80" y="990" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="108" y="1036" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Hero intro</text>
+<text x="762" y="1034" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >FRAMER · ON LOAD</text>
+<text x="108" y="1070" class="ss" font-size="14" fill="#ABA2B3" >Lines rise from a mask (y 110% → 0), 80ms stagger, out-expo 1200ms. Pill</text>
+<text x="108" y="1092" class="ss" font-size="14" fill="#ABA2B3" >portrait scales 0.6 → 1. Meta fades last.</text>
+<line x1="108" y1="1170" x2="762" y2="1170" stroke="#3A3340"/>
+<rect x="102.0" y="1164" width="12" height="12" fill="#FF2E88" transform="rotate(45 108.0 1170)"/>
+<text x="108.0" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >0</text>
+<rect x="265.5" y="1164" width="12" height="12" fill="#F7F1EA" transform="rotate(45 271.5 1170)"/>
+<text x="271.5" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >80</text>
+<rect x="429.0" y="1164" width="12" height="12" fill="#F7F1EA" transform="rotate(45 435.0 1170)"/>
+<text x="435.0" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >160</text>
+<rect x="592.5" y="1164" width="12" height="12" fill="#F7F1EA" transform="rotate(45 598.5 1170)"/>
+<text x="598.5" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >400</text>
+<rect x="756.0" y="1164" width="12" height="12" fill="#FF2E88" transform="rotate(45 762.0 1170)"/>
+<text x="762.0" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >900</text>
+<rect x="810" y="990" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="838" y="1036" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Text reveal (scrub)</text>
+<text x="1492" y="1034" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >GSAP SCROLLTRIGGER</text>
+<text x="838" y="1070" class="ss" font-size="14" fill="#ABA2B3" >About statement: each word opacity .15 → 1 mapped to scroll progress of the</text>
+<text x="838" y="1092" class="ss" font-size="14" fill="#ABA2B3" >block. No time-based animation.</text>
+<line x1="838" y1="1170" x2="1492" y2="1170" stroke="#3A3340"/>
+<rect x="832.0" y="1164" width="12" height="12" fill="#FF2E88" transform="rotate(45 838.0 1170)"/>
+<text x="838.0" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >0%</text>
+<rect x="995.5" y="1164" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1001.5 1170)"/>
+<text x="1001.5" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >25%</text>
+<rect x="1159.0" y="1164" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1165.0 1170)"/>
+<text x="1165.0" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >50%</text>
+<rect x="1322.5" y="1164" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1328.5 1170)"/>
+<text x="1328.5" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >75%</text>
+<rect x="1486.0" y="1164" width="12" height="12" fill="#FF2E88" transform="rotate(45 1492.0 1170)"/>
+<text x="1492.0" y="1198" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >100%</text>
+<rect x="80" y="1240" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="108" y="1286" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Magnetic button</text>
+<text x="762" y="1284" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >FRAMER useSpring</text>
+<text x="108" y="1320" class="ss" font-size="14" fill="#ABA2B3" >Within 80px radius the button follows the cursor × 0.35, label × 0.2. Spring</text>
+<text x="108" y="1342" class="ss" font-size="14" fill="#ABA2B3" >back on leave. Fill wipes L→R 300ms.</text>
+<line x1="108" y1="1420" x2="762" y2="1420" stroke="#3A3340"/>
+<rect x="102.0" y="1414" width="12" height="12" fill="#FF2E88" transform="rotate(45 108.0 1420)"/>
+<text x="108.0" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >IDLE</text>
+<rect x="265.5" y="1414" width="12" height="12" fill="#F7F1EA" transform="rotate(45 271.5 1420)"/>
+<text x="271.5" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >ENTER</text>
+<rect x="429.0" y="1414" width="12" height="12" fill="#F7F1EA" transform="rotate(45 435.0 1420)"/>
+<text x="435.0" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >PULL</text>
+<rect x="592.5" y="1414" width="12" height="12" fill="#F7F1EA" transform="rotate(45 598.5 1420)"/>
+<text x="598.5" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >PRESS</text>
+<rect x="756.0" y="1414" width="12" height="12" fill="#FF2E88" transform="rotate(45 762.0 1420)"/>
+<text x="762.0" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >LEAVE</text>
+<rect x="810" y="1240" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="838" y="1286" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Custom cursor</text>
+<text x="1492" y="1284" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >RAF · TRANSFORM3D</text>
+<text x="838" y="1320" class="ss" font-size="14" fill="#ABA2B3" >Dot follows 1:1, ring lerps 0.15. States: default · link (grow 56, difference)</text>
+<text x="838" y="1342" class="ss" font-size="14" fill="#ABA2B3" >· media (“VIEW”) · text (I-beam).</text>
+<line x1="838" y1="1420" x2="1492" y2="1420" stroke="#3A3340"/>
+<rect x="832.0" y="1414" width="12" height="12" fill="#FF2E88" transform="rotate(45 838.0 1420)"/>
+<text x="838.0" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >DOT</text>
+<rect x="995.5" y="1414" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1001.5 1420)"/>
+<text x="1001.5" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >RING</text>
+<rect x="1159.0" y="1414" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1165.0 1420)"/>
+<text x="1165.0" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >LINK</text>
+<rect x="1322.5" y="1414" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1328.5 1420)"/>
+<text x="1328.5" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >VIEW</text>
+<rect x="1486.0" y="1414" width="12" height="12" fill="#FF2E88" transform="rotate(45 1492.0 1420)"/>
+<text x="1492.0" y="1448" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >TEXT</text>
+<rect x="80" y="1490" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="108" y="1536" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Card tilt</text>
+<text x="762" y="1534" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >FRAMER · POINTER</text>
+<text x="108" y="1570" class="ss" font-size="14" fill="#ABA2B3" >rotateX/Y ≤ 6°, perspective 1000, glare follows pointer. Inner media −1.5° and</text>
+<text x="108" y="1592" class="ss" font-size="14" fill="#ABA2B3" >scale 1.04 for depth.</text>
+<line x1="108" y1="1670" x2="762" y2="1670" stroke="#3A3340"/>
+<rect x="102.0" y="1664" width="12" height="12" fill="#FF2E88" transform="rotate(45 108.0 1670)"/>
+<text x="108.0" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >0°</text>
+<rect x="265.5" y="1664" width="12" height="12" fill="#F7F1EA" transform="rotate(45 271.5 1670)"/>
+<text x="271.5" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >2°</text>
+<rect x="429.0" y="1664" width="12" height="12" fill="#F7F1EA" transform="rotate(45 435.0 1670)"/>
+<text x="435.0" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >4°</text>
+<rect x="592.5" y="1664" width="12" height="12" fill="#F7F1EA" transform="rotate(45 598.5 1670)"/>
+<text x="598.5" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >6°</text>
+<rect x="756.0" y="1664" width="12" height="12" fill="#FF2E88" transform="rotate(45 762.0 1670)"/>
+<text x="762.0" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >RESET</text>
+<rect x="810" y="1490" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="838" y="1536" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Image reveal</text>
+<text x="1492" y="1534" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >FRAMER whileInView</text>
+<text x="838" y="1570" class="ss" font-size="14" fill="#ABA2B3" >clip-path inset(100% 0 0 0) → inset(0); image scale 1.15 → 1 over 900ms</text>
+<text x="838" y="1592" class="ss" font-size="14" fill="#ABA2B3" >out-expo, once per element.</text>
+<line x1="838" y1="1670" x2="1492" y2="1670" stroke="#3A3340"/>
+<rect x="832.0" y="1664" width="12" height="12" fill="#FF2E88" transform="rotate(45 838.0 1670)"/>
+<text x="838.0" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >0</text>
+<rect x="995.5" y="1664" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1001.5 1670)"/>
+<text x="1001.5" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >200</text>
+<rect x="1159.0" y="1664" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1165.0 1670)"/>
+<text x="1165.0" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >450</text>
+<rect x="1322.5" y="1664" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1328.5 1670)"/>
+<text x="1328.5" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >700</text>
+<rect x="1486.0" y="1664" width="12" height="12" fill="#FF2E88" transform="rotate(45 1492.0 1670)"/>
+<text x="1492.0" y="1698" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >900</text>
+<rect x="80" y="1740" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="108" y="1786" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Page transition</text>
+<text x="762" y="1784" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >VIEW TRANSITIONS API</text>
+<text x="108" y="1820" class="ss" font-size="14" fill="#ABA2B3" >Hot-pink curtain slides up (in-out-quart 600ms), route swaps under cover,</text>
+<text x="108" y="1842" class="ss" font-size="14" fill="#ABA2B3" >project title morphs via shared layoutId.</text>
+<line x1="108" y1="1920" x2="762" y2="1920" stroke="#3A3340"/>
+<rect x="102.0" y="1914" width="12" height="12" fill="#FF2E88" transform="rotate(45 108.0 1920)"/>
+<text x="108.0" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >OUT</text>
+<rect x="265.5" y="1914" width="12" height="12" fill="#F7F1EA" transform="rotate(45 271.5 1920)"/>
+<text x="271.5" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >COVER</text>
+<rect x="429.0" y="1914" width="12" height="12" fill="#F7F1EA" transform="rotate(45 435.0 1920)"/>
+<text x="435.0" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >SWAP</text>
+<rect x="592.5" y="1914" width="12" height="12" fill="#F7F1EA" transform="rotate(45 598.5 1920)"/>
+<text x="598.5" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >REVEAL</text>
+<rect x="756.0" y="1914" width="12" height="12" fill="#FF2E88" transform="rotate(45 762.0 1920)"/>
+<text x="762.0" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >IN</text>
+<rect x="810" y="1740" width="710" height="230" rx="20" fill="#151318" stroke="#29242E" />
+<text x="838" y="1786" class="ss" font-size="22" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Timeline + parallax</text>
+<text x="1492" y="1784" class="mn" font-size="9" fill="#FF2E88" text-anchor="end" >GSAP SCRUB</text>
+<text x="838" y="1820" class="ss" font-size="14" fill="#ABA2B3" >Experience rail fills with scroll. Media yPercent −8 → 8. Active card: opacity</text>
+<text x="838" y="1842" class="ss" font-size="14" fill="#ABA2B3" >1, others 0.45.</text>
+<line x1="838" y1="1920" x2="1492" y2="1920" stroke="#3A3340"/>
+<rect x="832.0" y="1914" width="12" height="12" fill="#FF2E88" transform="rotate(45 838.0 1920)"/>
+<text x="838.0" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="start" >0</text>
+<rect x="995.5" y="1914" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1001.5 1920)"/>
+<text x="1001.5" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >25</text>
+<rect x="1159.0" y="1914" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1165.0 1920)"/>
+<text x="1165.0" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >50</text>
+<rect x="1322.5" y="1914" width="12" height="12" fill="#F7F1EA" transform="rotate(45 1328.5 1920)"/>
+<text x="1328.5" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="middle" >75</text>
+<rect x="1486.0" y="1914" width="12" height="12" fill="#FF2E88" transform="rotate(45 1492.0 1920)"/>
+<text x="1492.0" y="1948" class="mn" font-size="9" fill="#6E6676" text-anchor="end" >100</text>
+<text x="80" y="2010" class="mn" font-size="10" fill="#19E3FF" >MOCHI MOTION — RIVE STATE MACHINE, 60FPS, &lt; 1MS / FRAME</text>
+<rect x="80" y="2030" width="346" height="250" rx="24" fill="#151318" stroke="#19E3FF" stroke-opacity="0.3" />
+<g transform="translate(94 2050) scale(0.5 0.5)"><ellipse cx="120" cy="236" rx="50" ry="6" fill="#000" opacity="0.3" /><path d="M100 206 L120 238 L140 206 Z" fill="#19E3FF" opacity="0.35" filter="url(#glow)"/><path d="M108 206 L120 226 L132 206 Z" fill="#19E3FF" opacity="0.8" /><path d="M160 186 C190 186 204 160 200 122" fill="none" stroke="#E4D8CB" stroke-width="9" stroke-linecap="round"/><circle cx="200" cy="116" r="8" fill="#FF2E88" /><path d="M80 186 C76 146 94 128 120 128 C146 128 164 146 160 186 C158 202 144 210 120 210 C96 210 82 202 80 186 Z" fill="#F6EFE6" /><ellipse cx="102" cy="206" rx="13" ry="8" fill="#E4D8CB" /><ellipse cx="138" cy="206" rx="13" ry="8" fill="#E4D8CB" /><circle cx="120" cy="176" r="5.5" fill="#FF2E88" /><path d="M82 130 Q120 148 158 130 L158 138 Q120 156 82 138 Z" fill="#FF2E88" /><g transform="translate(0 -4)" ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<path d="M89 88 Q98 74 107 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/><path d="M133 88 Q142 74 151 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M108 125 q6 7 12 0 q6 7 12 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M114 129 L126 129 L126 135 C126 141 114 141 114 135 Z" fill="#FF2E88" /></g></g>
+<text x="230" y="2084" class="ss" font-size="17" fill="#F7F1EA" font-weight="800" >Fly-in</text>
+<text x="230" y="2112" class="ss" font-size="12.5" fill="#ABA2B3" >Bezier path from</text>
+<text x="230" y="2132" class="ss" font-size="12.5" fill="#ABA2B3" >top-right, 1.4s,</text>
+<text x="230" y="2152" class="ss" font-size="12.5" fill="#ABA2B3" >out-expo; jet glow</text>
+<text x="230" y="2172" class="ss" font-size="12.5" fill="#ABA2B3" >fades; lands with 6%</text>
+<text x="230" y="2192" class="ss" font-size="12.5" fill="#ABA2B3" >squash.</text>
+<rect x="442" y="2030" width="346" height="250" rx="24" fill="#151318" stroke="#19E3FF" stroke-opacity="0.3" />
+<g transform="translate(456 2050) scale(0.5 0.5)"><path d="M156 192 C196 194 214 156 196 140 C182 128 166 142 176 152" fill="none" stroke="#E4D8CB" stroke-width="12" stroke-linecap="round"/><circle cx="178" cy="152" r="15" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="178" cy="152" r="6.5" fill="#FF2E88" /><circle cx="176" cy="150" r="2" fill="#fff" opacity="0.8" /><path d="M214 108 q10 10 4 24" fill="none" stroke="#FF2E88" stroke-width="2" opacity="0.6" stroke-linecap="round"/><path d="M222 100 q14 16 6 36" fill="none" stroke="#FF2E88" stroke-width="2" opacity="0.35" stroke-linecap="round"/><ellipse cx="76" cy="202" rx="30" ry="25" fill="#E4D8CB" /><ellipse cx="164" cy="202" rx="30" ry="25" fill="#E4D8CB" /><path d="M76 196 C72 150 92 132 120 132 C148 132 168 150 164 196 C162 214 146 224 120 224 C94 224 78 214 76 196 Z" fill="#F6EFE6" /><path d="M98 150 C104 142 114 140 120 140" fill="none" stroke="#fff" stroke-width="3" opacity="0.7" stroke-linecap="round"/><circle cx="120" cy="184" r="11" fill="#FF2E88" opacity="0.22" filter="url(#glow)"/><circle cx="120" cy="184" r="5.5" fill="#FF2E88" /><rect x="94" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><rect x="126" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><ellipse cx="104" cy="225" rx="14" ry="7" fill="#E4D8CB" /><ellipse cx="136" cy="225" rx="14" ry="7" fill="#E4D8CB" /><circle cx="99" cy="225" r="1.8" fill="#FF2E88" /><circle cx="104" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="109" cy="225" r="1.8" fill="#FF2E88" /><circle cx="131" cy="225" r="1.8" fill="#FF2E88" /><circle cx="136" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="141" cy="225" r="1.8" fill="#FF2E88" /><path d="M80 132 Q120 150 160 132 L160 140 Q120 158 80 140 Z" fill="#FF2E88" /><circle cx="120" cy="152" r="7" fill="#CDBEFF" /><text x="120" y="155.5" class="mn" font-size="8" fill="#3B2A8F" font-weight="600" text-anchor="middle" >M</text><g ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<path d="M89 88 Q98 74 107 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/><path d="M133 88 Q142 74 151 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M108 125 q6 7 12 0 q6 7 12 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M114 129 L126 129 L126 135 C126 141 114 141 114 135 Z" fill="#FF2E88" /></g></g>
+<text x="592" y="2084" class="ss" font-size="17" fill="#F7F1EA" font-weight="800" >Tail wag</text>
+<text x="592" y="2112" class="ss" font-size="12.5" fill="#ABA2B3" >Tail rotates ±14° at</text>
+<text x="592" y="2132" class="ss" font-size="12.5" fill="#ABA2B3" >3Hz for 1.2s on greet,</text>
+<text x="592" y="2152" class="ss" font-size="12.5" fill="#ABA2B3" >hover or praise. LED</text>
+<text x="592" y="2172" class="ss" font-size="12.5" fill="#ABA2B3" >brightens.</text>
+<rect x="804" y="2030" width="346" height="250" rx="24" fill="#151318" stroke="#19E3FF" stroke-opacity="0.3" />
+<g transform="translate(818 2050) scale(0.5 0.5)"><path d="M156 192 C196 194 214 156 196 140 C182 128 166 142 176 152" fill="none" stroke="#E4D8CB" stroke-width="12" stroke-linecap="round"/><circle cx="178" cy="152" r="15" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="178" cy="152" r="6.5" fill="#FF2E88" /><circle cx="176" cy="150" r="2" fill="#fff" opacity="0.8" /><ellipse cx="76" cy="202" rx="30" ry="25" fill="#E4D8CB" /><ellipse cx="164" cy="202" rx="30" ry="25" fill="#E4D8CB" /><path d="M76 196 C72 150 92 132 120 132 C148 132 168 150 164 196 C162 214 146 224 120 224 C94 224 78 214 76 196 Z" fill="#F6EFE6" /><path d="M98 150 C104 142 114 140 120 140" fill="none" stroke="#fff" stroke-width="3" opacity="0.7" stroke-linecap="round"/><circle cx="120" cy="184" r="11" fill="#FF2E88" opacity="0.22" filter="url(#glow)"/><circle cx="120" cy="184" r="5.5" fill="#FF2E88" /><rect x="94" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><rect x="126" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><ellipse cx="104" cy="225" rx="14" ry="7" fill="#E4D8CB" /><ellipse cx="136" cy="225" rx="14" ry="7" fill="#E4D8CB" /><circle cx="99" cy="225" r="1.8" fill="#FF2E88" /><circle cx="104" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="109" cy="225" r="1.8" fill="#FF2E88" /><circle cx="131" cy="225" r="1.8" fill="#FF2E88" /><circle cx="136" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="141" cy="225" r="1.8" fill="#FF2E88" /><path d="M80 132 Q120 150 160 132 L160 140 Q120 158 80 140 Z" fill="#FF2E88" /><circle cx="120" cy="152" r="7" fill="#CDBEFF" /><text x="120" y="155.5" class="mn" font-size="8" fill="#3B2A8F" font-weight="600" text-anchor="middle" >M</text><g ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<line x1="90" y1="84" x2="106" y2="84" stroke="#19E3FF" stroke-width="4"/><line x1="134" y1="84" x2="150" y2="84" stroke="#19E3FF" stroke-width="4"/>
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M112 127 q8 3 16 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round"/></g></g>
+<text x="954" y="2084" class="ss" font-size="17" fill="#F7F1EA" font-weight="800" >Blink + look</text>
+<text x="954" y="2112" class="ss" font-size="12.5" fill="#ABA2B3" >Blink 120ms every 3–6s</text>
+<text x="954" y="2132" class="ss" font-size="12.5" fill="#ABA2B3" >(random). Eyes offset</text>
+<text x="954" y="2152" class="ss" font-size="12.5" fill="#ABA2B3" >≤ 4px toward cursor,</text>
+<text x="954" y="2172" class="ss" font-size="12.5" fill="#ABA2B3" >lerp .12.</text>
+<rect x="1166" y="2030" width="346" height="250" rx="24" fill="#151318" stroke="#19E3FF" stroke-opacity="0.3" />
+<g transform="translate(1180 2050) scale(0.5 0.5)"><path d="M40 214 C40 176 80 160 128 160 C176 160 206 180 206 210 C206 226 190 230 120 230 C60 230 40 228 40 214 Z" fill="#F6EFE6" /><path d="M196 206 C220 206 226 190 214 178" fill="none" stroke="#E4D8CB" stroke-width="9" stroke-linecap="round"/><circle cx="212" cy="174" r="7" fill="#FF2E88" opacity="0.5" /><ellipse cx="84" cy="226" rx="18" ry="7" fill="#E4D8CB" /><ellipse cx="122" cy="227" rx="18" ry="7" fill="#E4D8CB" /><g transform="translate(0 62)" ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<path d="M90 82 Q98 91 106 82" fill="none" stroke="#19E3FF" stroke-width="3.5" opacity="0.6" stroke-linecap="round"/><path d="M134 82 Q142 91 150 82" fill="none" stroke="#19E3FF" stroke-width="3.5" opacity="0.6" stroke-linecap="round"/>
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M112 127 q8 3 16 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round"/></g><text x="196" y="102" class="sr" font-size="26" fill="#CDBEFF" font-style="italic" opacity="0.9" >z</text><text x="212" y="80" class="sr" font-size="20" fill="#CDBEFF" font-style="italic" opacity="0.6" >z</text><text x="224" y="62" class="sr" font-size="15" fill="#CDBEFF" font-style="italic" opacity="0.35" >z</text></g>
+<text x="1316" y="2084" class="ss" font-size="17" fill="#F7F1EA" font-weight="800" >Sleep breath</text>
+<text x="1316" y="2112" class="ss" font-size="12.5" fill="#ABA2B3" >Body scaleY 1 → 1.03,</text>
+<text x="1316" y="2132" class="ss" font-size="12.5" fill="#ABA2B3" >2.8s sine loop; z's</text>
+<text x="1316" y="2152" class="ss" font-size="12.5" fill="#ABA2B3" >drift up and fade.</text>
+<rect x="80" y="2330" width="1440" height="200" rx="20" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.04" stroke-opacity="0.3" />
+<text x="112" y="2370" class="mn" font-size="11" fill="#19E3FF" >PREFERS-REDUCED-MOTION: REDUCE</text>
+<text x="112" y="2406" class="ss" font-size="15" fill="#F7F1EA" >• All transforms become 150ms opacity fades. Parallax, tilt, magnetic, cursor FX and Mochi movement are off (Mochi stays, static).</text>
+<text x="112" y="2434" class="ss" font-size="15" fill="#F7F1EA" >• Lenis smooth scroll is turned off; native scrolling. Canvas hero renders one static frame.</text>
+<text x="112" y="2462" class="ss" font-size="15" fill="#F7F1EA" >• Text scrub shows final state. Page transition becomes an instant cross-fade.</text>
+<text x="112" y="2490" class="ss" font-size="15" fill="#ABA2B3" >• Budget: never animate width/height/top/left; will-change only while animating; pause offscreen loops via IntersectionObserver.</text>
+<rect width="1600" height="2620" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>

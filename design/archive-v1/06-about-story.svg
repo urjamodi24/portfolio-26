@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1700" viewBox="0 0 1440 1700">
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+      .sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+      .ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+      .mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+    ]]></style>
+    <linearGradient id="portraitFill" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#3A3936"/><stop offset="1" stop-color="#141416"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.6" stop-color="#0B0B0C" stop-opacity="0"/><stop offset="1" stop-color="#0B0B0C" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="portrait"><rect x="72" y="660" width="416" height="520" rx="16"/></clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="1700" fill="#0B0B0C"/>
+
+  <!-- Section header -->
+  <line x1="72" y1="100" x2="1368" y2="100" stroke="#1A1A1D"/>
+  <text x="72" y="140" class="mn" font-size="11" fill="#5E5C57">(01)</text>
+  <text x="120" y="140" class="mn" font-size="11" fill="#5E5C57">— ABOUT</text>
+  <text x="1368" y="140" text-anchor="end" class="mn" font-size="11" fill="#5E5C57">THE STORY SO FAR · 2021 → NOW</text>
+
+  <!-- Scroll-scrubbed statement -->
+  <g class="ss" font-size="62" letter-spacing="-2.2">
+    <text x="70" y="270" fill="#EDEAE3">I started by pulling websites apart</text>
+    <text x="70" y="344" fill="#EDEAE3">to see how they worked. <tspan fill="#EDEAE3">Today I build</tspan></text>
+    <text x="70" y="418" fill="#3A3935">products people <tspan class="sr" font-style="italic" font-size="70" letter-spacing="-0.5" fill="#6E6B65">don't notice</tspan> —</text>
+    <text x="70" y="492" fill="#2A2A2C">because everything just works.</text>
+  </g>
+  <g>
+    <line x1="72" y1="548" x2="104" y2="548" stroke="#FF5B2E"/>
+    <text x="114" y="552" class="mn" font-size="10" fill="#FF5B2E">WORDS LIGHT UP AS YOU SCROLL — SCRUBBED, NOT TIMED</text>
+  </g>
+
+  <!-- Portrait -->
+  <g clip-path="url(#portrait)">
+    <rect x="72" y="660" width="416" height="520" fill="url(#portraitFill)"/>
+    <circle cx="280" cy="860" r="74" fill="#5A5854"/>
+    <path d="M120 1180 C130 1010 200 960 280 960 C360 960 430 1010 440 1180 Z" fill="#5A5854"/>
+    <rect x="72" y="660" width="416" height="520" fill="url(#fade)"/>
+    <rect x="72" y="660" width="416" height="520" filter="url(#grain)"/>
+  </g>
+  <text x="96" y="1152" class="mn" font-size="10" fill="#9A978F">PORTRAIT · 4:5 · B&amp;W · PARALLAX −8%</text>
+  <text x="72" y="1220" class="sr" font-style="italic" font-size="22" fill="#9A978F">Urja, Bengaluru — 2026.</text>
+
+  <!-- Chapters -->
+  <g>
+    <line x1="610" y1="660" x2="1368" y2="660" stroke="#232327"/>
+    <rect x="610" y="659" width="180" height="2" fill="#FF5B2E"/>
+    <text x="610" y="704" class="mn" font-size="11" fill="#FF5B2E">01</text>
+    <text x="672" y="706" class="ss" font-size="30" font-weight="500" letter-spacing="-0.6" fill="#EDEAE3">The spark</text>
+    <text x="1368" y="704" text-anchor="end" class="mn" font-size="11" fill="#5E5C57">2021</text>
+    <text x="672" y="744" class="ss" font-size="16" fill="#9A978F">Started CS at PES University with devtools permanently open. A computer-vision</text>
+    <text x="672" y="768" class="ss" font-size="16" fill="#9A978F">side quest became a research paper, published at ENASE.</text>
+
+    <line x1="610" y1="800" x2="1368" y2="800" stroke="#232327"/>
+    <text x="610" y="844" class="mn" font-size="11" fill="#5E5C57">02</text>
+    <text x="672" y="846" class="ss" font-size="30" font-weight="500" letter-spacing="-0.6" fill="#EDEAE3">The craft</text>
+    <text x="1368" y="844" text-anchor="end" class="mn" font-size="11" fill="#5E5C57">2025</text>
+    <text x="672" y="884" class="ss" font-size="16" fill="#9A978F">Interned at Kaha Technologies (acquired by boAt): Angular, Spring Boot, real users,</text>
+    <text x="672" y="908" class="ss" font-size="16" fill="#9A978F">real inventory. Learned that great UX starts in the data model.</text>
+
+    <line x1="610" y1="940" x2="1368" y2="940" stroke="#232327"/>
+    <text x="610" y="984" class="mn" font-size="11" fill="#5E5C57">03</text>
+    <text x="672" y="986" class="ss" font-size="30" font-weight="500" letter-spacing="-0.6" fill="#EDEAE3">The product</text>
+    <text x="1368" y="984" text-anchor="end" class="mn" font-size="11" fill="#5E5C57">NOW</text>
+    <text x="672" y="1024" class="ss" font-size="16" fill="#9A978F">At Perisync I ship Zunoy, a bug tracker teams live in all day. Infinite scroll, dark</text>
+    <text x="672" y="1048" class="ss" font-size="16" fill="#9A978F">mode, analytics dashboards — small details that compound.</text>
+
+    <line x1="610" y1="1080" x2="1368" y2="1080" stroke="#232327"/>
+    <text x="610" y="1124" class="mn" font-size="11" fill="#5E5C57">04</text>
+    <text x="672" y="1126" class="ss" font-size="30" font-weight="500" letter-spacing="-0.6" fill="#EDEAE3">What excites me <tspan class="sr" font-style="italic" font-weight="400" font-size="32" fill="#FF5B2E">next</tspan></text>
+    <text x="1368" y="1124" text-anchor="end" class="mn" font-size="11" fill="#5E5C57">2027</text>
+    <text x="672" y="1164" class="ss" font-size="16" fill="#9A978F">Interfaces that understand intent. AI-native tools where the model is a</text>
+    <text x="672" y="1188" class="ss" font-size="16" fill="#9A978F">collaborator inside the UI — not a chatbot bolted onto the side.</text>
+    <line x1="610" y1="1220" x2="1368" y2="1220" stroke="#232327"/>
+  </g>
+
+  <!-- Philosophy -->
+  <text x="72" y="1330" class="mn" font-size="11" fill="#5E5C57">(01.1) — ENGINEERING PHILOSOPHY</text>
+  <g>
+    <g transform="translate(72 1360)">
+      <rect width="306" height="260" rx="24" fill="#121214" stroke="#232327"/>
+      <text x="28" y="74" class="sr" font-style="italic" font-size="48" fill="#FF5B2E">i.</text>
+      <text x="28" y="136" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">Ship the smallest</text>
+      <text x="28" y="162" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">true thing.</text>
+      <text x="28" y="200" class="ss" font-size="15" fill="#9A978F">Prototype in the browser, put it in</text>
+      <text x="28" y="222" class="ss" font-size="15" fill="#9A978F">front of people, then sweat details.</text>
+    </g>
+    <g transform="translate(402 1360)">
+      <rect width="306" height="260" rx="24" fill="#121214" stroke="#232327"/>
+      <text x="28" y="74" class="sr" font-style="italic" font-size="48" fill="#5E5C57">ii.</text>
+      <text x="28" y="136" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">Performance is</text>
+      <text x="28" y="162" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">a feature.</text>
+      <text x="28" y="200" class="ss" font-size="15" fill="#9A978F">Every 100ms is UX. I budget</text>
+      <text x="28" y="222" class="ss" font-size="15" fill="#9A978F">JavaScript like I budget money.</text>
+    </g>
+    <g transform="translate(732 1360)">
+      <rect width="306" height="260" rx="24" fill="#121214" stroke="#232327"/>
+      <text x="28" y="74" class="sr" font-style="italic" font-size="48" fill="#5E5C57">iii.</text>
+      <text x="28" y="136" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">Accessible</text>
+      <text x="28" y="162" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">by default.</text>
+      <text x="28" y="200" class="ss" font-size="15" fill="#9A978F">Keyboard, screen readers, reduced</text>
+      <text x="28" y="222" class="ss" font-size="15" fill="#9A978F">motion — from the first commit.</text>
+    </g>
+    <g transform="translate(1062 1360)">
+      <rect width="306" height="260" rx="24" fill="#121214" stroke="#232327"/>
+      <text x="28" y="74" class="sr" font-style="italic" font-size="48" fill="#5E5C57">iv.</text>
+      <text x="28" y="136" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">AI should feel</text>
+      <text x="28" y="162" class="ss" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#EDEAE3">like craft.</text>
+      <text x="28" y="200" class="ss" font-size="15" fill="#9A978F">Latency, uncertainty and trust</text>
+      <text x="28" y="222" class="ss" font-size="15" fill="#9A978F">are design problems, not footnotes.</text>
+    </g>
+  </g>
+</svg>

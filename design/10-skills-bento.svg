@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1580" viewBox="0 0 1440 1580">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#CDBEFF" fill-opacity="0.10"/></pattern><clipPath id="strip"><rect x="72" y="1300" width="1296" height="150" rx="28"/></clipPath></defs>
+<rect width="1440" height="1580" fill="#0E0D10"/>
+<circle cx="1200" cy="300" r="260" fill="#19E3FF" opacity="0.1" filter="url(#soft)"/><circle cx="200" cy="1200" r="260" fill="#A57BFF" opacity="0.12" filter="url(#soft)"/>
+<line x1="72" y1="100" x2="1368" y2="100" stroke="#29242E"/><text x="72" y="140" class="mn" font-size="10" fill="#FF2E88" >N°04</text><text x="136" y="140" class="mn" font-size="10" fill="#6E6676" >CAPABILITIES</text><text x="1368" y="140" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >●●● DAILY   ●●○ OFTEN   ●○○ FAMILIAR</text>
+<text x="66" y="286" class="ss" font-size="110" fill="#F7F1EA" font-weight="800" >TOOLS I</text><text x="800" y="286" class="sr" font-size="124" fill="#FF2E88" font-style="italic" >think with.</text>
+<rect x="72" y="380" width="636" height="480" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="100" y="408" width="44" height="4" rx="2" fill="#A57BFF" />
+<text x="156" y="414" class="mn" font-size="8.5" fill="#A57BFF" >N°01 · FRONTEND</text>
+<text x="98" y="478" class="sr" font-size="48" fill="#F7F1EA" font-style="italic" >Frontend</text>
+<text x="100" y="510" class="ss" font-size="14.5" fill="#ABA2B3" >Where I spend most days — interfaces that feel instant.</text>
+<text x="100" y="576" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >React</text><circle cx="334" cy="571" r="3.5" fill="#A57BFF" /><circle cx="345" cy="571" r="3.5" fill="#A57BFF" /><circle cx="356" cy="571" r="3.5" fill="#A57BFF" /><text x="390" y="576" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Next.js</text><circle cx="624" cy="571" r="3.5" fill="#A57BFF" /><circle cx="635" cy="571" r="3.5" fill="#A57BFF" /><circle cx="646" cy="571" r="3.5" fill="#A57BFF" /><text x="100" y="610" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >TypeScript</text><circle cx="334" cy="605" r="3.5" fill="#A57BFF" /><circle cx="345" cy="605" r="3.5" fill="#A57BFF" /><circle cx="356" cy="605" r="3.5" fill="#A57BFF" /><text x="390" y="610" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Tailwind CSS</text><circle cx="624" cy="605" r="3.5" fill="#A57BFF" /><circle cx="635" cy="605" r="3.5" fill="#A57BFF" /><circle cx="646" cy="605" r="3.5" fill="#A57BFF" /><text x="100" y="644" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Framer Motion</text><circle cx="334" cy="639" r="3.5" fill="#A57BFF" /><circle cx="345" cy="639" r="3.5" fill="#A57BFF" /><circle cx="356" cy="639" r="3.5" fill="#3A3340" /><text x="390" y="644" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >GSAP</text><circle cx="624" cy="639" r="3.5" fill="#A57BFF" /><circle cx="635" cy="639" r="3.5" fill="#A57BFF" /><circle cx="646" cy="639" r="3.5" fill="#3A3340" /><text x="100" y="678" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Shadcn UI</text><circle cx="334" cy="673" r="3.5" fill="#A57BFF" /><circle cx="345" cy="673" r="3.5" fill="#A57BFF" /><circle cx="356" cy="673" r="3.5" fill="#A57BFF" /><text x="390" y="678" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Angular</text><circle cx="624" cy="673" r="3.5" fill="#A57BFF" /><circle cx="635" cy="673" r="3.5" fill="#A57BFF" /><circle cx="646" cy="673" r="3.5" fill="#3A3340" /><text x="100" y="712" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Three.js / R3F</text><circle cx="334" cy="707" r="3.5" fill="#A57BFF" /><circle cx="345" cy="707" r="3.5" fill="#3A3340" /><circle cx="356" cy="707" r="3.5" fill="#3A3340" /><text x="390" y="712" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Accessibility</text><circle cx="624" cy="707" r="3.5" fill="#A57BFF" /><circle cx="635" cy="707" r="3.5" fill="#A57BFF" /><circle cx="646" cy="707" r="3.5" fill="#3A3340" />
+<rect x="100" y="756" width="580" height="80" rx="16" fill="#070608" stroke="#29242E" />
+<text x="122" y="791" class="mn" font-size="13" fill="#F7F1EA" ><tspan fill="#6E6676">&lt;</tspan><tspan fill="#A57BFF">m.div</tspan> <tspan fill="#ABA2B3">layout</tspan> <tspan fill="#ABA2B3">transition</tspan>=<tspan fill="#6E6676">{</tspan><tspan fill="#FF2E88">spring</tspan><tspan fill="#6E6676">}</tspan> <tspan fill="#6E6676">/&gt;</tspan></text>
+<text x="122" y="816" class="mn" font-size="8" fill="#3E3845" >// SNIPPET TYPES ITSELF ON HOVER</text>
+<rect x="732" y="380" width="636" height="480" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="760" y="408" width="44" height="4" rx="2" fill="#19E3FF" />
+<text x="816" y="414" class="mn" font-size="8.5" fill="#19E3FF" >N°02 · AI</text>
+<text x="758" y="478" class="sr" font-size="48" fill="#F7F1EA" font-style="italic" >AI</text>
+<text x="760" y="510" class="ss" font-size="14.5" fill="#ABA2B3" >LLMs as a design material — streaming, tools, evals.</text>
+<text x="760" y="576" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >LLM APIs (Claude, OpenAI)</text><circle cx="1084" cy="571" r="3.5" fill="#19E3FF" /><circle cx="1095" cy="571" r="3.5" fill="#19E3FF" /><circle cx="1106" cy="571" r="3.5" fill="#3A3340" /><text x="760" y="609" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Vercel AI SDK</text><circle cx="1084" cy="604" r="3.5" fill="#19E3FF" /><circle cx="1095" cy="604" r="3.5" fill="#19E3FF" /><circle cx="1106" cy="604" r="3.5" fill="#3A3340" /><text x="760" y="642" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Prompt &amp; eval design</text><circle cx="1084" cy="637" r="3.5" fill="#19E3FF" /><circle cx="1095" cy="637" r="3.5" fill="#19E3FF" /><circle cx="1106" cy="637" r="3.5" fill="#3A3340" /><text x="760" y="675" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >RAG / embeddings</text><circle cx="1084" cy="670" r="3.5" fill="#19E3FF" /><circle cx="1095" cy="670" r="3.5" fill="#3A3340" /><circle cx="1106" cy="670" r="3.5" fill="#3A3340" /><text x="760" y="708" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >PyTorch · YOLOv8 · OpenCV</text><circle cx="1084" cy="703" r="3.5" fill="#19E3FF" /><circle cx="1095" cy="703" r="3.5" fill="#19E3FF" /><circle cx="1106" cy="703" r="3.5" fill="#3A3340" />
+<g transform="translate(1176 556) scale(0.6 0.6)"><path d="M156 192 C196 194 214 156 196 140 C182 128 166 142 176 152" fill="none" stroke="#E4D8CB" stroke-width="12" stroke-linecap="round"/><circle cx="178" cy="152" r="15" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="178" cy="152" r="6.5" fill="#FF2E88" /><circle cx="176" cy="150" r="2" fill="#fff" opacity="0.8" /><ellipse cx="76" cy="202" rx="30" ry="25" fill="#E4D8CB" /><ellipse cx="164" cy="202" rx="30" ry="25" fill="#E4D8CB" /><path d="M76 196 C72 150 92 132 120 132 C148 132 168 150 164 196 C162 214 146 224 120 224 C94 224 78 214 76 196 Z" fill="#F6EFE6" /><path d="M98 150 C104 142 114 140 120 140" fill="none" stroke="#fff" stroke-width="3" opacity="0.7" stroke-linecap="round"/><circle cx="120" cy="184" r="11" fill="#FF2E88" opacity="0.22" filter="url(#glow)"/><circle cx="120" cy="184" r="5.5" fill="#FF2E88" /><rect x="94" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><rect x="126" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><ellipse cx="104" cy="225" rx="14" ry="7" fill="#E4D8CB" /><ellipse cx="136" cy="225" rx="14" ry="7" fill="#E4D8CB" /><circle cx="99" cy="225" r="1.8" fill="#FF2E88" /><circle cx="104" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="109" cy="225" r="1.8" fill="#FF2E88" /><circle cx="131" cy="225" r="1.8" fill="#FF2E88" /><circle cx="136" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="141" cy="225" r="1.8" fill="#FF2E88" /><path d="M80 132 Q120 150 160 132 L160 140 Q120 158 80 140 Z" fill="#FF2E88" /><circle cx="120" cy="152" r="7" fill="#CDBEFF" /><text x="120" y="155.5" class="mn" font-size="8" fill="#3B2A8F" font-weight="600" text-anchor="middle" >M</text><g ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="94" cy="84" rx="13" ry="15" fill="#19E3FF" opacity="0.18" /><ellipse cx="94" cy="84" rx="7" ry="9" fill="#19E3FF" /><circle cx="96.5" cy="80.5" r="2.2" fill="#FFFFFF" opacity="0.9" /><ellipse cx="138" cy="84" rx="15" ry="17" fill="#19E3FF" opacity="0.18" /><ellipse cx="138" cy="84" rx="9" ry="11" fill="#19E3FF" /><circle cx="140.5" cy="80.5" r="2.2" fill="#FFFFFF" opacity="0.9" />
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M108 125 q6 7 12 0 q6 7 12 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 4 L120 -16" fill="none" stroke="#CDBEFF" stroke-width="3" />
+<circle cx="120" cy="-20" r="6" fill="#FF2E88" />
+<ellipse cx="120" cy="84" rx="84" ry="78" fill="#19E3FF" opacity="0.07" />
+<ellipse cx="120" cy="84" rx="84" ry="78" fill="none" stroke="#19E3FF" stroke-width="2" opacity="0.7" />
+<path d="M62 46 C74 26 94 16 112 14" fill="none" stroke="#fff" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+<rect x="52" y="140" width="136" height="12" rx="6" fill="#A57BFF" /></g></g>
+<rect x="760" y="760" width="73.6" height="34" rx="9" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.12000000000000001" stroke-opacity="0.4" />
+<text x="768" y="782" class="mn" font-size="12" fill="#19E3FF" opacity="1.0" >Stream</text>
+<rect x="839.6" y="760" width="44.8" height="34" rx="9" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.10800000000000001" stroke-opacity="0.35200000000000004" />
+<text x="847.6" y="782" class="mn" font-size="12" fill="#19E3FF" opacity="0.88" >ing</text>
+<rect x="890.4" y="760" width="44.8" height="34" rx="9" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.09600000000000002" stroke-opacity="0.30400000000000005" />
+<text x="898.4" y="782" class="mn" font-size="12" fill="#19E3FF" opacity="0.76" > UI</text>
+<rect x="941.1999999999999" y="760" width="73.6" height="34" rx="9" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.084" stroke-opacity="0.256" />
+<text x="949.1999999999999" y="782" class="mn" font-size="12" fill="#19E3FF" opacity="0.64" > feels</text>
+<rect x="1020.8" y="760" width="73.6" height="34" rx="9" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.07200000000000001" stroke-opacity="0.20800000000000002" />
+<text x="1028.8" y="782" class="mn" font-size="12" fill="#19E3FF" opacity="0.52" > alive</text>
+<rect x="1100.3999999999999" y="760" width="25.6" height="34" rx="9" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.06000000000000001" stroke-opacity="0.16000000000000003" />
+<text x="1108.3999999999999" y="782" class="mn" font-size="12" fill="#19E3FF" opacity="0.4" >…</text>
+<text x="760" y="822" class="mn" font-size="8" fill="#3E3845" >TOKENS FADE IN AS THEY STREAM — SAME COMPONENT AS MOCHI</text>
+<rect x="72" y="884" width="416" height="392" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="100" y="912" width="44" height="4" rx="2" fill="#5FF5D6" />
+<text x="156" y="918" class="mn" font-size="8.5" fill="#5FF5D6" >N°03 · BACKEND</text>
+<text x="98" y="982" class="sr" font-size="48" fill="#F7F1EA" font-style="italic" >Backend</text>
+<text x="100" y="1014" class="ss" font-size="14.5" fill="#ABA2B3" >APIs that respect the frontend.</text>
+<text x="100" y="1076" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Spring Boot</text><circle cx="404" cy="1071" r="3.5" fill="#5FF5D6" /><circle cx="415" cy="1071" r="3.5" fill="#5FF5D6" /><circle cx="426" cy="1071" r="3.5" fill="#3A3340" /><text x="100" y="1108" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Node / Route Handlers</text><circle cx="404" cy="1103" r="3.5" fill="#5FF5D6" /><circle cx="415" cy="1103" r="3.5" fill="#5FF5D6" /><circle cx="426" cy="1103" r="3.5" fill="#3A3340" /><text x="100" y="1140" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Flask</text><circle cx="404" cy="1135" r="3.5" fill="#5FF5D6" /><circle cx="415" cy="1135" r="3.5" fill="#5FF5D6" /><circle cx="426" cy="1135" r="3.5" fill="#3A3340" /><text x="100" y="1172" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >REST APIs</text><circle cx="404" cy="1167" r="3.5" fill="#5FF5D6" /><circle cx="415" cy="1167" r="3.5" fill="#5FF5D6" /><circle cx="426" cy="1167" r="3.5" fill="#5FF5D6" /><text x="100" y="1204" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >PostgreSQL / MySQL</text><circle cx="404" cy="1199" r="3.5" fill="#5FF5D6" /><circle cx="415" cy="1199" r="3.5" fill="#5FF5D6" /><circle cx="426" cy="1199" r="3.5" fill="#3A3340" /><text x="100" y="1236" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >MongoDB</text><circle cx="404" cy="1231" r="3.5" fill="#5FF5D6" /><circle cx="415" cy="1231" r="3.5" fill="#3A3340" /><circle cx="426" cy="1231" r="3.5" fill="#3A3340" />
+<rect x="512" y="884" width="416" height="392" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="540" y="912" width="44" height="4" rx="2" fill="#2B4BFF" />
+<text x="596" y="918" class="mn" font-size="8.5" fill="#2B4BFF" >N°04 · CLOUD</text>
+<text x="538" y="982" class="sr" font-size="48" fill="#F7F1EA" font-style="italic" >Cloud</text>
+<text x="540" y="1014" class="ss" font-size="14.5" fill="#ABA2B3" >Ship it somewhere real.</text>
+<text x="540" y="1076" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Vercel</text><circle cx="844" cy="1071" r="3.5" fill="#6F86FF" /><circle cx="855" cy="1071" r="3.5" fill="#6F86FF" /><circle cx="866" cy="1071" r="3.5" fill="#6F86FF" /><text x="540" y="1108" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >AWS</text><circle cx="844" cy="1103" r="3.5" fill="#6F86FF" /><circle cx="855" cy="1103" r="3.5" fill="#6F86FF" /><circle cx="866" cy="1103" r="3.5" fill="#3A3340" /><text x="540" y="1140" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Netlify</text><circle cx="844" cy="1135" r="3.5" fill="#6F86FF" /><circle cx="855" cy="1135" r="3.5" fill="#6F86FF" /><circle cx="866" cy="1135" r="3.5" fill="#3A3340" /><text x="540" y="1172" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Neon / Upstash</text><circle cx="844" cy="1167" r="3.5" fill="#6F86FF" /><circle cx="855" cy="1167" r="3.5" fill="#3A3340" /><circle cx="866" cy="1167" r="3.5" fill="#3A3340" />
+<rect x="952" y="884" width="416" height="392" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="980" y="912" width="44" height="4" rx="2" fill="#E62BD0" />
+<text x="1036" y="918" class="mn" font-size="8.5" fill="#E62BD0" >N°05 · DEVOPS</text>
+<text x="978" y="982" class="sr" font-size="48" fill="#F7F1EA" font-style="italic" >DevOps</text>
+<text x="980" y="1014" class="ss" font-size="14.5" fill="#ABA2B3" >Boring, repeatable, automated.</text>
+<text x="980" y="1076" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Git / GitHub</text><circle cx="1284" cy="1071" r="3.5" fill="#E62BD0" /><circle cx="1295" cy="1071" r="3.5" fill="#E62BD0" /><circle cx="1306" cy="1071" r="3.5" fill="#E62BD0" /><text x="980" y="1108" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >GitLab CI</text><circle cx="1284" cy="1103" r="3.5" fill="#E62BD0" /><circle cx="1295" cy="1103" r="3.5" fill="#E62BD0" /><circle cx="1306" cy="1103" r="3.5" fill="#3A3340" /><text x="980" y="1140" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Docker</text><circle cx="1284" cy="1135" r="3.5" fill="#E62BD0" /><circle cx="1295" cy="1135" r="3.5" fill="#E62BD0" /><circle cx="1306" cy="1135" r="3.5" fill="#3A3340" /><text x="980" y="1172" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Kubernetes</text><circle cx="1284" cy="1167" r="3.5" fill="#E62BD0" /><circle cx="1295" cy="1167" r="3.5" fill="#3A3340" /><circle cx="1306" cy="1167" r="3.5" fill="#3A3340" /><text x="980" y="1204" class="ss" font-size="15" fill="#F7F1EA" font-weight="500" >Helm</text><circle cx="1284" cy="1199" r="3.5" fill="#E62BD0" /><circle cx="1295" cy="1199" r="3.5" fill="#3A3340" /><circle cx="1306" cy="1199" r="3.5" fill="#3A3340" />
+<rect x="72" y="1300" width="1296" height="150" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="100" y="1328" width="44" height="4" rx="2" fill="#FF5CC8" /><text x="156" y="1334" class="mn" font-size="8.5" fill="#FF5CC8" >N°06 · TOOLS</text>
+<g clip-path="url(#strip)">
+<text x="100" y="1406" class="ss" font-size="24" fill="#F7F1EA" font-weight="800" >FIGMA</text>
+<text x="257.07196044921875" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="293.07196044921875" y="1408" class="sr" font-size="34" fill="#ABA2B3" font-style="italic" >Postman</text>
+<text x="442.67393493652344" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="478.67393493652344" y="1406" class="ss" font-size="24" fill="#F7F1EA" font-weight="800" >JIRA</text>
+<text x="592.2579040527344" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="628.2579040527344" y="1408" class="sr" font-size="34" fill="#ABA2B3" font-style="italic" >Linear</text>
+<text x="747.5828704833984" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="783.5828704833984" y="1406" class="ss" font-size="24" fill="#F7F1EA" font-weight="800" >CHROME DEVTOOLS</text>
+<text x="1225.5587921142578" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="1261.5587921142578" y="1408" class="sr" font-size="34" fill="#ABA2B3" font-style="italic" >Lighthouse</text>
+<text x="1446.0107421875" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="1482.0107421875" y="1406" class="ss" font-size="24" fill="#F7F1EA" font-weight="800" >STORYBOOK</text>
+<text x="1761.6026916503906" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="1797.6026916503906" y="1408" class="sr" font-size="34" fill="#ABA2B3" font-style="italic" >Playwright</text>
+<text x="1982.678955078125" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+<text x="2018.678955078125" y="1406" class="ss" font-size="24" fill="#F7F1EA" font-weight="800" >APEXCHARTS</text>
+<text x="2321.742889404297" y="1400" class="ss" font-size="13" fill="#FF5CC8" >✦</text>
+</g>
+<text x="1340" y="1334" class="mn" font-size="8" fill="#3E3845" text-anchor="end" >INFINITE MARQUEE · PAUSES ON HOVER</text>
+<text x="72" y="1510" class="mn" font-size="8.5" fill="#6E6676" >NO PROGRESS BARS — HONEST LEVELS, AND EVERY CARD LINKS TO THE PROJECTS THAT USE IT</text>
+<text x="1000" y="1516" class="hd" font-size="24" fill="#19E3FF" transform="rotate(-2 1000 1516)">ask me what she's learning next ✦</text>
+<rect width="1440" height="1580" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>

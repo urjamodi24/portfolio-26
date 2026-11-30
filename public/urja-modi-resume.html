@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urja Modi - Software Engineer</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+
+  * { box-sizing: border-box; }
+
+  html { background: #e9e9e9; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.38;
+    color: #111;
+    background: #fff;
+    max-width: 210mm;
+    margin: 12px auto;
+    padding: 12mm 14mm;
+    box-shadow: 0 2px 12px rgba(0,0,0,.15);
+  }
+
+  a { color: #111; text-decoration: none; }
+
+  /* Header */
+  header { text-align: center; margin-bottom: 6px; }
+  h1 {
+    font-size: 21pt;
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .role { font-size: 10.5pt; margin: 2px 0 4px; font-weight: 600; color: #333; }
+  .contact { font-size: 9.2pt; }
+  .contact span + span::before { content: "|"; margin: 0 7px; color: #888; }
+
+  /* Sections */
+  section { margin-top: 9px; }
+  h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    margin: 0 0 4px;
+    padding-bottom: 2px;
+    border-bottom: 1.2px solid #111;
+    font-weight: 700;
+  }
+
+  /* Entries */
+  .entry { margin-bottom: 7px; break-inside: avoid-page; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .row .title { font-weight: 700; font-size: 10pt; }
+  .row .date { font-size: 9.2pt; white-space: nowrap; }
+  .sub { display: flex; justify-content: space-between; font-style: italic; font-size: 9.4pt; color: #333; }
+  .sub-label { font-weight: 700; font-style: normal; margin: 4px 0 1px; font-size: 9.6pt; }
+
+  ul { margin: 2px 0 0; padding-left: 16px; }
+  li { margin: 1.2px 0; padding-left: 1px; }
+
+  .tech { margin-top: 2px; font-size: 9.3pt; }
+  .tech b { font-weight: 700; }
+
+  /* Skills */
+  .skills p { margin: 1.5px 0; }
+  .skills b { font-weight: 700; }
+
+  p { margin: 0; }
+
+  @media print {
+    html, body { background: #fff; }
+    body { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    a { color: #111; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Urja Modi</h1>
+  <div class="role">Software Engineer | SDE-1</div>
+  <div class="contact">
+    <span>+91 9638851999</span>
+    <span><a href="mailto:urja7112@gmail.com">urja7112@gmail.com</a></span>
+    <span>Bengaluru, India</span>
+  </div>
+  <div class="contact">
+    <!-- TODO: replace the three URLs below with your real links -->
+    <span><a href="https://www.linkedin.com/in/YOUR-USERNAME">LinkedIn</a></span>
+    <span><a href="https://github.com/YOUR-USERNAME">GitHub</a></span>
+    <span><a href="https://YOUR-PORTFOLIO.com">Portfolio</a></span>
+  </div>
+</header>
+
+<section>
+  <h2>Professional Summary</h2>
+  <p>Software developer with professional experience building customer-facing websites and SaaS products. Skilled in product workflows, reusable UI components, CRUD operations, API integrations, data handling, responsive interfaces, and end-to-end testing using React, Next.js, JavaScript, and TypeScript. Previously worked with Angular, Spring Boot, and MySQL during a full-stack development internship. Interested in building reliable, maintainable software and solving practical engineering problems.</p>
+</section>
+
+<section class="skills">
+  <h2>Technical Skills</h2>
+  <p><b>Languages:</b> JavaScript, TypeScript, Java, Python, C++, SQL, HTML, CSS</p>
+  <p><b>Frameworks &amp; Libraries:</b> React, Next.js, Angular 15, Spring Boot, Flask, Bootstrap, Tailwind CSS, Angular Material</p>
+  <p><b>State, APIs &amp; UI:</b> Redux Toolkit, REST APIs, Axios, React ApexCharts</p>
+  <p><b>Databases:</b> MySQL, MongoDB, SQLite</p>
+  <p><b>Tools, Cloud &amp; DevOps:</b> Git, GitHub, GitLab, Postman, Jira, Docker, Kubernetes, Helm Charts, AWS Services</p>
+</section>
+
+<section>
+  <h2>Work Experience</h2>
+
+  <div class="entry">
+    <div class="row"><span class="title">Junior Software Developer</span><span class="date">Aug 2025 – Nov 2026</span></div>
+    <div class="sub"><span>Perisync</span><span>Bengaluru, Karnataka</span></div>
+
+    <div class="sub-label">The Water Firm</div>
+    <ul>
+      <li>Developed a customer-facing landing page with navigation, bento-style layouts, responsive sections, form workflows, and API integration; added form-completion progress feedback and page metadata for SEO.</li>
+    </ul>
+
+    <div class="sub-label">Zunoy Bug Tracker</div>
+    <ul>
+      <li>Contributed from the early development stages and used the shared UI kit to build consistent, reusable interfaces. Implemented bug CRUD workflows with table, Kanban, and card views.</li>
+      <li>Built supporting features including tags, document and folder management, recent activity, custom fields, resolution fields, status-flow visualization, and activity timelines.</li>
+      <li>Implemented bidirectional pagination with a load-gap action, plus sorting, filtering, breadcrumbs, browser-history navigation, popovers, document views, and tier-based validation. Built a dashboard for bug and project information.</li>
+    </ul>
+
+    <div class="sub-label">Zunoy Uptime</div>
+    <ul>
+      <li>Learned the existing product architecture and enhanced dependent monitors, custom widgets, and escalation policies. Integrated APIs into assigned modules and contributed to monitor CRUD workflows across multiple monitor types.</li>
+      <li>Documented API requirements, tested own and team-delivered functionality, fixed defects (e.g., missing loading states), and researched competitor workflows to inform product improvements.</li>
+    </ul>
+
+    <div class="sub-label">Zunoy Forms</div>
+    <ul>
+      <li>Redesigned and extended the existing platform while preserving the developer-facing form API workflow and minimizing disruption to existing users.</li>
+      <li>Built a no-code form builder with public forms, templates, first-time user guidance, version control, and consistent builder, preview, and published-form experiences. Implemented conditional logic, calculated, hidden, and respondent fields.</li>
+      <li>Added partial-response capture, visitor tracking, form drop-off insights, API key management, and access controls for submission limits, scheduling, pause/close states, and password protection.</li>
+      <li>Developed sharing and embedding options for Notion and websites, plus configurable link-preview metadata (title, description, browser icon, sharing image) with a dynamic default image. Built a Forms dashboard and performed responsive and end-to-end testing.</li>
+    </ul>
+    <div class="tech"><b>Technologies:</b> React, Next.js, JavaScript, TypeScript, Redux Toolkit, REST APIs, HTML, CSS</div>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="title">Full Stack Developer Intern</span><span class="date">Feb 2025 – Jun 2025</span></div>
+    <div class="sub"><span>Kaha Technologies (acquired by boAt)</span><span>Hybrid</span></div>
+    <ul>
+      <li>Developed an internal application for tracking customer data and product inventory using Angular 15 and Spring Boot.</li>
+      <li>Implemented CRUD operations for product and customer management, supporting tracking of customer product ownership.</li>
+      <li>Built responsive UI components with Angular Material and collaborated with cross-functional teams using GitLab and code reviews.</li>
+      <li>Worked on MySQL database design for an IoT-based smartwatch product-tracking system.</li>
+    </ul>
+    <div class="tech"><b>Technologies:</b> Angular 15, Spring Boot, MySQL, Angular Material, GitLab</div>
+  </div>
+</section>
+
+<section>
+  <h2>Projects &amp; Research</h2>
+
+  <div class="entry">
+    <div class="row"><span class="title">Anomaly Detection in Road Accidents</span><span class="date">Published Research</span></div>
+    <ul>
+      <li>Developed a real-time surveillance-video anomaly detection system using YOLOv8 and CNN architecture.</li>
+      <li>Integrated license-plate recognition with YOLOv8 and PaddleOCR, plus a Twilio API alert workflow for rescue teams.</li>
+      <li>Research paper published at the ENASE International Conference on Software Engineering Methodologies.</li>
+    </ul>
+    <div class="tech"><b>Technologies:</b> Python, PyTorch, YOLOv8, OpenCV, React, PaddleOCR, Twilio API</div>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="title">Job Portal Application</span><span class="date">Full-Stack Development</span></div>
+    <ul>
+      <li>Built a job portal with separate recruiter and job-seeker interfaces and CRUD workflows.</li>
+      <li>Developed Spring Boot REST APIs with MySQL and MongoDB integration, and a responsive Angular frontend with application routing.</li>
+    </ul>
+    <div class="tech"><b>Technologies:</b> Spring Boot, Angular, TypeScript, MySQL, MongoDB, Bootstrap</div>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="title">Sensitive Data Detection Tool</span><span class="date">Security &amp; Backend Development</span></div>
+    <ul>
+      <li>Built a PII/PCI data-scanning system with a Flask REST API and pattern recognition for PAN, SSN, and credit-card data.</li>
+      <li>Designed secure file uploads, a normalized SQLite database, and Docker-based containerization.</li>
+    </ul>
+    <div class="tech"><b>Technologies:</b> Flask, SQLAlchemy, SQLite, Bootstrap, Docker, Python</div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="title">Bachelor of Technology in Computer Science and Engineering</span><span class="date">Sep 2021 – May 2025</span></div>
+    <div class="sub"><span>PES University, Bengaluru</span><span>GPA: 7.82/10</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications &amp; Achievements</h2>
+  <ul>
+    <li><b>Academic Excellence:</b> Distinction Awards Merit Certificate for maintaining 7.75+ SGPA at PES University.</li>
+    <li><b>AWS Educate:</b> Compute, Databases, Storage, Networking, and Serverless – Amazon Web Services.</li>
+    <li><b>Problem Solving (Intermediate)</b> – HackerRank.</li>
+    <li><b>Jira Work Management Fundamentals</b> – Atlassian.</li>
+  </ul>
+</section>
+
+</body>
+</html>

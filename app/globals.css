@@ -1,0 +1,280 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ tokens
+   Values are RGB triplets so Tailwind can apply alpha: bg-pink/10 */
+:root,
+[data-theme="dark"] {
+  --bg: 14 13 16;
+  --bg-deep: 7 6 8;
+  --surface: 21 19 24;
+  --surface-2: 28 25 32;
+  --line: 41 36 46;
+  --line-2: 58 51 64;
+  --fg: 247 241 234;
+  --muted: 171 162 179;
+  --subtle: 140 132 150; /* ≥4.5:1 on bg and surface (small mono labels) */
+  --dim: 62 56 69;
+  --pink: 255 46 136;
+  --pink-text: 255 46 136;
+  --rose: 194 24 91;
+  --neon: 255 92 200;
+  --cyan: 25 227 255;
+  --aqua: 95 245 214;
+  --violet: 165 123 255;
+  --purple: 139 61 255;
+  --magenta: 230 43 208;
+  --royal: 111 134 255;
+  --lavender: 205 190 255;
+  --grain-color: 255;
+  --grain-opacity: 0.05;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: 246 239 230;
+  --bg-deep: 239 229 217;
+  --surface: 251 248 244;
+  --surface-2: 255 255 255;
+  --line: 230 220 208;
+  --line-2: 213 201 188;
+  --fg: 20 18 22;
+  --muted: 94 87 99;
+  --subtle: 104 96 110; /* ≥4.5:1 on cream */
+  --dim: 185 175 185;
+  --pink: 240 23 122;
+  --pink-text: 184 15 92;
+  --rose: 194 24 91;
+  --neon: 214 32 160;
+  --cyan: 6 112 140;
+  --aqua: 4 120 95;
+  --violet: 107 43 224;
+  --purple: 107 43 224;
+  --magenta: 176 22 156;
+  --royal: 43 75 255;
+  --lavender: 107 43 224;
+  --grain-color: 0;
+  --grain-opacity: 0.045;
+  color-scheme: light;
+}
+
+/* Formal: deep navy, calm blue accent, cool supporting colours. Same motion as the
+   other themes — only the palette, grain and type styling are quieter. */
+[data-theme="formal"] {
+  --bg: 11 17 32;
+  --bg-deep: 7 11 22;
+  --surface: 17 25 44;
+  --surface-2: 24 34 58;
+  --line: 36 48 74;
+  --line-2: 52 66 96;
+  --fg: 236 241 248;
+  --muted: 160 174 196;
+  --subtle: 120 136 162;
+  --dim: 64 78 106;
+  --pink: 96 165 250;
+  --pink-text: 96 165 250;
+  --rose: 59 130 246;
+  --neon: 147 197 253;
+  --cyan: 45 212 191;
+  --aqua: 94 234 212;
+  --violet: 129 140 248;
+  --purple: 79 70 229;
+  --magenta: 155 110 250;
+  --royal: 96 165 250;
+  --lavender: 165 180 252;
+  --grain-color: 255;
+  --grain-opacity: 0;
+  color-scheme: dark;
+}
+
+/* Accent picker: overrides only the main highlight colour (the "pink" token),
+   on top of whichever theme is active. Light theme gets darker text variants for contrast. */
+[data-accent="pink"] { --pink: 255 46 136; --pink-text: 255 46 136; --neon: 255 92 200; --rose: 194 24 91; }
+[data-accent="blue"] { --pink: 96 165 250; --pink-text: 96 165 250; --neon: 147 197 253; --rose: 59 130 246; }
+[data-accent="teal"] { --pink: 45 212 191; --pink-text: 45 212 191; --neon: 94 234 212; --rose: 13 148 136; }
+[data-accent="violet"] { --pink: 167 139 250; --pink-text: 167 139 250; --neon: 196 181 253; --rose: 124 58 237; }
+[data-accent="amber"] { --pink: 251 191 36; --pink-text: 251 191 36; --neon: 252 211 77; --rose: 217 119 6; }
+[data-theme="light"][data-accent="pink"] { --pink: 240 23 122; --pink-text: 184 15 92; --neon: 214 32 160; }
+[data-theme="light"][data-accent="blue"] { --pink: 37 99 235; --pink-text: 29 78 216; --neon: 59 130 246; }
+[data-theme="light"][data-accent="teal"] { --pink: 13 148 136; --pink-text: 15 118 110; --neon: 20 184 166; }
+[data-theme="light"][data-accent="violet"] { --pink: 124 58 237; --pink-text: 109 40 217; --neon: 139 92 246; }
+[data-theme="light"][data-accent="amber"] { --pink: 180 83 9; --pink-text: 146 64 14; --neon: 217 119 6; }
+
+@layer base {
+  html {
+    /* non-static so framer-motion useScroll can measure targets against the page */
+    position: relative;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  /* Grid items default to min-width:auto, so wide content (code blocks, long words)
+     stretches the track past the viewport on phones. */
+  .grid > * {
+    min-width: 0;
+  }
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  body {
+    @apply bg-bg font-sans text-fg antialiased;
+    overflow-x: clip;
+  }
+  ::selection {
+    background: rgb(var(--pink));
+    color: rgb(var(--bg));
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--violet));
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-5 md:px-10 lg:px-[72px];
+  }
+  .caps {
+    @apply font-display font-extrabold uppercase leading-[0.92];
+    letter-spacing: -0.02em;
+  }
+  /* Accent words ("I craft", "shipped.", "01"): a light weight of the display face,
+     contrasting with the extra-bold caps. */
+  .serif-it {
+    @apply font-serif;
+    font-weight: 300;
+    font-style: normal;
+    letter-spacing: -0.03em;
+  }
+  .label {
+    @apply font-mono text-[12px] uppercase tracking-[0.04em] text-subtle;
+  }
+  .card {
+    @apply rounded-card border border-line bg-surface;
+  }
+  .hairline {
+    @apply border-line;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  /* classes used inside inline product mocks (SVG) */
+  .ss {
+    font-family: var(--font-sans), Arial, sans-serif;
+  }
+  .sr {
+    font-family: var(--font-display), Arial, sans-serif;
+    font-weight: 300;
+  }
+  .mn {
+    font-family: var(--font-mono), ui-monospace, monospace;
+  }
+  .hd {
+    font-family: var(--font-sans), Arial, sans-serif;
+    font-style: italic;
+  }
+}
+
+/* ------------------------------------------------------------------ grain overlay */
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  mix-blend-mode: overlay;
+}
+[data-theme="light"] .grain {
+  mix-blend-mode: multiply;
+}
+
+/* hero code pill: slowly drifting accent gradient */
+.hero-pill {
+  background: linear-gradient(120deg, rgb(var(--pink)), rgb(var(--purple)), rgb(var(--cyan)), rgb(var(--pink)));
+  background-size: 300% 100%;
+  animation: pill-drift 9s ease-in-out infinite alternate;
+}
+@keyframes pill-drift {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+/* dotted background used by hero + contact */
+.dots {
+  background-image: radial-gradient(rgb(var(--lavender) / 0.12) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* theme switch: circle wipe via View Transitions */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.15s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------ Mochi */
+.mochi-tail-wag {
+  animation: mochi-wag 0.33s ease-in-out 4 alternate;
+}
+.mochi-heart {
+  animation: mochi-pulse 2.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.mochi-breathe {
+  animation: mochi-breathe 2.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: bottom;
+}
+.mochi-z {
+  animation: mochi-z 2.4s ease-in infinite;
+}
+@keyframes mochi-wag {
+  from { transform: rotate(-14deg); }
+  to { transform: rotate(14deg); }
+}
+@keyframes mochi-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(0.8); }
+}
+@keyframes mochi-breathe {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.03); }
+}
+@keyframes mochi-z {
+  0% { opacity: 0; transform: translate(0, 6px); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translate(6px, -14px); }
+}

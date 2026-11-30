@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2360" viewBox="0 0 1600 2360">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+.sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+.ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5E5C57"/></marker></defs>
+<rect width="1600" height="2360" fill="#0B0B0C"/>
+<text x="80" y="92" class="mn" font-size="11" fill="#5E5C57">19 — ENGINEERING ARCHITECTURE</text>
+<text x="1520" y="92" class="mn" font-size="11" fill="#5E5C57" text-anchor="end">NEXT.JS 15 · APP ROUTER · RSC-FIRST</text>
+<text x="76" y="180" class="ss" font-size="72" fill="#EDEAE3" font-weight="500" letter-spacing="-3">Built like a <tspan class="sr" font-style="italic" font-weight="400" font-size="80" letter-spacing="-1">product.</tspan></text>
+<rect x="80" y="260" width="640" height="1300" rx="20" fill="#121214" stroke="#232327" />
+<text x="112" y="300" class="mn" font-size="11" fill="#EDEAE3">FOLDER STRUCTURE</text>
+<text x="112" y="340" class="mn" font-size="11" fill="#EDEAE3">app/</text>
+<line x1="122" y1="371" x2="134" y2="371" stroke="#34343A"/>
+<text x="140" y="376" class="mn" font-size="11" fill="#EDEAE3">(site)/</text>
+<line x1="150" y1="407" x2="162" y2="407" stroke="#34343A"/>
+<text x="168" y="412" class="mn" font-size="11" fill="#9A978F">layout.tsx</text>
+<text x="688" y="412" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">nav, footer, providers</text>
+<line x1="150" y1="443" x2="162" y2="443" stroke="#34343A"/>
+<text x="168" y="448" class="mn" font-size="11" fill="#9A978F">page.tsx</text>
+<text x="688" y="448" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">home — RSC</text>
+<line x1="150" y1="479" x2="162" y2="479" stroke="#34343A"/>
+<text x="168" y="484" class="mn" font-size="11" fill="#9A978F">work/[slug]/page.tsx</text>
+<text x="688" y="484" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">case study</text>
+<line x1="150" y1="515" x2="162" y2="515" stroke="#34343A"/>
+<text x="168" y="520" class="mn" font-size="11" fill="#9A978F">writing/[slug]/page.tsx</text>
+<text x="688" y="520" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">MDX article</text>
+<line x1="150" y1="551" x2="162" y2="551" stroke="#34343A"/>
+<text x="168" y="556" class="mn" font-size="11" fill="#9A978F">lab/[slug]/page.tsx</text>
+<line x1="150" y1="587" x2="162" y2="587" stroke="#34343A"/>
+<text x="168" y="592" class="mn" font-size="11" fill="#9A978F">about/page.tsx</text>
+<line x1="122" y1="623" x2="134" y2="623" stroke="#34343A"/>
+<text x="140" y="628" class="mn" font-size="11" fill="#FF5B2E">api/ask/route.ts</text>
+<text x="688" y="628" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">edge · AI stream</text>
+<line x1="122" y1="659" x2="134" y2="659" stroke="#34343A"/>
+<text x="140" y="664" class="mn" font-size="11" fill="#9A978F">og/[slug]/route.tsx</text>
+<text x="688" y="664" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">OG images</text>
+<line x1="122" y1="695" x2="134" y2="695" stroke="#34343A"/>
+<text x="140" y="700" class="mn" font-size="11" fill="#9A978F">sitemap.ts · robots.ts · rss.xml/</text>
+<text x="112" y="736" class="mn" font-size="11" fill="#EDEAE3">components/</text>
+<line x1="122" y1="767" x2="134" y2="767" stroke="#34343A"/>
+<text x="140" y="772" class="mn" font-size="11" fill="#EDEAE3">ui/</text>
+<text x="688" y="772" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">shadcn, restyled</text>
+<line x1="150" y1="803" x2="162" y2="803" stroke="#34343A"/>
+<text x="168" y="808" class="mn" font-size="11" fill="#9A978F">button · badge · dialog · command</text>
+<line x1="122" y1="839" x2="134" y2="839" stroke="#34343A"/>
+<text x="140" y="844" class="mn" font-size="11" fill="#EDEAE3">sections/</text>
+<text x="688" y="844" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">Hero, About, Work…</text>
+<line x1="122" y1="875" x2="134" y2="875" stroke="#34343A"/>
+<text x="140" y="880" class="mn" font-size="11" fill="#EDEAE3">motion/</text>
+<text x="688" y="880" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">client islands</text>
+<line x1="150" y1="911" x2="162" y2="911" stroke="#34343A"/>
+<text x="168" y="916" class="mn" font-size="11" fill="#9A978F">reveal.tsx · magnetic.tsx · cursor.tsx</text>
+<line x1="150" y1="947" x2="162" y2="947" stroke="#34343A"/>
+<text x="168" y="952" class="mn" font-size="11" fill="#9A978F">tilt-card.tsx · page-transition.tsx</text>
+<line x1="122" y1="983" x2="134" y2="983" stroke="#34343A"/>
+<text x="140" y="988" class="mn" font-size="11" fill="#EDEAE3">canvas/</text>
+<text x="688" y="988" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">lazy, ssr:false</text>
+<line x1="150" y1="1019" x2="162" y2="1019" stroke="#34343A"/>
+<text x="168" y="1024" class="mn" font-size="11" fill="#9A978F">neural-field.tsx (R3F)</text>
+<text x="112" y="1060" class="mn" font-size="11" fill="#EDEAE3">content/</text>
+<text x="688" y="1060" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">MDX + typed data</text>
+<line x1="122" y1="1091" x2="134" y2="1091" stroke="#34343A"/>
+<text x="140" y="1096" class="mn" font-size="11" fill="#9A978F">work/*.mdx · writing/*.mdx · lab/*.mdx</text>
+<line x1="122" y1="1127" x2="134" y2="1127" stroke="#34343A"/>
+<text x="140" y="1132" class="mn" font-size="11" fill="#9A978F">profile.ts · experience.ts</text>
+<text x="112" y="1168" class="mn" font-size="11" fill="#EDEAE3">lib/</text>
+<line x1="122" y1="1199" x2="134" y2="1199" stroke="#34343A"/>
+<text x="140" y="1204" class="mn" font-size="11" fill="#9A978F">motion.ts</text>
+<text x="688" y="1204" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">easings, variants</text>
+<line x1="122" y1="1235" x2="134" y2="1235" stroke="#34343A"/>
+<text x="140" y="1240" class="mn" font-size="11" fill="#9A978F">lenis.ts · gsap.ts</text>
+<line x1="122" y1="1271" x2="134" y2="1271" stroke="#34343A"/>
+<text x="140" y="1276" class="mn" font-size="11" fill="#EDEAE3">ai/</text>
+<text x="688" y="1276" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">prompt, retrieval</text>
+<line x1="122" y1="1307" x2="134" y2="1307" stroke="#34343A"/>
+<text x="140" y="1312" class="mn" font-size="11" fill="#9A978F">seo.ts · utils.ts</text>
+<text x="112" y="1348" class="mn" font-size="11" fill="#EDEAE3">styles/</text>
+<line x1="122" y1="1379" x2="134" y2="1379" stroke="#34343A"/>
+<text x="140" y="1384" class="mn" font-size="11" fill="#9A978F">tokens.css</text>
+<text x="688" y="1384" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">CSS vars → Tailwind</text>
+<text x="112" y="1420" class="mn" font-size="11" fill="#EDEAE3">public/</text>
+<line x1="122" y1="1451" x2="134" y2="1451" stroke="#34343A"/>
+<text x="140" y="1456" class="mn" font-size="11" fill="#9A978F">fonts/ · images/ · Urja-Modi-Resume.pdf</text>
+<text x="112" y="1492" class="mn" font-size="11" fill="#EDEAE3">tests/</text>
+<text x="688" y="1492" class="ss" font-size="12.5" fill="#5E5C57" text-anchor="end">Playwright + axe</text>
+<rect x="760" y="260" width="760" height="600" rx="20" fill="#121214" stroke="#232327" />
+<text x="792" y="300" class="mn" font-size="11" fill="#EDEAE3">RENDERING MODEL — SERVER FIRST, CLIENT ISLANDS</text>
+<rect x="792" y="330" width="696" height="300" rx="14" fill="#7BD88F" stroke="#7BD88F" fill-opacity="0.04" stroke-opacity="0.3" />
+<text x="812" y="360" class="mn" font-size="10" fill="#7BD88F">SERVER COMPONENTS (0 KB JS)</text>
+<text x="812" y="394" class="ss" font-size="15" fill="#9A978F">Layout · Nav shell · Sections</text>
+<text x="812" y="420" class="ss" font-size="15" fill="#9A978F">Case-study MDX · Articles</text>
+<text x="812" y="446" class="ss" font-size="15" fill="#9A978F">Experience · Archive table</text>
+<text x="812" y="472" class="ss" font-size="15" fill="#9A978F">Metadata · JSON-LD</text>
+<rect x="1192" y="360" width="108" height="44" rx="12" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1246" y="388" class="ss" font-size="13" fill="#EDEAE3" text-anchor="middle">Reveal</text>
+<rect x="1310" y="360" width="108" height="44" rx="12" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1364" y="388" class="ss" font-size="13" fill="#EDEAE3" text-anchor="middle">Magnetic</text>
+<rect x="1192" y="420" width="108" height="44" rx="12" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1246" y="448" class="ss" font-size="13" fill="#EDEAE3" text-anchor="middle">Cursor</text>
+<rect x="1310" y="420" width="108" height="44" rx="12" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1364" y="448" class="ss" font-size="13" fill="#EDEAE3" text-anchor="middle">Tilt</text>
+<rect x="1192" y="480" width="108" height="44" rx="12" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1246" y="508" class="ss" font-size="13" fill="#EDEAE3" text-anchor="middle">⌘K + Ask AI</text>
+<rect x="1310" y="480" width="108" height="44" rx="12" fill="#FF5B2E" stroke="#FF5B2E" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="1364" y="508" class="ss" font-size="13" fill="#EDEAE3" text-anchor="middle">Theme</text>
+<text x="1192" y="600" class="mn" font-size="9.5" fill="#FF5B2E">CLIENT ISLANDS · 'USE CLIENT'</text>
+<rect x="792" y="650" width="696" height="180" rx="14" fill="#B9C7FF" stroke="#B9C7FF" fill-opacity="0.04" stroke-opacity="0.3" />
+<text x="812" y="680" class="mn" font-size="10" fill="#B9C7FF">LAZY (DYNAMIC IMPORT, IN-VIEW)</text>
+<text x="812" y="714" class="ss" font-size="15" fill="#9A978F">R3F neural field — next/dynamic, ssr:false, poster first</text>
+<text x="812" y="740" class="ss" font-size="15" fill="#9A978F">GSAP + ScrollTrigger — loaded on first scroll</text>
+<text x="812" y="766" class="ss" font-size="15" fill="#9A978F">Lab experiments — per-route chunks</text>
+<text x="812" y="792" class="ss" font-size="15" fill="#9A978F">Charts in case studies — island on visibility</text>
+<rect x="760" y="880" width="760" height="680" rx="20" fill="#121214" stroke="#232327" />
+<text x="792" y="920" class="mn" font-size="11" fill="#EDEAE3">FRAMER MOTION + GSAP + LENIS — IMPLEMENTATION PLAN</text>
+<text x="792" y="972" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">1</text>
+<text x="832" y="966" class="mn" font-size="13" fill="#EDEAE3">LazyMotion + domAnimation</text>
+<text x="832" y="990" class="ss" font-size="14" fill="#9A978F">Use m.* components; ~15 KB instead of ~34 KB.</text>
+<text x="792" y="1036" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">2</text>
+<text x="832" y="1030" class="mn" font-size="13" fill="#EDEAE3">&lt;MotionConfig reducedMotion="user"&gt;</text>
+<text x="832" y="1054" class="ss" font-size="14" fill="#9A978F">One switch honours OS settings everywhere.</text>
+<text x="792" y="1100" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">3</text>
+<text x="832" y="1094" class="mn" font-size="13" fill="#EDEAE3">lib/motion.ts</text>
+<text x="832" y="1118" class="ss" font-size="14" fill="#9A978F">Shared easings, durations, variants (fadeUp, mask, stagger).</text>
+<text x="792" y="1164" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">4</text>
+<text x="832" y="1158" class="mn" font-size="13" fill="#EDEAE3">&lt;Reveal&gt; primitive</text>
+<text x="832" y="1182" class="ss" font-size="14" fill="#9A978F">whileInView + viewport {once, margin −10%} for every block.</text>
+<text x="792" y="1228" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">5</text>
+<text x="832" y="1222" class="mn" font-size="13" fill="#EDEAE3">layoutId + View Transitions</text>
+<text x="832" y="1246" class="ss" font-size="14" fill="#9A978F">Card → case-study title morph; nav pill highlight.</text>
+<text x="792" y="1292" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">6</text>
+<text x="832" y="1286" class="mn" font-size="13" fill="#EDEAE3">useSpring for pointer FX</text>
+<text x="832" y="1310" class="ss" font-size="14" fill="#9A978F">Magnetic, cursor, tilt — no React re-render per frame.</text>
+<text x="792" y="1356" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">7</text>
+<text x="832" y="1350" class="mn" font-size="13" fill="#EDEAE3">GSAP only for scrub</text>
+<text x="832" y="1374" class="ss" font-size="14" fill="#9A978F">ScrollTrigger: text scrub, timeline rail, parallax.</text>
+<text x="792" y="1420" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">8</text>
+<text x="832" y="1414" class="mn" font-size="13" fill="#EDEAE3">Lenis ↔ GSAP ticker</text>
+<text x="832" y="1438" class="ss" font-size="14" fill="#9A978F">lenis.raf on gsap.ticker; ScrollTrigger.update on scroll.</text>
+<text x="792" y="1484" class="sr" font-size="26" fill="#FF5B2E" font-style="italic">9</text>
+<text x="832" y="1478" class="mn" font-size="13" fill="#EDEAE3">Kill switches</text>
+<text x="832" y="1502" class="ss" font-size="14" fill="#9A978F">Disable on touch, reduced motion, offscreen, low-power.</text>
+<rect x="80" y="1600" width="468" height="300" rx="20" fill="#121214" stroke="#232327" />
+<text x="108" y="1640" class="mn" font-size="11" fill="#7BD88F">PERFORMANCE BUDGET</text>
+<text x="108" y="1682" class="ss" font-size="15" fill="#9A978F">— Lighthouse ≥ 95 every category</text>
+<text x="108" y="1714" class="ss" font-size="15" fill="#9A978F">— LCP &lt; 1.8s · CLS &lt; 0.02 · INP &lt; 150ms</text>
+<text x="108" y="1746" class="ss" font-size="15" fill="#9A978F">— Initial JS &lt; 120 KB gz</text>
+<text x="108" y="1778" class="ss" font-size="15" fill="#9A978F">— next/image AVIF + blur placeholders</text>
+<text x="108" y="1810" class="ss" font-size="15" fill="#9A978F">— next/font self-hosted, subset</text>
+<text x="108" y="1842" class="ss" font-size="15" fill="#9A978F">— Bundle analyzer + Lighthouse CI on PR</text>
+<rect x="566" y="1600" width="468" height="300" rx="20" fill="#121214" stroke="#232327" />
+<text x="594" y="1640" class="mn" font-size="11" fill="#B9C7FF">SEO</text>
+<text x="594" y="1682" class="ss" font-size="15" fill="#9A978F">— Metadata API per route</text>
+<text x="594" y="1714" class="ss" font-size="15" fill="#9A978F">— Dynamic OG images (edge)</text>
+<text x="594" y="1746" class="ss" font-size="15" fill="#9A978F">— JSON-LD: Person, Article, CreativeWork</text>
+<text x="594" y="1778" class="ss" font-size="15" fill="#9A978F">— sitemap.ts, robots.ts, RSS</text>
+<text x="594" y="1810" class="ss" font-size="15" fill="#9A978F">— Canonical URLs, semantic headings</text>
+<text x="594" y="1842" class="ss" font-size="15" fill="#9A978F">— Fast TTFB via static generation</text>
+<rect x="1052" y="1600" width="468" height="300" rx="20" fill="#121214" stroke="#232327" />
+<text x="1080" y="1640" class="mn" font-size="11" fill="#FF5B2E">ACCESSIBILITY AA</text>
+<text x="1080" y="1682" class="ss" font-size="15" fill="#9A978F">— Contrast ≥ 4.5:1 for all body text</text>
+<text x="1080" y="1714" class="ss" font-size="15" fill="#9A978F">— Visible :focus-visible rings</text>
+<text x="1080" y="1746" class="ss" font-size="15" fill="#9A978F">— Skip link · landmark regions</text>
+<text x="1080" y="1778" class="ss" font-size="15" fill="#9A978F">— Menu + ⌘K are focus-trapped dialogs</text>
+<text x="1080" y="1810" class="ss" font-size="15" fill="#9A978F">— aria-live for AI answers, toasts</text>
+<text x="1080" y="1842" class="ss" font-size="15" fill="#9A978F">— axe + Playwright in CI</text>
+<rect x="80" y="1950" width="1440" height="330" rx="20" fill="#121214" stroke="#232327" />
+<text x="112" y="1990" class="mn" font-size="11" fill="#EDEAE3">CONTENT + AI DATA FLOW</text>
+<rect x="112" y="2030" width="240" height="100" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="130" y="2068" class="ss" font-size="15" fill="#EDEAE3" font-weight="500">MDX + typed TS data</text>
+<text x="130" y="2094" class="mn" font-size="9" fill="#5E5C57">CONTENT/ · GIT = CMS</text>
+<line x1="352" y1="2080" x2="392" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="392" y="2030" width="240" height="100" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="410" y="2068" class="ss" font-size="15" fill="#EDEAE3" font-weight="500">Velite / content-collections</text>
+<text x="410" y="2094" class="mn" font-size="9" fill="#5E5C57">ZOD-VALIDATED AT BUILD</text>
+<line x1="632" y1="2080" x2="672" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="672" y="2030" width="240" height="100" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="690" y="2068" class="ss" font-size="15" fill="#EDEAE3" font-weight="500">RSC pages</text>
+<text x="690" y="2094" class="mn" font-size="9" fill="#5E5C57">STATIC HTML AT DEPLOY</text>
+<line x1="912" y1="2080" x2="952" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="952" y="2030" width="240" height="100" rx="14" fill="#17171A" stroke="#34343A" />
+<text x="970" y="2068" class="ss" font-size="15" fill="#EDEAE3" font-weight="500">Vercel edge CDN</text>
+<text x="970" y="2094" class="mn" font-size="9" fill="#5E5C57">GLOBAL, CACHED</text>
+<line x1="1192" y1="2080" x2="1232" y2="2080" stroke="#5E5C57" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="1232" y="2030" width="240" height="100" rx="14" fill="#17171A" stroke="#FF5B2E" stroke-opacity="0.6" />
+<text x="1250" y="2068" class="ss" font-size="15" fill="#B9C7FF" font-weight="500">Ask AI route</text>
+<text x="1250" y="2094" class="mn" font-size="9" fill="#5E5C57">EMBEDS CONTENT → LLM STREAM</text>
+<text x="112" y="2186" class="ss" font-size="15" fill="#9A978F">Ask AI is grounded only in your own content (résumé, case studies, posts) — retrieval over build-time embeddings, streamed with citations,</text>
+<text x="112" y="2212" class="ss" font-size="15" fill="#9A978F">rate-limited at the edge. Deploy: Vercel · preview per PR · Lighthouse CI + Playwright + axe as required checks.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><radialGradient id="cg" cx="720" cy="980" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.22"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#EDEAE3" fill-opacity="0.08"/></pattern></defs>
+<rect width="1440" height="1100" fill="#0E0D10"/>
+<rect x="0" y="0" width="1440" height="1100" rx="0" fill="url(#dots)" />
+<rect x="0" y="0" width="1440" height="1100" rx="0" fill="url(#cg)" />
+<line x1="72" y1="100" x2="1368" y2="100" stroke="#29242E"/><text x="72" y="140" class="mn" font-size="10" fill="#FF2E88" >N°07</text><text x="136" y="140" class="mn" font-size="10" fill="#6E6676" >CONTACT</text><text x="1368" y="140" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >REPLIES WITHIN 24H · IST</text>
+<text x="62" y="300" class="ss" font-size="120" fill="#F7F1EA" font-weight="800" >LET'S BUILD</text>
+<text x="60" y="470" class="sr" font-size="140" fill="#FF2E88" font-style="italic" >something together.</text>
+<g transform="translate(1170 485.84000000000003) scale(0.72 0.72)"><path d="M156 192 C196 194 214 156 196 140 C182 128 166 142 176 152" fill="none" stroke="#E4D8CB" stroke-width="12" stroke-linecap="round"/><circle cx="178" cy="152" r="15" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="178" cy="152" r="6.5" fill="#FF2E88" /><circle cx="176" cy="150" r="2" fill="#fff" opacity="0.8" /><path d="M214 108 q10 10 4 24" fill="none" stroke="#FF2E88" stroke-width="2" opacity="0.6" stroke-linecap="round"/><path d="M222 100 q14 16 6 36" fill="none" stroke="#FF2E88" stroke-width="2" opacity="0.35" stroke-linecap="round"/><ellipse cx="76" cy="202" rx="30" ry="25" fill="#E4D8CB" /><ellipse cx="164" cy="202" rx="30" ry="25" fill="#E4D8CB" /><path d="M76 196 C72 150 92 132 120 132 C148 132 168 150 164 196 C162 214 146 224 120 224 C94 224 78 214 76 196 Z" fill="#F6EFE6" /><path d="M98 150 C104 142 114 140 120 140" fill="none" stroke="#fff" stroke-width="3" opacity="0.7" stroke-linecap="round"/><circle cx="120" cy="184" r="11" fill="#FF2E88" opacity="0.22" filter="url(#glow)"/><circle cx="120" cy="184" r="5.5" fill="#FF2E88" /><rect x="94" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><rect x="126" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><ellipse cx="104" cy="225" rx="14" ry="7" fill="#E4D8CB" /><ellipse cx="136" cy="225" rx="14" ry="7" fill="#E4D8CB" /><circle cx="99" cy="225" r="1.8" fill="#FF2E88" /><circle cx="104" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="109" cy="225" r="1.8" fill="#FF2E88" /><circle cx="131" cy="225" r="1.8" fill="#FF2E88" /><circle cx="136" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="141" cy="225" r="1.8" fill="#FF2E88" /><path d="M80 132 Q120 150 160 132 L160 140 Q120 158 80 140 Z" fill="#FF2E88" /><circle cx="120" cy="152" r="7" fill="#CDBEFF" /><text x="120" y="155.5" class="mn" font-size="8" fill="#3B2A8F" font-weight="600" text-anchor="middle" >M</text><g ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<path d="M89 88 Q98 74 107 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/><path d="M133 88 Q142 74 151 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M108 125 q6 7 12 0 q6 7 12 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M114 129 L126 129 L126 135 C126 141 114 141 114 135 Z" fill="#FF2E88" /></g><g transform="translate(88 162) rotate(-6)"><rect x="0" y="0" width="64" height="44" rx="5" fill="#FF2E88" />
+<path d="M0 2 L32 26 L64 2" fill="none" stroke="#C2185B" stroke-width="2" />
+<path d="M32 34 C29 30 24 32 27 36 L32 40 L37 36 C40 32 35 30 32 34 Z" fill="#F6EFE6" /></g><ellipse cx="90" cy="198" rx="10" ry="9" fill="#F6EFE6" /><ellipse cx="150" cy="198" rx="10" ry="9" fill="#F6EFE6" /></g>
+<text x="900" y="548" class="hd" font-size="26" fill="#19E3FF" transform="rotate(-3 900 548)">she replies fast, promise ✦</text>
+<text x="72" y="600" class="ss" font-size="20" fill="#ABA2B3" >Hiring for frontend or AI product roles — or have an idea that needs a builder?</text>
+<rect x="72" y="650" width="620" height="84" rx="42" fill="#151318" stroke="#3A3340" />
+<text x="112" y="702" class="ss" font-size="28" fill="#F7F1EA" font-weight="500" letter-spacing="-0.6" >urja7112@gmail.com</text>
+<rect x="532" y="662" width="148" height="60" rx="30" fill="#FF2E88" />
+<text x="606" y="698" class="ss" font-size="14" fill="#0E0D10" font-weight="700" text-anchor="middle" >Copy email ⧉</text>
+<rect x="760" y="650" width="188" height="84" rx="20" fill="none" stroke="#3A3340" />
+<text x="782" y="686" class="ss" font-size="18" fill="#F7F1EA" font-weight="500" >LinkedIn ↗</text>
+<text x="782" y="712" class="mn" font-size="9.5" fill="#6E6676" >/IN/URJAMODI</text>
+<rect x="964" y="650" width="188" height="84" rx="20" fill="none" stroke="#3A3340" />
+<text x="986" y="686" class="ss" font-size="18" fill="#F7F1EA" font-weight="500" >GitHub ↗</text>
+<text x="986" y="712" class="mn" font-size="9.5" fill="#6E6676" >@URJAMODI24</text>
+<rect x="1168" y="650" width="188" height="84" rx="20" fill="none" stroke="#3A3340" />
+<text x="1190" y="686" class="ss" font-size="18" fill="#F7F1EA" font-weight="500" >Résumé ↗</text>
+<text x="1190" y="712" class="mn" font-size="9.5" fill="#6E6676" >PDF · 1 PAGE</text>
+<line x1="72" y1="900" x2="1368" y2="900" stroke="#1A1A1D"/>
+<text x="72" y="944" class="mn" font-size="10" fill="#6E6676" >DESIGNED &amp; BUILT BY URJA MODI — NEXT.JS · R3F · FRAMER MOTION · GSAP</text>
+<text x="72" y="968" class="mn" font-size="10" fill="#3E3845" >LIGHTHOUSE 100 / 100 / 100 / 100 · LAST DEPLOY OCT 20, 2026</text>
+<text x="1368" y="944" class="mn" font-size="10" fill="#F7F1EA" text-anchor="end" >BENGALURU · 14:32 IST</text>
+<text x="1368" y="976" class="ss" font-size="14" fill="#F7F1EA" text-anchor="end" >Back to top ↑</text>
+<text x="720" y="1080" class="ss" font-size="150" fill="#F7F1EA" font-weight="800" text-anchor="middle" opacity="0.05" >URJA MODI</text>
+<rect width="1440" height="1100" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>

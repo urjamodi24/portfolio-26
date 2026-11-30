@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1840" viewBox="0 0 1440 1840">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+.sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+.ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/></filter></defs>
+<rect width="1440" height="1840" fill="#F3F0E8"/>
+<svg x="0" y="0" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+      .sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+      .ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+      .mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+    ]]></style>
+    <pattern id="h_dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#121212" fill-opacity="0.08"/>
+    </pattern>
+    <pattern id="h_dotsHot" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#E8481C"/>
+    </pattern>
+    <radialGradient id="h_lens" cx="1188" cy="232" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="h_lensMask"><rect width="1440" height="900" fill="url(#h_lens)"/></mask>
+    <radialGradient id="h_ember" cx="1188" cy="232" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8481C" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#E8481C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h_portraitFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8D2C4"/>
+      <stop offset="1" stop-color="#BDB6A6"/>
+    </linearGradient>
+    <clipPath id="h_pill"><rect x="468" y="384" width="260" height="112" rx="56"/></clipPath>
+    <filter id="h_grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1440" height="900" fill="#F3F0E8"/>
+  <rect width="1440" height="900" fill="url(#h_dots)"/>
+  <rect width="1440" height="900" fill="url(#h_ember)"/>
+  <rect width="1440" height="900" fill="url(#h_dotsHot)" mask="url(#h_lensMask)" opacity="0.45"/>
+
+  <!-- Navigation -->
+  <g>
+    <text x="72" y="57" class="ss" font-size="15" font-weight="500" fill="#121212">Urja Modi</text>
+    <text x="158" y="57" class="mn" font-size="10" fill="#8A857A">/ FRONTEND × AI</text>
+
+    <g class="ss" font-size="14" fill="#5F5B53">
+      <text x="548" y="57" fill="#121212">Work<tspan class="mn" font-size="8" dy="-7" fill="#E8481C"> 04</tspan></text>
+      <text x="630" y="57">About</text>
+      <text x="704" y="57">Lab<tspan class="mn" font-size="8" dy="-7" fill="#8A857A"> 06</tspan></text>
+      <text x="768" y="57">Writing<tspan class="mn" font-size="8" dy="-7" fill="#8A857A"> 12</tspan></text>
+      <text x="866" y="57">Contact</text>
+    </g>
+
+    <rect x="1050" y="36" width="190" height="32" rx="16" fill="none" stroke="#E2DDD1"/>
+    <circle cx="1068" cy="52" r="3.5" fill="#2F8F4E"/>
+    <circle cx="1068" cy="52" r="7" fill="#2F8F4E" fill-opacity="0.18"/>
+    <text x="1082" y="56.5" class="ss" font-size="13" fill="#121212">Open to roles — 2027</text>
+
+    <rect x="1252" y="36" width="52" height="32" rx="8" fill="#FAF8F3" stroke="#E2DDD1"/>
+    <text x="1278" y="56.5" text-anchor="middle" class="mn" font-size="11" fill="#5F5B53">⌘K</text>
+
+    <circle cx="1352" cy="52" r="16" fill="none" stroke="#E2DDD1"/>
+    <circle cx="1352" cy="52" r="7.5" fill="none" stroke="#121212" stroke-width="1.5"/>
+    <path d="M1352 44.5 A7.5 7.5 0 0 0 1352 59.5 Z" fill="#121212"/>
+  </g>
+
+  <!-- Meta row -->
+  <g class="mn" font-size="10.5" fill="#8A857A">
+    <text x="72" y="160">(00)</text>
+    <text x="120" y="160">PORTFOLIO — EDITION 2026</text>
+    <text x="1368" y="160" text-anchor="end">BENGALURU 12.97°N 77.59°E · <tspan fill="#121212">14:32 IST</tspan></text>
+  </g>
+  <line x1="72" y1="180" x2="1368" y2="180" stroke="#E2DDD1"/>
+
+  <!-- Statement -->
+  <g class="ss" font-weight="500" fill="#121212" letter-spacing="-6">
+    <text x="64" y="342" font-size="148">Crafting products</text>
+    <text x="64" y="480" font-size="148">where</text>
+    <text x="64" y="618" font-size="148">code <tspan fill="#8A857A">&amp;</tspan> <tspan fill="#E8481C">AI</tspan> meet.</text>
+  </g>
+  <!-- inline portrait pill -->
+  <g clip-path="url(#h_pill)">
+    <rect x="468" y="384" width="260" height="112" fill="url(#h_portraitFill)"/>
+    <circle cx="598" cy="426" r="26" fill="#8F897D"/>
+    <path d="M536 500 C542 462 568 450 598 450 C628 450 654 462 660 500 Z" fill="#8F897D"/>
+    <rect x="468" y="384" width="260" height="112" filter="url(#h_grain)" opacity="0.9"/>
+  </g>
+  <rect x="468" y="384" width="260" height="112" rx="56" fill="none" stroke="#121212" stroke-opacity="0.12"/>
+  <text x="752" y="480" class="sr" font-style="italic" font-size="166" fill="#121212" letter-spacing="-3">design,</text>
+
+  <!-- Intro -->
+  <g class="ss" font-size="19" fill="#5F5B53">
+    <text x="72" y="702"><tspan fill="#121212">I'm Urja — a frontend engineer in Bengaluru.</tspan></text>
+    <text x="72" y="730">I ship fast, accessible interfaces with React</text>
+    <text x="72" y="758">and Next.js — and teach them to think with LLMs.</text>
+  </g>
+
+  <!-- CTAs -->
+  <g>
+    <rect x="624" y="680" width="200" height="56" rx="28" fill="#121212"/>
+    <text x="654" y="713.5" class="ss" font-size="15" font-weight="500" fill="#F3F0E8">View projects</text>
+    <circle cx="796" cy="708" r="16" fill="#F3F0E8"/>
+    <text x="796" y="713" text-anchor="middle" class="ss" font-size="14" fill="#121212">→</text>
+
+    <rect x="836" y="680" width="136" height="56" rx="28" fill="none" stroke="#D3CCBD"/>
+    <text x="866" y="713.5" class="ss" font-size="15" font-weight="500" fill="#121212">Résumé ↗</text>
+
+    <text x="996" y="713.5" class="ss" font-size="15" font-weight="500" fill="#121212">Contact</text>
+    <line x1="996" y1="722" x2="1052" y2="722" stroke="#E8481C" stroke-width="1.5"/>
+  </g>
+
+  <!-- Now -->
+  <g>
+    <text x="1132" y="694" class="mn" font-size="10" fill="#8A857A">NOW</text>
+    <text x="1132" y="716" class="ss" font-size="15" fill="#121212">Shipping Zunoy @ Perisync</text>
+    <text x="1132" y="746" class="mn" font-size="10" fill="#8A857A">EXPLORING</text>
+    <text x="1132" y="768" class="ss" font-size="15" fill="#121212">Agentic UIs, on-device LLMs</text>
+  </g>
+
+  <!-- Footer bar -->
+  <line x1="72" y1="800" x2="1368" y2="800" stroke="#E2DDD1"/>
+  <rect x="72" y="826" width="18" height="30" rx="9" fill="none" stroke="#8A857A"/>
+  <circle cx="81" cy="836" r="2.5" fill="#E8481C"/>
+  <text x="104" y="845" class="mn" font-size="10.5" fill="#5F5B53">SCROLL TO EXPLORE</text>
+  <text x="720" y="845" text-anchor="middle" class="mn" font-size="10.5" fill="#8A857A">NEXT.JS · REACT · TYPESCRIPT · R3F · GSAP · FRAMER MOTION · LLM APIS</text>
+  <text x="1368" y="845" text-anchor="end" class="mn" font-size="10.5" fill="#8A857A">© 2026 — V26.1</text>
+
+  <!-- Cursor (mouse-tracking lens follows this) -->
+  <circle cx="1188" cy="232" r="20" fill="none" stroke="#121212" stroke-opacity="0.7"/>
+  <circle cx="1188" cy="232" r="2.5" fill="#121212"/>
+
+  <rect width="1440" height="900" filter="url(#h_grain)" opacity="0.7"/>
+</svg>
+<line x1="0" y1="900" x2="1440" y2="900" stroke="#E2DDD1"/>
+<svg x="0" y="940" width="1440" height="700" viewBox="0 440 1440 700">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+.sr{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+.ss{font-family:'Inter Tight','Inter','Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;letter-spacing:.06em}
+]]></style><filter id="p_grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0"/></filter><radialGradient id="p_g1" cx="0.85" cy="0.05" r="0.9"><stop offset="0" stop-color="#E8481C" stop-opacity="0.10"/><stop offset="1" stop-color="#E8481C" stop-opacity="0"/></radialGradient>
+<radialGradient id="p_g2" cx="0.1" cy="0.0" r="0.9"><stop offset="0" stop-color="#2F8F4E" stop-opacity="0.07"/><stop offset="1" stop-color="#2F8F4E" stop-opacity="0"/></radialGradient>
+<radialGradient id="p_g3" cx="0.9" cy="1" r="0.9"><stop offset="0" stop-color="#3A4FD8" stop-opacity="0.07"/><stop offset="1" stop-color="#3A4FD8" stop-opacity="0"/></radialGradient>
+<radialGradient id="p_g4" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#121212" stop-opacity="0.06"/><stop offset="1" stop-color="#121212" stop-opacity="0"/></radialGradient></defs>
+<rect width="1440" height="3660" fill="#F3F0E8"/>
+<line x1="72" y1="100" x2="1368" y2="100" stroke="#E2DDD1"/><text x="72" y="140" class="mn" font-size="11" fill="#8A857A">(03)</text><text x="120" y="140" class="mn" font-size="11" fill="#8A857A">— SELECTED WORK</text><text x="1368" y="140" class="mn" font-size="11" fill="#8A857A" text-anchor="end">04 FEATURED · 04 ARCHIVED</text>
+<text x="64" y="330" class="ss" font-size="136" fill="#121212" font-weight="500" letter-spacing="-6">Products, <tspan class="sr" font-style="italic" font-weight="400" font-size="150" letter-spacing="-1">launched.</tspan></text>
+<text x="1368" y="386" class="ss" font-size="17" fill="#5F5B53" text-anchor="end">Each one shipped like a product: a problem</text>
+<text x="1368" y="410" class="ss" font-size="17" fill="#5F5B53" text-anchor="end">worth solving, a point of view, and proof.</text>
+<g transform="translate(72 480) scale(1.0)"><rect x="0" y="0" width="856" height="560" rx="16" fill="#FAF8F3" stroke="#E2DDD1" /><rect x="0" y="0" width="856" height="560" rx="16" fill="url(#p_g1)" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#FFFFFF" stroke="#E2DDD1" /><circle cx="60" cy="60" r="4" fill="#D8D2C4"/><circle cx="74" cy="60" r="4" fill="#D8D2C4"/><circle cx="88" cy="60" r="4" fill="#D8D2C4"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#8A857A" text-anchor="middle">COACH — MOCK INTERVIEW · SYSTEM DESIGN</text><line x1="40" y1="80" x2="816" y2="80" stroke="#ECE7DC"/><rect x="684" y="50" width="112" height="22" rx="11" fill="#E8481C" stroke="#E8481C" fill-opacity="0.12" stroke-opacity="0.4" /><circle cx="698" cy="61" r="3.5" fill="#E8481C"/><text x="708" y="65" class="mn" font-size="9.5" fill="#E8481C">LIVE 02:14</text><rect x="64" y="104" width="392" height="66" rx="14" fill="#3A4FD8" fill-opacity="0.08" /><text x="80" y="126" class="mn" font-size="9.5" fill="#3A4FD8">COACH</text><text x="80" y="152" class="ss" font-size="14" fill="#121212">Walk me through how you'd design a URL shortener.</text><rect x="140" y="184" width="380" height="92" rx="14" fill="#F1EDE4" /><text x="156" y="212" class="ss" font-size="14" fill="#121212">So, <tspan fill="#E8481C" text-decoration="underline">um</tspan>, I think the main thing is the</text><text x="156" y="234" class="ss" font-size="14" fill="#121212">hashing strategy, <tspan fill="#E8481C" text-decoration="underline">like</tspan>, base62 on an ID…</text><text x="156" y="262" class="mn" font-size="9.5" fill="#8A857A">142 WPM · 2 FILLERS · 0:41</text><rect x="64" y="292" width="456" height="62" rx="14" fill="#3A4FD8" stroke="#3A4FD8" fill-opacity="0.05" stroke-opacity="0.35" /><text x="80" y="314" class="mn" font-size="9.5" fill="#3A4FD8">LIVE TIP ✦</text><text x="80" y="338" class="ss" font-size="14" fill="#121212">Lead with the decision, then the why. Drop “um”.</text><rect x="64" y="421.0" width="3" height="18.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="70" y="415.2" width="3" height="29.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="76" y="410.1" width="3" height="39.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="82" y="397.8" width="3" height="64.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="88" y="392.9" width="3" height="74.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="94" y="410.5" width="3" height="39.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="100" y="413.8" width="3" height="32.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="106" y="397.4" width="3" height="65.2" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="112" y="417.3" width="3" height="25.3" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="118" y="422.8" width="3" height="14.3" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="124" y="402.4" width="3" height="55.2" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="130" y="404.4" width="3" height="51.2" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="136" y="388.1" width="3" height="83.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="142" y="397.0" width="3" height="65.9" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="148" y="393.2" width="3" height="73.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="154" y="411.5" width="3" height="37.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="160" y="406.6" width="3" height="46.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="166" y="414.0" width="3" height="32.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="172" y="415.3" width="3" height="29.3" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="178" y="401.9" width="3" height="56.3" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="184" y="395.8" width="3" height="68.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="190" y="410.8" width="3" height="38.4" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="196" y="388.2" width="3" height="83.6" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="202" y="396.9" width="3" height="66.3" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="208" y="410.2" width="3" height="39.6" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="214" y="421.1" width="3" height="17.9" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="220" y="416.8" width="3" height="26.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="226" y="411.7" width="3" height="36.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="232" y="397.9" width="3" height="64.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="238" y="386.8" width="3" height="86.5" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="244" y="389.3" width="3" height="81.4" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="250" y="384.5" width="3" height="91.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="256" y="405.1" width="3" height="49.9" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="262" y="403.5" width="3" height="53.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="268" y="419.0" width="3" height="22.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="274" y="409.4" width="3" height="41.2" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="280" y="398.6" width="3" height="62.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="286" y="411.9" width="3" height="36.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="292" y="408.5" width="3" height="43.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="298" y="405.7" width="3" height="48.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="304" y="386.0" width="3" height="88.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="310" y="407.2" width="3" height="45.7" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="316" y="411.9" width="3" height="36.2" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="322" y="421.9" width="3" height="16.1" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="328" y="410.9" width="3" height="38.3" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="334" y="406.3" width="3" height="47.4" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="340" y="402.8" width="3" height="54.4" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="346" y="393.5" width="3" height="73.0" rx="1.5" fill="#121212" fill-opacity="0.25" /><rect x="352" y="395.1" width="3" height="69.8" rx="1.5" fill="#E8481C" /><rect x="358" y="391.6" width="3" height="76.8" rx="1.5" fill="#E8481C" /><rect x="364" y="406.1" width="3" height="47.9" rx="1.5" fill="#E8481C" /><rect x="370" y="413.8" width="3" height="32.5" rx="1.5" fill="#E8481C" /><rect x="376" y="410.3" width="3" height="39.4" rx="1.5" fill="#E8481C" /><rect x="382" y="395.9" width="3" height="68.1" rx="1.5" fill="#E8481C" /><rect x="388" y="395.5" width="3" height="68.9" rx="1.5" fill="#E8481C" /><rect x="394" y="407.6" width="3" height="44.8" rx="1.5" fill="#E8481C" /><rect x="400" y="385.0" width="3" height="90.1" rx="1.5" fill="#E8481C" /><rect x="406" y="386.1" width="3" height="87.7" rx="1.5" fill="#E8481C" /><rect x="412" y="396.4" width="3" height="67.3" rx="1.5" fill="#E8481C" /><rect x="418" y="413.0" width="3" height="34.1" rx="1.5" fill="#E8481C" /><rect x="424" y="417.8" width="3" height="24.5" rx="1.5" fill="#E8481C" /><rect x="430" y="416.2" width="3" height="27.7" rx="1.5" fill="#E8481C" /><rect x="436" y="394.7" width="3" height="70.5" rx="1.5" fill="#E8481C" /><rect x="442" y="395.9" width="3" height="68.1" rx="1.5" fill="#E8481C" /><rect x="448" y="403.2" width="3" height="53.5" rx="1.5" fill="#E8481C" /><rect x="454" y="411.3" width="3" height="37.4" rx="1.5" fill="#E8481C" /><rect x="460" y="393.1" width="3" height="73.8" rx="1.5" fill="#E8481C" /><rect x="466" y="400.2" width="3" height="59.5" rx="1.5" fill="#E8481C" /><rect x="472" y="423.2" width="3" height="13.7" rx="1.5" fill="#E8481C" /><rect x="478" y="410.9" width="3" height="38.3" rx="1.5" fill="#E8481C" /><rect x="484" y="408.7" width="3" height="42.5" rx="1.5" fill="#E8481C" /><rect x="490" y="410.3" width="3" height="39.4" rx="1.5" fill="#E8481C" /><rect x="496" y="403.4" width="3" height="53.3" rx="1.5" fill="#E8481C" /><rect x="502" y="387.9" width="3" height="84.1" rx="1.5" fill="#E8481C" /><rect x="508" y="388.9" width="3" height="82.1" rx="1.5" fill="#E8481C" /><rect x="514" y="416.5" width="3" height="27.0" rx="1.5" fill="#E8481C" /><line x1="540" y1="80" x2="540" y2="520" stroke="#ECE7DC"/><text x="564" y="104" class="mn" font-size="9.5" fill="#8A857A">SESSION SCORE</text><circle cx="668" cy="196" r="62" fill="none" stroke="#E2DDD1" stroke-width="10"/><circle cx="668" cy="196" r="62" fill="none" stroke="#E8481C" stroke-width="10" stroke-linecap="round" stroke-dasharray="335.0 389.6" transform="rotate(-90 668 196)"/><text x="668" y="208" class="ss" font-size="40" fill="#121212" font-weight="500" text-anchor="middle" letter-spacing="-1.5">86</text><text x="668" y="228" class="mn" font-size="9" fill="#8A857A" text-anchor="middle">CLARITY</text><line x1="564" y1="280" x2="796" y2="280" stroke="#ECE7DC"/><text x="564" y="304" class="ss" font-size="14" fill="#5F5B53">Pace</text><text x="796" y="304" class="ss" font-size="14" fill="#121212" text-anchor="end">142 wpm</text><line x1="564" y1="324" x2="796" y2="324" stroke="#ECE7DC"/><text x="564" y="348" class="ss" font-size="14" fill="#5F5B53">Filler words</text><text x="796" y="348" class="ss" font-size="14" fill="#2F8F4E" text-anchor="end">3 ↓</text><line x1="564" y1="368" x2="796" y2="368" stroke="#ECE7DC"/><text x="564" y="392" class="ss" font-size="14" fill="#5F5B53">Confidence</text><text x="796" y="392" class="ss" font-size="14" fill="#2F8F4E" text-anchor="end">rising</text><line x1="564" y1="412" x2="796" y2="412" stroke="#ECE7DC"/><text x="564" y="436" class="ss" font-size="14" fill="#5F5B53">Structure</text><text x="796" y="436" class="ss" font-size="14" fill="#121212" text-anchor="end">STAR ✓</text><rect x="564" y="470" width="232" height="36" rx="18" fill="#121212" /><text x="680" y="493" class="ss" font-size="13" fill="#F3F0E8" font-weight="500" text-anchor="middle">End &amp; get report</text></g>
+<text x="96" y="1000" class="mn" font-size="10" fill="#8A857A">01 / 04</text>
+<g transform="translate(952 480)" ><text x="0" y="20" class="mn" font-size="10.5" fill="#E8481C">01 — AI PRODUCT · 2026</text>
+<text x="-3" y="78" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">AI Conversation</text>
+<text x="-3" y="128" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">Coach</text>
+<text x="0" y="176" class="ss" font-size="16" fill="#5F5B53">A real-time speaking coach. It listens while</text>
+<text x="0" y="201" class="ss" font-size="16" fill="#5F5B53">you rehearse interviews or hard conversations,</text>
+<text x="0" y="226" class="ss" font-size="16" fill="#5F5B53">then streams feedback on clarity, pace and</text>
+<text x="0" y="251" class="ss" font-size="16" fill="#5F5B53">filler words — while you're still talking.</text>
+<line x1="0" y1="290" x2="416" y2="290" stroke="#E2DDD1"/>
+<text x="0" y="322" class="mn" font-size="9.5" fill="#8A857A">ROLE</text>
+<text x="0" y="344" class="ss" font-size="14" fill="#121212">Design + frontend lead</text>
+<text x="210" y="322" class="mn" font-size="9.5" fill="#8A857A">STACK</text>
+<text x="210" y="344" class="ss" font-size="14" fill="#121212">Next.js · Web Audio · LLM</text>
+<text x="0" y="380" class="mn" font-size="9.5" fill="#8A857A">YEAR</text>
+<text x="0" y="402" class="ss" font-size="14" fill="#121212">2026</text>
+<text x="210" y="380" class="mn" font-size="9.5" fill="#8A857A">STATUS</text>
+<text x="210" y="402" class="ss" font-size="14" fill="#121212">Live beta</text>
+<line x1="0" y1="420" x2="416" y2="420" stroke="#E2DDD1"/>
+<text x="-1" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">&lt;300ms</text>
+<text x="0" y="494" class="mn" font-size="9.5" fill="#8A857A">FEEDBACK LATENCY</text>
+<text x="209" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">−41%</text>
+<text x="210" y="494" class="mn" font-size="9.5" fill="#8A857A">FILLER WORDS · 5 SESSIONS*</text>
+<rect x="0" y="516" width="196" height="48" rx="24" fill="#121212" />
+<text x="26" y="545" class="ss" font-size="14" fill="#F3F0E8" font-weight="500">Read case study</text>
+<circle cx="170" cy="540" r="13" fill="#F3F0E8"/>
+<text x="170" y="545" class="ss" font-size="13" fill="#121212" text-anchor="middle">→</text>
+<text x="222" y="545" class="ss" font-size="14" fill="#121212">Live ↗</text>
+<text x="292" y="545" class="ss" font-size="14" fill="#121212">GitHub ↗</text></g>
+<g transform="translate(512 1140) scale(1.0)"><rect x="0" y="0" width="856" height="560" rx="16" fill="#FAF8F3" stroke="#E2DDD1" /><rect x="0" y="0" width="856" height="560" rx="16" fill="url(#p_g2)" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#FFFFFF" stroke="#E2DDD1" /><circle cx="60" cy="60" r="4" fill="#D8D2C4"/><circle cx="74" cy="60" r="4" fill="#D8D2C4"/><circle cx="88" cy="60" r="4" fill="#D8D2C4"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#8A857A" text-anchor="middle">PEACE — HOUSEHOLD OVERVIEW</text><line x1="40" y1="80" x2="816" y2="80" stroke="#ECE7DC"/><line x1="200" y1="80" x2="200" y2="520" stroke="#ECE7DC"/><text x="60" y="112" class="sr" font-size="26" fill="#121212" font-style="italic">peace</text><text x="122" y="112" class="ss" font-size="16" fill="#E8481C">₹</text><rect x="52" y="138" width="136" height="28" rx="8" fill="#F1EDE4" /><text x="64" y="156" class="mn" font-size="9.5" fill="#121212">OVERVIEW</text><text x="64" y="190" class="mn" font-size="9.5" fill="#8A857A">ENVELOPES</text><text x="64" y="224" class="mn" font-size="9.5" fill="#8A857A">DEBT SNOWBALL</text><text x="64" y="258" class="mn" font-size="9.5" fill="#8A857A">SIP GOALS</text><text x="64" y="292" class="mn" font-size="9.5" fill="#8A857A">INSIGHTS</text><text x="224" y="104" class="ss" font-size="18" fill="#121212" font-weight="500">Good evening, Aarav</text><text x="796" y="104" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">OCT · DAY 20 OF 31</text><rect x="224" y="124" width="280" height="118" rx="14" fill="#FFFFFF" /><text x="244" y="150" class="mn" font-size="9.5" fill="#8A857A">NET WORTH</text><text x="244" y="194" class="ss" font-size="34" fill="#121212" font-weight="500" letter-spacing="-1.2">₹12,48,300</text><text x="244" y="222" class="ss" font-size="13" fill="#2F8F4E">+ ₹18,400 this month</text><rect x="224" y="256" width="280" height="124" rx="14" fill="#FFFFFF" /><text x="244" y="280" class="mn" font-size="9.5" fill="#8A857A">ENVELOPES</text><text x="244" y="306" class="ss" font-size="12.5" fill="#5F5B53">Rent</text><text x="484" y="306" class="ss" font-size="12.5" fill="#121212" text-anchor="end">₹18,000 / 18,000</text><rect x="244" y="312" width="240" height="3" rx="1.5" fill="#E2DDD1" /><rect x="244" y="312" width="240.0" height="3" rx="1.5" fill="#121212" /><text x="244" y="332" class="ss" font-size="12.5" fill="#5F5B53">Groceries</text><text x="484" y="332" class="ss" font-size="12.5" fill="#121212" text-anchor="end">₹6,200 / 9,000</text><rect x="244" y="338" width="240" height="3" rx="1.5" fill="#E2DDD1" /><rect x="244" y="338" width="165.6" height="3" rx="1.5" fill="#E8481C" /><text x="244" y="358" class="ss" font-size="12.5" fill="#5F5B53">SIP · Index</text><text x="484" y="358" class="ss" font-size="12.5" fill="#121212" text-anchor="end">₹5,000 ✓</text><rect x="244" y="364" width="240" height="3" rx="1.5" fill="#E2DDD1" /><rect x="244" y="364" width="240.0" height="3" rx="1.5" fill="#2F8F4E" /><rect x="520" y="124" width="276" height="256" rx="14" fill="#FFFFFF" /><text x="540" y="150" class="mn" font-size="9.5" fill="#8A857A">SPENT VS PLAN</text><circle cx="658" cy="262" r="70" fill="none" stroke="#E8481C" stroke-width="14" stroke-dasharray="146.5 439.8" stroke-dashoffset="-0.0" transform="rotate(-90 658 262)"/><circle cx="658" cy="262" r="70" fill="none" stroke="#121212" stroke-width="14" stroke-dasharray="76.2 439.8" stroke-dashoffset="-149.5" transform="rotate(-90 658 262)"/><circle cx="658" cy="262" r="70" fill="none" stroke="#3A4FD8" stroke-width="14" stroke-dasharray="41.0 439.8" stroke-dashoffset="-228.7" transform="rotate(-90 658 262)"/><circle cx="658" cy="262" r="70" fill="none" stroke="#2F8F4E" stroke-width="14" stroke-dasharray="23.4 439.8" stroke-dashoffset="-272.7" transform="rotate(-90 658 262)"/><text x="658" y="268" class="ss" font-size="28" fill="#121212" font-weight="500" text-anchor="middle" letter-spacing="-1">68%</text><text x="658" y="288" class="mn" font-size="9" fill="#8A857A" text-anchor="middle">OF BUDGET</text><rect x="224" y="394" width="572" height="112" rx="14" fill="#FFFFFF" /><text x="244" y="420" class="mn" font-size="9.5" fill="#8A857A">DEBT SNOWBALL</text><text x="244" y="452" class="ss" font-size="18" fill="#121212" font-weight="500">Debt-free by Mar 2028</text><text x="244" y="478" class="ss" font-size="12.5" fill="#5F5B53">3 of 5 loans cleared · next: credit card</text><circle cx="560" cy="418" r="6" fill="#2F8F4E"/><circle cx="582" cy="418" r="6" fill="#2F8F4E"/><circle cx="604" cy="418" r="6" fill="#2F8F4E"/><circle cx="626" cy="418" r="6" fill="none" stroke="#D3CCBD"/><circle cx="648" cy="418" r="6" fill="none" stroke="#D3CCBD"/><path d="M560 440 L600 446 L640 456 L680 462 L720 476 L760 482 L780 492" fill="none" stroke="#E8481C" stroke-width="2" /><path d="M560 492 L560 440 L600 446 L640 456 L680 462 L720 476 L760 482 L780 492 L780 492 Z" fill="#E8481C" opacity="0.08" /></g>
+<text x="536" y="1660" class="mn" font-size="10" fill="#8A857A">02 / 04</text>
+<g transform="translate(72 1140)" ><text x="0" y="20" class="mn" font-size="10.5" fill="#E8481C">02 — FINTECH · 2026</text>
+<text x="-3" y="78" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">Financial Peace</text>
+<text x="-3" y="128" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">India</text>
+<text x="0" y="176" class="ss" font-size="16" fill="#5F5B53">Calm personal finance for Indian households:</text>
+<text x="0" y="201" class="ss" font-size="16" fill="#5F5B53">envelope budgets in ₹, a debt-snowball planner</text>
+<text x="0" y="226" class="ss" font-size="16" fill="#5F5B53">and SIP goals — designed to make money feel</text>
+<text x="0" y="251" class="ss" font-size="16" fill="#5F5B53">manageable, not stressful.</text>
+<line x1="0" y1="290" x2="416" y2="290" stroke="#E2DDD1"/>
+<text x="0" y="322" class="mn" font-size="9.5" fill="#8A857A">ROLE</text>
+<text x="0" y="344" class="ss" font-size="14" fill="#121212">Product + full-stack</text>
+<text x="210" y="322" class="mn" font-size="9.5" fill="#8A857A">STACK</text>
+<text x="210" y="344" class="ss" font-size="14" fill="#121212">Next.js · Postgres · Charts</text>
+<text x="0" y="380" class="mn" font-size="9.5" fill="#8A857A">YEAR</text>
+<text x="0" y="402" class="ss" font-size="14" fill="#121212">2026</text>
+<text x="210" y="380" class="mn" font-size="9.5" fill="#8A857A">STATUS</text>
+<text x="210" y="402" class="ss" font-size="14" fill="#121212">In development</text>
+<line x1="0" y1="420" x2="416" y2="420" stroke="#E2DDD1"/>
+<text x="-1" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">3 min</text>
+<text x="0" y="494" class="mn" font-size="9.5" fill="#8A857A">TO FIRST BUDGET*</text>
+<text x="209" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">100</text>
+<text x="210" y="494" class="mn" font-size="9.5" fill="#8A857A">LIGHTHOUSE A11Y</text>
+<rect x="0" y="516" width="196" height="48" rx="24" fill="#121212" />
+<text x="26" y="545" class="ss" font-size="14" fill="#F3F0E8" font-weight="500">Read case study</text>
+<circle cx="170" cy="540" r="13" fill="#F3F0E8"/>
+<text x="170" y="545" class="ss" font-size="13" fill="#121212" text-anchor="middle">→</text>
+<text x="222" y="545" class="ss" font-size="14" fill="#121212">Live ↗</text>
+<text x="292" y="545" class="ss" font-size="14" fill="#121212">GitHub ↗</text></g>
+<g transform="translate(72 1800) scale(1.0)"><rect x="0" y="0" width="856" height="560" rx="16" fill="#FAF8F3" stroke="#E2DDD1" /><rect x="0" y="0" width="856" height="560" rx="16" fill="url(#p_g3)" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#FFFFFF" stroke="#E2DDD1" /><circle cx="60" cy="60" r="4" fill="#D8D2C4"/><circle cx="74" cy="60" r="4" fill="#D8D2C4"/><circle cx="88" cy="60" r="4" fill="#D8D2C4"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#8A857A" text-anchor="middle">ZUNOY — ISSUES · DARK</text><line x1="40" y1="80" x2="816" y2="80" stroke="#ECE7DC"/><line x1="88" y1="80" x2="88" y2="520" stroke="#ECE7DC"/><rect x="54" y="100" width="20" height="20" rx="6" fill="#121212" /><rect x="54" y="140" width="20" height="20" rx="6" fill="#E2DDD1" /><rect x="54" y="180" width="20" height="20" rx="6" fill="#E2DDD1" /><rect x="54" y="220" width="20" height="20" rx="6" fill="#E2DDD1" /><rect x="54" y="260" width="20" height="20" rx="6" fill="#E2DDD1" /><text x="108" y="110" class="ss" font-size="18" fill="#121212" font-weight="500">Issues</text><text x="176" y="110" class="mn" font-size="9.5" fill="#8A857A">1,284 OPEN</text><rect x="560" y="92" width="140" height="28" rx="8" fill="#FFFFFF" stroke="#E2DDD1" /><text x="574" y="110" class="mn" font-size="9.5" fill="#8A857A">⌕  SEARCH</text><rect x="708" y="92" width="92" height="28" rx="14" fill="#121212" /><text x="754" y="111" class="ss" font-size="12" fill="#F3F0E8" font-weight="500" text-anchor="middle">New issue</text><text x="108" y="146" class="mn" font-size="9" fill="#8A857A">ID</text><text x="180" y="146" class="mn" font-size="9" fill="#8A857A">TITLE</text><text x="500" y="146" class="mn" font-size="9" fill="#8A857A">STATUS</text><text x="600" y="146" class="mn" font-size="9" fill="#8A857A">PRIORITY</text><text x="690" y="146" class="mn" font-size="9" fill="#8A857A">OWNER</text><text x="796" y="146" class="mn" font-size="9" fill="#8A857A" text-anchor="end">UPDATED</text><line x1="100" y1="156" x2="806" y2="156" stroke="#ECE7DC"/><rect x="100" y="162" width="706" height="38" rx="8" fill="#FFFFFF" /><text x="108" y="186" class="mn" font-size="9.5" fill="#5F5B53">ZB-1042</text><text x="180" y="186" class="ss" font-size="13" fill="#121212">Login fails on Safari 17 after SSO redirect</text><rect x="500" y="171" width="84" height="22" rx="11" fill="#E8481C" fill-opacity="0.12" /><text x="542" y="186" class="ss" font-size="11" fill="#E8481C" text-anchor="middle">In progress</text><text x="600" y="186" class="mn" font-size="10" fill="#E8481C">P0</text><circle cx="700" cy="182" r="9" fill="#D3CCBD"/><text x="796" y="186" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">2m</text><line x1="100" y1="204" x2="806" y2="204" stroke="#EFEAE0"/><text x="108" y="228" class="mn" font-size="9.5" fill="#5F5B53">ZB-1039</text><text x="180" y="228" class="ss" font-size="13" fill="#121212">Dashboard chart tooltips clip in dark mode</text><rect x="500" y="213" width="84" height="22" rx="11" fill="#3A4FD8" fill-opacity="0.12" /><text x="542" y="228" class="ss" font-size="11" fill="#3A4FD8" text-anchor="middle">Review</text><text x="600" y="228" class="mn" font-size="10" fill="#5F5B53">P2</text><circle cx="700" cy="224" r="9" fill="#D3CCBD"/><text x="796" y="228" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">18m</text><line x1="100" y1="246" x2="806" y2="246" stroke="#EFEAE0"/><text x="108" y="270" class="mn" font-size="9.5" fill="#5F5B53">ZB-1031</text><text x="180" y="270" class="ss" font-size="13" fill="#121212">Infinite scroll duplicates last page on fast scroll</text><rect x="500" y="255" width="84" height="22" rx="11" fill="#2F8F4E" fill-opacity="0.12" /><text x="542" y="270" class="ss" font-size="11" fill="#2F8F4E" text-anchor="middle">Done</text><text x="600" y="270" class="mn" font-size="10" fill="#5F5B53">P1</text><circle cx="700" cy="266" r="9" fill="#D3CCBD"/><text x="796" y="270" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">1h</text><line x1="100" y1="288" x2="806" y2="288" stroke="#EFEAE0"/><text x="108" y="312" class="mn" font-size="9.5" fill="#5F5B53">ZB-1027</text><text x="180" y="312" class="ss" font-size="13" fill="#121212">Export CSV ignores active filters</text><rect x="500" y="297" width="84" height="22" rx="11" fill="#5F5B53" fill-opacity="0.12" /><text x="542" y="312" class="ss" font-size="11" fill="#5F5B53" text-anchor="middle">Todo</text><text x="600" y="312" class="mn" font-size="10" fill="#5F5B53">P2</text><circle cx="700" cy="308" r="9" fill="#D3CCBD"/><text x="796" y="312" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">3h</text><line x1="100" y1="330" x2="806" y2="330" stroke="#EFEAE0"/><text x="108" y="354" class="mn" font-size="9.5" fill="#5F5B53">ZB-1020</text><text x="180" y="354" class="ss" font-size="13" fill="#121212">Keyboard focus lost after closing issue drawer</text><rect x="500" y="339" width="84" height="22" rx="11" fill="#5F5B53" fill-opacity="0.12" /><text x="542" y="354" class="ss" font-size="11" fill="#5F5B53" text-anchor="middle">Todo</text><text x="600" y="354" class="mn" font-size="10" fill="#5F5B53">P1</text><circle cx="700" cy="350" r="9" fill="#D3CCBD"/><text x="796" y="354" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">5h</text><line x1="100" y1="372" x2="806" y2="372" stroke="#EFEAE0"/><text x="108" y="396" class="mn" font-size="9.5" fill="#5F5B53">ZB-1016</text><text x="180" y="396" class="ss" font-size="13" fill="#121212">Attachment previews blurry on retina</text><rect x="500" y="381" width="84" height="22" rx="11" fill="#8A857A" fill-opacity="0.12" /><text x="542" y="396" class="ss" font-size="11" fill="#8A857A" text-anchor="middle">Backlog</text><text x="600" y="396" class="mn" font-size="10" fill="#5F5B53">P3</text><circle cx="700" cy="392" r="9" fill="#D3CCBD"/><text x="796" y="396" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">1d</text><line x1="100" y1="414" x2="806" y2="414" stroke="#EFEAE0"/><rect x="108" y="444" width="50" height="10" rx="5" fill="#ECE7DC" /><rect x="180" y="444" width="260" height="10" rx="5" fill="#ECE7DC" /><rect x="500" y="442" width="84" height="14" rx="7" fill="#ECE7DC" /><rect x="108" y="478" width="50" height="10" rx="5" fill="#ECE7DC" /><rect x="180" y="478" width="200" height="10" rx="5" fill="#ECE7DC" /><rect x="500" y="476" width="84" height="14" rx="7" fill="#ECE7DC" /><text x="453" y="506" class="mn" font-size="9" fill="#8A857A" text-anchor="middle">LOADING PAGE 4 — INTERSECTIONOBSERVER</text></g>
+<text x="96" y="2320" class="mn" font-size="10" fill="#8A857A">03 / 04</text>
+<g transform="translate(952 1800)" ><text x="0" y="20" class="mn" font-size="10.5" fill="#E8481C">03 — B2B SAAS · PERISYNC</text>
+<text x="-3" y="78" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">Zunoy Bug</text>
+<text x="-3" y="128" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">Tracker</text>
+<text x="0" y="176" class="ss" font-size="16" fill="#5F5B53">A production bug tracker teams live in all day.</text>
+<text x="0" y="201" class="ss" font-size="16" fill="#5F5B53">I own core frontend features: infinite-scroll</text>
+<text x="0" y="226" class="ss" font-size="16" fill="#5F5B53">issue lists, platform-wide dark mode and</text>
+<text x="0" y="251" class="ss" font-size="16" fill="#5F5B53">ApexCharts analytics dashboards.</text>
+<line x1="0" y1="290" x2="416" y2="290" stroke="#E2DDD1"/>
+<text x="0" y="322" class="mn" font-size="9.5" fill="#8A857A">ROLE</text>
+<text x="0" y="344" class="ss" font-size="14" fill="#121212">Frontend engineer</text>
+<text x="210" y="322" class="mn" font-size="9.5" fill="#8A857A">STACK</text>
+<text x="210" y="344" class="ss" font-size="14" fill="#121212">React · Next.js · ApexCharts</text>
+<text x="0" y="380" class="mn" font-size="9.5" fill="#8A857A">YEAR</text>
+<text x="0" y="402" class="ss" font-size="14" fill="#121212">2025 — Now</text>
+<text x="210" y="380" class="mn" font-size="9.5" fill="#8A857A">STATUS</text>
+<text x="210" y="402" class="ss" font-size="14" fill="#121212">In production</text>
+<line x1="0" y1="420" x2="416" y2="420" stroke="#E2DDD1"/>
+<text x="-1" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">60fps</text>
+<text x="0" y="494" class="mn" font-size="9.5" fill="#8A857A">SCROLL ON LONG LISTS*</text>
+<text x="209" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">100%</text>
+<text x="210" y="494" class="mn" font-size="9.5" fill="#8A857A">SURFACES THEMED</text>
+<rect x="0" y="516" width="196" height="48" rx="24" fill="#121212" />
+<text x="26" y="545" class="ss" font-size="14" fill="#F3F0E8" font-weight="500">Read case study</text>
+<circle cx="170" cy="540" r="13" fill="#F3F0E8"/>
+<text x="170" y="545" class="ss" font-size="13" fill="#121212" text-anchor="middle">→</text>
+<text x="222" y="545" class="ss" font-size="14" fill="#121212">Live ↗</text>
+<text x="292" y="545" class="ss" font-size="14" fill="#121212">GitHub ↗</text></g>
+<g transform="translate(512 2460) scale(1.0)"><rect x="0" y="0" width="856" height="560" rx="16" fill="#FAF8F3" stroke="#E2DDD1" /><rect x="0" y="0" width="856" height="560" rx="16" fill="url(#p_g4)" /><rect x="40" y="40" width="776" height="480" rx="14" fill="#FFFFFF" stroke="#E2DDD1" /><circle cx="60" cy="60" r="4" fill="#D8D2C4"/><circle cx="74" cy="60" r="4" fill="#D8D2C4"/><circle cx="88" cy="60" r="4" fill="#D8D2C4"/><text x="428.0" y="64" class="mn" font-size="9.5" fill="#8A857A" text-anchor="middle">FOLIO — RÉSUMÉ EDITOR</text><line x1="40" y1="80" x2="816" y2="80" stroke="#ECE7DC"/><line x1="428" y1="80" x2="428" y2="520" stroke="#ECE7DC"/><text x="64" y="108" class="mn" font-size="9.5" fill="#8A857A">EXPERIENCE · PERISYNC</text><text x="64" y="136" class="ss" font-size="16" fill="#121212" font-weight="500">Junior Software Developer</text><text x="64" y="170" class="ss" font-size="13.5" fill="#121212">• Built pagination and infinite scroll for issue lists.</text><rect x="58" y="180" width="200" height="26" rx="6" fill="#3A4FD8" fill-opacity="0.14" /><text x="64" y="198" class="ss" font-size="13.5" fill="#121212">• Worked on dashboards.</text><text x="64" y="226" class="ss" font-size="13.5" fill="#121212">• Rolled out dark mode across the platform.</text><rect x="64" y="248" width="344" height="168" rx="14" fill="#FFFFFF" stroke="#3A4FD8" stroke-opacity="0.35" /><text x="82" y="272" class="mn" font-size="9.5" fill="#3A4FD8">REWRITE FOR IMPACT ✦</text><text x="82" y="300" class="ss" font-size="14" fill="#121212">Built ApexCharts dashboards that surfaced</text><text x="82" y="320" class="ss" font-size="14" fill="#121212">bug trends for engineering leads, cutting</text><text x="82" y="340" class="ss" font-size="14" fill="#121212">weekly triage prep.</text><text x="82" y="366" class="mn" font-size="9" fill="#2F8F4E">MATCHES JD: “DATA VISUALISATION” ✓</text><rect x="82" y="380" width="104" height="26" rx="13" fill="#121212" /><text x="134" y="397" class="ss" font-size="12" fill="#F3F0E8" font-weight="500" text-anchor="middle">Accept ⏎</text><rect x="194" y="380" width="80" height="26" rx="13" fill="none" stroke="#D3CCBD" /><text x="234" y="397" class="ss" font-size="12" fill="#121212" text-anchor="middle">Retry</text><text x="392" y="397" class="mn" font-size="9" fill="#8A857A" text-anchor="end">ESC</text><rect x="64" y="436" width="344" height="64" rx="12" fill="#FFFFFF" /><text x="82" y="460" class="mn" font-size="9.5" fill="#8A857A">TARGET ROLE</text><text x="82" y="484" class="ss" font-size="13.5" fill="#121212">Frontend Engineer, AI — Atlassian</text><rect x="452" y="64" width="340" height="440" rx="8" fill="#F3F0E8" /><text x="476" y="108" class="sr" font-size="28" fill="#121212">Urja Modi</text><text x="476" y="128" class="mn" font-size="8.5" fill="#5F5B53">FRONTEND ENGINEER · BENGALURU</text><rect x="476" y="156" width="90" height="7" rx="3" fill="#BDB6A6" /><rect x="476" y="174" width="231" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="187" width="209" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="185" width="270" height="9" rx="3" fill="#3A4FD8" fill-opacity="0.25" /><rect x="476" y="200" width="240" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="213" width="273" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="242" width="90" height="7" rx="3" fill="#BDB6A6" /><rect x="476" y="260" width="196" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="273" width="199" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="286" width="258" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="299" width="202" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="328" width="90" height="7" rx="3" fill="#BDB6A6" /><rect x="476" y="346" width="236" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="359" width="264" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="372" width="197" height="5" rx="2.5" fill="#D5CFC1" /><rect x="476" y="385" width="254" height="5" rx="2.5" fill="#D5CFC1" /><rect x="640" y="450" width="136" height="38" rx="19" fill="#121212" /><circle cx="662" cy="469" r="5" fill="#2F8F4E"/><text x="674" y="474" class="ss" font-size="12" fill="#F3F0E8" font-weight="500">ATS match 92%</text></g>
+<text x="536" y="2980" class="mn" font-size="10" fill="#8A857A">04 / 04</text>
+<g transform="translate(72 2460)" ><text x="0" y="20" class="mn" font-size="10.5" fill="#E8481C">04 — AI · DEVELOPER TOOLS</text>
+<text x="-3" y="78" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">Folio — AI</text>
+<text x="-3" y="128" class="ss" font-size="48" fill="#121212" font-weight="500" letter-spacing="-1.8">Résumé CMS</text>
+<text x="0" y="176" class="ss" font-size="16" fill="#5F5B53">Write your career once, publish everywhere.</text>
+<text x="0" y="201" class="ss" font-size="16" fill="#5F5B53">A portfolio CMS with an AI editor that rewrites</text>
+<text x="0" y="226" class="ss" font-size="16" fill="#5F5B53">bullets for impact and checks them against</text>
+<text x="0" y="251" class="ss" font-size="16" fill="#5F5B53">a job description before you apply.</text>
+<line x1="0" y1="290" x2="416" y2="290" stroke="#E2DDD1"/>
+<text x="0" y="322" class="mn" font-size="9.5" fill="#8A857A">ROLE</text>
+<text x="0" y="344" class="ss" font-size="14" fill="#121212">Solo — design to deploy</text>
+<text x="210" y="322" class="mn" font-size="9.5" fill="#8A857A">STACK</text>
+<text x="210" y="344" class="ss" font-size="14" fill="#121212">Next.js · Claude API · MDX</text>
+<text x="0" y="380" class="mn" font-size="9.5" fill="#8A857A">YEAR</text>
+<text x="0" y="402" class="ss" font-size="14" fill="#121212">2026</text>
+<text x="210" y="380" class="mn" font-size="9.5" fill="#8A857A">STATUS</text>
+<text x="210" y="402" class="ss" font-size="14" fill="#121212">Prototype</text>
+<line x1="0" y1="420" x2="416" y2="420" stroke="#E2DDD1"/>
+<text x="-1" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">×3</text>
+<text x="0" y="494" class="mn" font-size="9.5" fill="#8A857A">FASTER TAILORING*</text>
+<text x="209" y="470" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.6">92%</text>
+<text x="210" y="494" class="mn" font-size="9.5" fill="#8A857A">AVG. ATS MATCH*</text>
+<rect x="0" y="516" width="196" height="48" rx="24" fill="#121212" />
+<text x="26" y="545" class="ss" font-size="14" fill="#F3F0E8" font-weight="500">Read case study</text>
+<circle cx="170" cy="540" r="13" fill="#F3F0E8"/>
+<text x="170" y="545" class="ss" font-size="13" fill="#121212" text-anchor="middle">→</text>
+<text x="222" y="545" class="ss" font-size="14" fill="#121212">Live ↗</text>
+<text x="292" y="545" class="ss" font-size="14" fill="#121212">GitHub ↗</text></g>
+<text x="72" y="3160" class="ss" font-size="40" fill="#121212" font-weight="500" letter-spacing="-1.2">Archive</text>
+<text x="1368" y="3160" class="ss" font-size="15" fill="#5F5B53" text-anchor="end">Everything else I've built, learned from, or published.</text>
+<text x="72" y="3216" class="mn" font-size="9.5" fill="#8A857A">YEAR</text>
+<text x="192" y="3216" class="mn" font-size="9.5" fill="#8A857A">PROJECT</text>
+<text x="640" y="3216" class="mn" font-size="9.5" fill="#8A857A">CATEGORY</text>
+<text x="900" y="3216" class="mn" font-size="9.5" fill="#8A857A">BUILT WITH</text>
+<text x="1368" y="3216" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">LINK</text>
+<line x1="72" y1="3232" x2="1368" y2="3232" stroke="#D3CCBD"/>
+<rect x="72" y="3240" width="1296" height="72" rx="0" fill="#FFFFFF" />
+<text x="72" y="3282" class="mn" font-size="11" fill="#121212">2025</text>
+<text x="192" y="3284" class="ss" font-size="22" fill="#121212" font-weight="500" letter-spacing="-0.5">Anomaly Detection in Road Accidents</text>
+<text x="640" y="3282" class="ss" font-size="14" fill="#5F5B53">Research · ENASE</text>
+<text x="900" y="3282" class="mn" font-size="10" fill="#8A857A">PYTHON · YOLOV8 · OPENCV</text>
+<text x="1368" y="3282" class="ss" font-size="14" fill="#E8481C" text-anchor="end">Paper ↗</text>
+<line x1="72" y1="3312" x2="1368" y2="3312" stroke="#E2DDD1"/>
+<g transform="translate(720 3264) rotate(-4)"><rect x="0" y="0" width="230" height="150" rx="12" fill="#F1EDE4" stroke="#D3CCBD" /><rect x="14" y="14" width="202" height="122" rx="8" fill="#FFFFFF" /><rect x="28" y="40" width="18" height="60" rx="3" fill="#D3CCBD" /><rect x="54" y="50" width="18" height="50" rx="3" fill="#D3CCBD" /><rect x="80" y="60" width="18" height="40" rx="3" fill="#D3CCBD" /><rect x="106" y="40" width="18" height="60" rx="3" fill="#D3CCBD" /><rect x="132" y="50" width="18" height="50" rx="3" fill="#E8481C" /><rect x="158" y="60" width="18" height="40" rx="3" fill="#D3CCBD" /><rect x="184" y="40" width="18" height="60" rx="3" fill="#D3CCBD" /><rect x="120" y="46" width="70" height="44" rx="2" fill="none" stroke="#E8481C" stroke-width="1.5" /><text x="120" y="40" class="mn" font-size="8" fill="#E8481C">CRASH 0.94</text></g>
+<circle cx="712" cy="3288" r="4" fill="#121212"/>
+<text x="72" y="3354" class="mn" font-size="11" fill="#8A857A">2024</text>
+<text x="192" y="3356" class="ss" font-size="22" fill="#5F5B53" font-weight="500" letter-spacing="-0.5">Job Portal Application</text>
+<text x="640" y="3354" class="ss" font-size="14" fill="#5F5B53">Full-stack</text>
+<text x="900" y="3354" class="mn" font-size="10" fill="#8A857A">SPRING BOOT · ANGULAR · MYSQL</text>
+<text x="1368" y="3354" class="ss" font-size="14" fill="#121212" text-anchor="end">GitHub ↗</text>
+<line x1="72" y1="3384" x2="1368" y2="3384" stroke="#E2DDD1"/>
+<text x="72" y="3426" class="mn" font-size="11" fill="#8A857A">2024</text>
+<text x="192" y="3428" class="ss" font-size="22" fill="#5F5B53" font-weight="500" letter-spacing="-0.5">Sensitive Data Detection Tool</text>
+<text x="640" y="3426" class="ss" font-size="14" fill="#5F5B53">Security</text>
+<text x="900" y="3426" class="mn" font-size="10" fill="#8A857A">FLASK · SQLALCHEMY · DOCKER</text>
+<text x="1368" y="3426" class="ss" font-size="14" fill="#121212" text-anchor="end">GitHub ↗</text>
+<line x1="72" y1="3456" x2="1368" y2="3456" stroke="#E2DDD1"/>
+<text x="72" y="3498" class="mn" font-size="11" fill="#8A857A">2026</text>
+<text x="192" y="3500" class="ss" font-size="22" fill="#5F5B53" font-weight="500" letter-spacing="-0.5">This portfolio</text>
+<text x="640" y="3498" class="ss" font-size="14" fill="#5F5B53">Open source</text>
+<text x="900" y="3498" class="mn" font-size="10" fill="#8A857A">NEXT.JS · R3F · GSAP</text>
+<text x="1368" y="3498" class="ss" font-size="14" fill="#121212" text-anchor="end">Source ↗</text>
+<line x1="72" y1="3528" x2="1368" y2="3528" stroke="#E2DDD1"/>
+<text x="72" y="3610" class="ss" font-size="15" fill="#121212">View full archive →</text>
+<line x1="72" y1="3618" x2="210" y2="3618" stroke="#E8481C"/>
+<text x="1368" y="3610" class="mn" font-size="9.5" fill="#8A857A" text-anchor="end">* SAMPLE METRICS — PLACEHOLDERS, REPLACE WITH REAL NUMBERS BEFORE LAUNCH</text>
+</svg>
+<rect x="72" y="1690" width="1296" height="100" rx="20" fill="#FAF8F3" stroke="#E2DDD1" />
+<text x="104" y="1730" class="mn" font-size="11" fill="#121212">LIGHT MODE — “PAPER”</text>
+<text x="104" y="1762" class="ss" font-size="14" fill="#5F5B53">Same tokens, remapped. Ember deepens to #E8481C for fills and #C2380F for small text (4.6:1). Grain flips to dark. Product mocks follow the theme.</text>
+<text x="1336" y="1730" class="mn" font-size="10" fill="#5F5B53" text-anchor="end">TOGGLE: VIEW-TRANSITION CIRCLE WIPE FROM THE BUTTON</text>
+</svg>

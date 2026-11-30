@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2700" viewBox="0 0 1440 2700">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><radialGradient id="cov" cx="0.7" cy="0.4" r="0.8"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.25"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient><clipPath id="cv"><rect x="84" y="452" width="722" height="340" rx="16"/></clipPath></defs>
+<rect width="1440" height="2700" fill="#0E0D10"/>
+<line x1="72" y1="100" x2="1368" y2="100" stroke="#29242E"/><text x="72" y="140" class="mn" font-size="10" fill="#FF2E88" >N°06</text><text x="136" y="140" class="mn" font-size="10" fill="#6E6676" >WRITING</text><text x="1368" y="140" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >12 ESSAYS · RSS ↗</text>
+<text x="66" y="300" class="ss" font-size="100" fill="#F7F1EA" font-weight="800" >NOTES ON</text><text x="990" y="300" class="sr" font-size="110" fill="#FF2E88" font-style="italic" >the web.</text>
+<rect x="72" y="360" width="65.8" height="36" rx="18" fill="#F7F1EA" />
+<text x="104.9" y="383" class="ss" font-size="14" fill="#0E0D10" text-anchor="middle" >All</text>
+<rect x="145.8" y="360" width="83.0" height="36" rx="18" fill="none" stroke="#3A3340" />
+<text x="187.3" y="383" class="ss" font-size="14" fill="#ABA2B3" text-anchor="middle" >React</text>
+<rect x="236.8" y="360" width="100.19999999999999" height="36" rx="18" fill="none" stroke="#3A3340" />
+<text x="286.9" y="383" class="ss" font-size="14" fill="#ABA2B3" text-anchor="middle" >Next.js</text>
+<rect x="345.0" y="360" width="57.2" height="36" rx="18" fill="none" stroke="#3A3340" />
+<text x="373.6" y="383" class="ss" font-size="14" fill="#ABA2B3" text-anchor="middle" >AI</text>
+<rect x="410.2" y="360" width="134.6" height="36" rx="18" fill="none" stroke="#3A3340" />
+<text x="477.5" y="383" class="ss" font-size="14" fill="#ABA2B3" text-anchor="middle" >Performance</text>
+<rect x="552.8" y="360" width="151.8" height="36" rx="18" fill="none" stroke="#3A3340" />
+<text x="628.6999999999999" y="383" class="ss" font-size="14" fill="#ABA2B3" text-anchor="middle" >System Design</text>
+<rect x="712.5999999999999" y="360" width="220.6" height="36" rx="18" fill="none" stroke="#3A3340" />
+<text x="822.8999999999999" y="383" class="ss" font-size="14" fill="#ABA2B3" text-anchor="middle" >Frontend Architecture</text>
+<rect x="72" y="440" width="746" height="600" rx="24" fill="#151318" stroke="#29242E" />
+<rect x="84" y="452" width="722" height="340" rx="16" fill="#0E0E10" />
+<rect x="84" y="452" width="722" height="340" rx="16" fill="url(#cov)" />
+<g clip-path="url(#cv)">
+<circle cx="560" cy="600" r="20" fill="none" stroke="#F7F1EA" opacity="0.22" />
+<circle cx="560" cy="600" r="42" fill="none" stroke="#F7F1EA" opacity="0.206" />
+<circle cx="560" cy="600" r="64" fill="none" stroke="#F7F1EA" opacity="0.192" />
+<circle cx="560" cy="600" r="86" fill="none" stroke="#F7F1EA" opacity="0.178" />
+<circle cx="560" cy="600" r="108" fill="none" stroke="#F7F1EA" opacity="0.164" />
+<circle cx="560" cy="600" r="130" fill="none" stroke="#F7F1EA" opacity="0.15" />
+<circle cx="560" cy="600" r="152" fill="none" stroke="#F7F1EA" opacity="0.136" />
+<circle cx="560" cy="600" r="174" fill="none" stroke="#F7F1EA" opacity="0.122" />
+<circle cx="560" cy="600" r="196" fill="none" stroke="#F7F1EA" opacity="0.108" />
+<circle cx="560" cy="600" r="218" fill="none" stroke="#F7F1EA" opacity="0.094" />
+<circle cx="560" cy="600" r="240" fill="none" stroke="#F7F1EA" opacity="0.08" />
+<circle cx="560" cy="600" r="262" fill="none" stroke="#F7F1EA" opacity="0.066" />
+<circle cx="560" cy="600" r="284" fill="none" stroke="#F7F1EA" opacity="0.052" />
+<circle cx="560" cy="600" r="306" fill="none" stroke="#F7F1EA" opacity="0.038" />
+<rect x="150" y="640" width="18" height="100" rx="4" fill="#F7F1EA" fill-opacity="0.05" />
+<rect x="180" y="622" width="18" height="118" rx="4" fill="#F7F1EA" fill-opacity="0.07" />
+<rect x="210" y="604" width="18" height="136" rx="4" fill="#F7F1EA" fill-opacity="0.09" />
+<rect x="240" y="586" width="18" height="154" rx="4" fill="#F7F1EA" fill-opacity="0.11" />
+<rect x="270" y="568" width="18" height="172" rx="4" fill="#F7F1EA" fill-opacity="0.13" />
+<rect x="300" y="550" width="18" height="190" rx="4" fill="#F7F1EA" fill-opacity="0.15" />
+<rect x="330" y="532" width="18" height="208" rx="4" fill="#F7F1EA" fill-opacity="0.17" />
+<rect x="360" y="514" width="18" height="226" rx="4" fill="#F7F1EA" fill-opacity="0.19" />
+</g>
+<text x="108" y="480" class="mn" font-size="9.5" fill="#FF2E88" >FEATURED</text>
+<text x="104" y="836" class="mn" font-size="10" fill="#6E6676" >OCT 2026 · AI · 8 MIN READ</text>
+<text x="102" y="884" class="ss" font-size="36" fill="#F7F1EA" font-weight="500" letter-spacing="-1.2" >Streaming LLM responses with</text>
+<text x="102" y="926" class="ss" font-size="36" fill="#F7F1EA" font-weight="500" letter-spacing="-1.2" >React Server Components</text>
+<text x="104" y="966" class="ss" font-size="16" fill="#ABA2B3" >Suspense boundaries, partial JSON and why your loading</text>
+<text x="104" y="990" class="ss" font-size="16" fill="#ABA2B3" >state is the real product when the model is slow.</text>
+<line x1="842" y1="440" x2="1368" y2="440" stroke="#29242E"/>
+<text x="842" y="474" class="mn" font-size="9.5" fill="#6E6676" >SEP 2026 · PERFORMANCE</text>
+<text x="1368" y="474" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >6 MIN</text>
+<text x="842" y="508" class="ss" font-size="20" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Virtualising Zunoy's issue table</text>
+<text x="842" y="534" class="ss" font-size="20" fill="#ABA2B3" font-weight="500" letter-spacing="-0.4" >without losing a11y</text>
+<rect x="842" y="439" width="180" height="2" rx="0" fill="#FF2E88" />
+<text x="1368" y="520" class="ss" font-size="20" fill="#FF2E88" text-anchor="end" >→</text>
+<line x1="842" y1="560" x2="1368" y2="560" stroke="#29242E"/>
+<text x="842" y="594" class="mn" font-size="9.5" fill="#6E6676" >AUG 2026 · AI · DESIGN</text>
+<text x="1368" y="594" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >7 MIN</text>
+<text x="842" y="628" class="ss" font-size="20" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Designing UI for uncertainty:</text>
+<text x="842" y="654" class="ss" font-size="20" fill="#ABA2B3" font-weight="500" letter-spacing="-0.4" >loading states for AI</text>
+<line x1="842" y1="680" x2="1368" y2="680" stroke="#29242E"/>
+<text x="842" y="714" class="mn" font-size="9.5" fill="#6E6676" >JUL 2026 · NEXT.JS</text>
+<text x="1368" y="714" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >10 MIN</text>
+<text x="842" y="748" class="ss" font-size="20" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >The App Router mental model</text>
+<text x="842" y="774" class="ss" font-size="20" fill="#ABA2B3" font-weight="500" letter-spacing="-0.4" >I wish I had</text>
+<line x1="842" y1="800" x2="1368" y2="800" stroke="#29242E"/>
+<text x="842" y="834" class="mn" font-size="9.5" fill="#6E6676" >JUN 2026 · SYSTEM DESIGN</text>
+<text x="1368" y="834" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >12 MIN</text>
+<text x="842" y="868" class="ss" font-size="20" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >Frontend system design:</text>
+<text x="842" y="894" class="ss" font-size="20" fill="#ABA2B3" font-weight="500" letter-spacing="-0.4" >a real-time chat</text>
+<line x1="842" y1="920" x2="1368" y2="920" stroke="#29242E"/>
+<text x="842" y="954" class="mn" font-size="9.5" fill="#6E6676" >MAY 2026 · ARCHITECTURE</text>
+<text x="1368" y="954" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >9 MIN</text>
+<text x="842" y="988" class="ss" font-size="20" fill="#F7F1EA" font-weight="500" letter-spacing="-0.4" >A design system that</text>
+<text x="842" y="1014" class="ss" font-size="20" fill="#ABA2B3" font-weight="500" letter-spacing="-0.4" >survives the redesign</text>
+<line x1="842" y1="1040" x2="1368" y2="1040" stroke="#29242E"/>
+<text x="72" y="1140" class="mn" font-size="11" fill="#F7F1EA" >ARTICLE TEMPLATE — /WRITING/STREAMING-LLM-RSC</text>
+<rect x="72" y="1164" width="1296" height="1480" rx="24" fill="#0E0E0F" stroke="#29242E" />
+<rect x="72" y="1164" width="440.64000000000004" height="2" rx="0" fill="#FF2E88" />
+<text x="112" y="1340" class="mn" font-size="9.5" fill="#6E6676" >ON THIS PAGE</text>
+<text x="112" y="1374" class="ss" font-size="13.5" fill="#ABA2B3" >Why stream at all</text>
+<text x="126" y="1402" class="ss" font-size="13.5" fill="#F7F1EA" >The Suspense model</text>
+<text x="112" y="1430" class="ss" font-size="13.5" fill="#ABA2B3" >Partial JSON</text>
+<text x="112" y="1458" class="ss" font-size="13.5" fill="#ABA2B3" >Designing the wait</text>
+<text x="112" y="1486" class="ss" font-size="13.5" fill="#ABA2B3" >Takeaways</text>
+<rect x="112" y="1392" width="2" height="22" rx="0" fill="#FF2E88" />
+<text x="400" y="1260" class="mn" font-size="10" fill="#FF2E88" >AI · REACT · 8 MIN READ · OCT 14, 2026</text>
+<text x="398" y="1336" class="sr" font-size="58" fill="#F7F1EA" font-style="italic" >Streaming LLM responses</text>
+<text x="398" y="1398" class="ss" font-size="44" fill="#F7F1EA" font-weight="800" >WITH REACT SERVER</text>
+<text x="398" y="1460" class="ss" font-size="44" fill="#F7F1EA" font-weight="800" >COMPONENTS</text>
+<circle cx="418" cy="1540" r="18" fill="#34343A" />
+<text x="448" y="1536" class="ss" font-size="14" fill="#F7F1EA" >Urja Modi</text>
+<text x="448" y="1554" class="mn" font-size="9" fill="#6E6676" >FRONTEND ENGINEER</text>
+<text x="400" y="1620" class="ss" font-size="19" fill="#F7F1EA" >When a model takes four seconds to answer, those four seconds are the</text>
+<text x="400" y="1651" class="ss" font-size="19" fill="#F7F1EA" >product. Server Components let us stream the shell instantly and</text>
+<text x="400" y="1682" class="ss" font-size="19" fill="#ABA2B3" >progressively reveal the answer — without shipping a client-side</text>
+<text x="400" y="1713" class="ss" font-size="19" fill="#ABA2B3" >state machine for every token.</text>
+<rect x="412" y="1634" width="186" height="2" rx="0" fill="#19E3FF" />
+<rect x="1092" y="1572" width="250" height="122" rx="16" fill="#151318" stroke="#19E3FF" stroke-opacity="0.55" />
+<text x="1110" y="1596" class="mn" font-size="7.5" fill="#19E3FF" >MOCHI EXPLAINS ✦ SIMPLY</text>
+<text x="1110" y="1622" class="ss" font-size="13" fill="#F7F1EA" >A Server Component is a kitchen</text>
+<text x="1110" y="1642" class="ss" font-size="13" fill="#F7F1EA" >that cooks the page before it's</text>
+<text x="1110" y="1662" class="ss" font-size="13" fill="#F7F1EA" >served — so your browser eats less JS.</text>
+<g transform="translate(1250 1470) scale(0.42 0.42)"><path d="M156 192 C196 194 214 156 196 140 C182 128 166 142 176 152" fill="none" stroke="#E4D8CB" stroke-width="12" stroke-linecap="round"/><circle cx="178" cy="152" r="15" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="178" cy="152" r="6.5" fill="#FF2E88" /><circle cx="176" cy="150" r="2" fill="#fff" opacity="0.8" /><ellipse cx="76" cy="202" rx="30" ry="25" fill="#E4D8CB" /><ellipse cx="164" cy="202" rx="30" ry="25" fill="#E4D8CB" /><path d="M76 196 C72 150 92 132 120 132 C148 132 168 150 164 196 C162 214 146 224 120 224 C94 224 78 214 76 196 Z" fill="#F6EFE6" /><path d="M98 150 C104 142 114 140 120 140" fill="none" stroke="#fff" stroke-width="3" opacity="0.7" stroke-linecap="round"/><circle cx="120" cy="184" r="11" fill="#FF2E88" opacity="0.22" filter="url(#glow)"/><circle cx="120" cy="184" r="5.5" fill="#FF2E88" /><rect x="94" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><rect x="126" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><ellipse cx="104" cy="225" rx="14" ry="7" fill="#E4D8CB" /><ellipse cx="136" cy="225" rx="14" ry="7" fill="#E4D8CB" /><circle cx="99" cy="225" r="1.8" fill="#FF2E88" /><circle cx="104" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="109" cy="225" r="1.8" fill="#FF2E88" /><circle cx="131" cy="225" r="1.8" fill="#FF2E88" /><circle cx="136" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="141" cy="225" r="1.8" fill="#FF2E88" /><path d="M80 132 Q120 150 160 132 L160 140 Q120 158 80 140 Z" fill="#FF2E88" /><circle cx="120" cy="152" r="7" fill="#CDBEFF" /><text x="120" y="155.5" class="mn" font-size="8" fill="#3B2A8F" font-weight="600" text-anchor="middle" >M</text><g ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="98" cy="80" rx="12" ry="14" fill="#19E3FF" opacity="0.18" /><ellipse cx="98" cy="80" rx="6" ry="8" fill="#19E3FF" /><circle cx="100.5" cy="76.5" r="2.2" fill="#FFFFFF" opacity="0.9" /><ellipse cx="142" cy="80" rx="12" ry="14" fill="#19E3FF" opacity="0.18" /><ellipse cx="142" cy="80" rx="6" ry="8" fill="#19E3FF" /><circle cx="144.5" cy="76.5" r="2.2" fill="#FFFFFF" opacity="0.9" />
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M112 127 q8 3 16 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round"/></g><circle cx="196" cy="30" r="4" fill="#19E3FF" opacity="0.5" /><circle cx="210" cy="18" r="5" fill="#19E3FF" opacity="0.7" /><circle cx="226" cy="4" r="6" fill="#19E3FF" /></g>
+<text x="400" y="1780" class="ss" font-size="32" fill="#F7F1EA" font-weight="500" letter-spacing="-0.8" >The Suspense model</text>
+<text x="400" y="1824" class="ss" font-size="19" fill="#ABA2B3" >Wrap the slow part, not the page. The boundary is your loading UX:</text>
+<rect x="400" y="1860" width="680" height="190" rx="14" fill="#151318" stroke="#29242E" />
+<text x="420" y="1890" class="mn" font-size="9.5" fill="#6E6676" >APP/CHAT/PAGE.TSX</text>
+<text x="1060" y="1890" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >COPY</text>
+<text xml:space="preserve" x="420" y="1928" class="mn" font-size="13" fill="#F7F1EA" ><tspan fill="#FF2E88">export default async function</tspan> <tspan fill="#A57BFF">Page</tspan>() {</text>
+<text xml:space="preserve" x="420" y="1952" class="mn" font-size="13" fill="#F7F1EA" >  <tspan fill="#FF2E88">return</tspan> (</text>
+<text xml:space="preserve" x="420" y="1976" class="mn" font-size="13" fill="#F7F1EA" >    &lt;<tspan fill="#A57BFF">Suspense</tspan> <tspan fill="#ABA2B3">fallback</tspan>={&lt;<tspan fill="#A57BFF">Thinking</tspan> /&gt;}&gt;</text>
+<text xml:space="preserve" x="420" y="2000" class="mn" font-size="13" fill="#F7F1EA" >      &lt;<tspan fill="#A57BFF">Answer</tspan> <tspan fill="#ABA2B3">stream</tspan>={<tspan fill="#A57BFF">ask</tspan>(q)} /&gt;</text>
+<text xml:space="preserve" x="420" y="2024" class="mn" font-size="13" fill="#F7F1EA" >    &lt;/<tspan fill="#A57BFF">Suspense</tspan>&gt;  )</text>
+<rect x="400" y="2080" width="680" height="92" rx="14" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.06" stroke-opacity="0.3" />
+<text x="420" y="2110" class="mn" font-size="9.5" fill="#19E3FF" >NOTE</text>
+<text x="420" y="2140" class="ss" font-size="16" fill="#F7F1EA" >Keep the fallback the same size as the answer's first line —</text>
+<text x="420" y="2162" class="ss" font-size="16" fill="#ABA2B3" >layout shift during streaming feels like a bug.</text>
+<rect x="400" y="2200" width="680" height="160" rx="14" fill="#151318" stroke="#29242E" />
+<text x="420" y="2230" class="mn" font-size="9.5" fill="#FF2E88" >INTERACTIVE DEMO · PRESS ▶</text>
+<rect x="420" y="2248" width="420" height="40" rx="12" fill="#1C1C20" />
+<text x="436" y="2273" class="ss" font-size="14" fill="#F7F1EA" >What's a Server Component?</text>
+<rect x="580" y="2300" width="480" height="44" rx="12" fill="#19E3FF" fill-opacity="0.08" />
+<text x="596" y="2327" class="ss" font-size="14" fill="#F7F1EA" >A component that renders on the server and<tspan fill="#A57BFF"> ▍</tspan></text>
+<text x="400" y="2420" class="ss" font-size="32" fill="#F7F1EA" font-weight="500" letter-spacing="-0.8" >Takeaways</text>
+<text x="400" y="2464" class="ss" font-size="18" fill="#ABA2B3" >—  Stream the shell, suspend the slow part.</text>
+<text x="400" y="2494" class="ss" font-size="18" fill="#ABA2B3" >—  Make the wait informative.</text>
+<text x="400" y="2524" class="ss" font-size="18" fill="#ABA2B3" >—  Test with a throttled model, not a fast one.</text>
+<text x="1328" y="1340" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >SHARE</text>
+<text x="1328" y="1370" class="ss" font-size="14" fill="#F7F1EA" text-anchor="end" >Copy link</text>
+<text x="1328" y="1396" class="ss" font-size="14" fill="#ABA2B3" text-anchor="end" >X / LinkedIn</text>
+<text x="1328" y="1880" class="mn" font-size="9.5" fill="#6E6676" text-anchor="end" >FOOTNOTE 1</text>
+<text x="1328" y="1904" class="ss" font-size="13" fill="#ABA2B3" text-anchor="end" >Measured on a</text>
+<text x="1328" y="1922" class="ss" font-size="13" fill="#ABA2B3" text-anchor="end" >throttled 4G profile.</text>
+<rect width="1440" height="2700" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>

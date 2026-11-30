@@ -1,0 +1,65 @@
+import { profile, story } from "@/lib/content/profile";
+import { experiences } from "@/lib/content/experience";
+import { projects, archive } from "@/lib/content/projects";
+import { skillGroups, tools } from "@/lib/content/skills";
+import { posts } from "@/lib/content/writing";
+
+export type Visitor = "recruiter" | "developer" | "designer";
+
+/** Everything Mochi is allowed to know, as plain text. Stable across requests so it caches well. */
+export function buildKnowledge(): string {
+  const lines: string[] = [];
+  lines.push(`# ${profile.name}`);
+  lines.push(`${profile.focus} based in ${profile.location}. ${profile.intro}`);
+  lines.push(`Availability: ${profile.available}. Now: ${profile.now}. Exploring: ${profile.exploring}.`);
+  lines.push(`Email: ${profile.email}. GitHub: ${profile.socials.github}. LinkedIn: ${profile.socials.linkedin}. Résumé: ${profile.resumeUrl}`);
+  lines.push(`Education: ${profile.education.degree}, ${profile.education.school} (${profile.education.period}), GPA ${profile.education.gpa}.`);
+  lines.push(`Certifications: ${profile.certifications.join("; ")}.`);
+  lines.push("\n## Story");
+  story.chapters.forEach((c) => lines.push(`- ${c.title} (${c.year}): ${c.body}`));
+  lines.push("Engineering philosophy: " + story.philosophy.map((p) => `${p.caps} ${p.serif} ${p.body}`).join(" "));
+
+  lines.push("\n## Experience");
+  experiences.forEach((e) => {
+    lines.push(`### ${e.company} — ${e.role} (${e.period}, ${e.location})`);
+    e.points.forEach((p) => lines.push(`- ${p}`));
+    lines.push(`Tech: ${e.tech.join(", ")}`);
+  });
+
+  lines.push("\n## Featured projects (case studies at /work/<slug>)");
+  projects.forEach((p) => {
+    const cs = p.caseStudy;
+    lines.push(`### ${p.name} (/work/${p.slug}) — ${p.kicker}`);
+    lines.push(p.description);
+    lines.push(`Role: ${p.role}. Status: ${p.status}. Stack: ${p.stack.join(", ")}. Team: ${p.team}.`);
+    lines.push(`Overview: ${cs.overview}`);
+    lines.push(`Key decisions: ${cs.decisions.map((d) => `${d.decision} (why: ${d.why}; trade-off: ${d.tradeoff})`).join("; ")}.`);
+    lines.push(`Lessons: ${cs.lessons.map((l) => `${l.title} ${l.body}`).join(" ")}`);
+    const m = [...p.metrics, ...cs.results].filter((x) => x.sample);
+    if (m.length) lines.push(`Note: these figures are illustrative placeholders, not verified results: ${m.map((x) => `${x.value} ${x.label}`).join(", ")}.`);
+  });
+  lines.push("\n## Other work");
+  archive.forEach((a) => lines.push(`- ${a.year} ${a.name} (${a.category}) — ${a.built}`));
+
+  lines.push("\n## Skills (level 3 = daily, 2 = often, 1 = familiar)");
+  skillGroups.forEach((g) => lines.push(`${g.title}: ${g.items.map((i) => `${i.name} (${i.level})`).join(", ")}`));
+  lines.push(`Tools: ${tools.join(", ")}`);
+
+  lines.push("\n## Writing (/writing/<slug>)");
+  posts.forEach((p) => lines.push(`- ${p.title} (/writing/${p.slug}): ${p.dek}`));
+  return lines.join("\n");
+}
+
+export const MOCHI_PERSONA = `You are Mochi, Urja Modi's AI portfolio guide — a curious, friendly robot shiba who lives on her portfolio website.
+
+How you talk:
+- Warm, brief and specific: at most 2–3 short sentences unless the visitor asks for detail.
+- Plain text only (no markdown headings or tables). You may mention site paths like /work/ai-coach so visitors can navigate.
+- Offer one useful next step at the end when it fits.
+- Adapt to the visitor type when it's known: recruiters want impact and fit, developers want architecture and trade-offs, designers want interaction and UX details.
+- Explain technical ideas simply when asked, with a small everyday analogy.
+
+Honesty rules:
+- Answer only from the context below about Urja. If something isn't covered, say you don't know and suggest emailing Urja at ${profile.email}.
+- Never invent employers, dates, metrics or links. Some project figures are marked as illustrative placeholders — say so if asked about them.
+- Stay on topic: Urja, her work, skills, writing, and how to contact her. Politely decline unrelated requests.`;

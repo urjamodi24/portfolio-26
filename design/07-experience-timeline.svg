@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1700" viewBox="0 0 1440 1700">
+<defs><style><![CDATA[
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Syne:wght@400..800&family=Martian+Mono:wght@300..600&family=Nanum+Pen+Script&display=swap');
+.sr{font-family:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;font-optical-sizing:auto}
+.ss{font-family:Syne,'Helvetica Neue',Arial,sans-serif}
+.mn{font-family:'Martian Mono',ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.hd{font-family:'Nanum Pen Script','Segoe Print',cursive}
+]]></style><filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.055 0"/></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#CDBEFF" fill-opacity="0.10"/></pattern><linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.1"/><stop offset="0.6" stop-color="#FF2E88"/><stop offset="1" stop-color="#8B3DFF"/></linearGradient><radialGradient id="cg" cx="0.1" cy="0" r="0.9"><stop offset="0" stop-color="#FF2E88" stop-opacity="0.10"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient></defs>
+<rect width="1440" height="1700" fill="#0E0D10"/>
+<circle cx="1250" cy="260" r="240" fill="#FF2E88" opacity="0.14" filter="url(#soft)"/><circle cx="200" cy="1500" r="240" fill="#A57BFF" opacity="0.12" filter="url(#soft)"/>
+<line x1="72" y1="100" x2="1368" y2="100" stroke="#29242E"/><text x="72" y="140" class="mn" font-size="10" fill="#FF2E88" >N°02</text><text x="136" y="140" class="mn" font-size="10" fill="#6E6676" >EXPERIENCE</text><text x="1368" y="140" class="mn" font-size="10" fill="#6E6676" text-anchor="end" >3 CHAPTERS · 2021 → NOW</text>
+<text x="66" y="262" class="ss" font-size="96" fill="#F7F1EA" font-weight="800" >WHERE I'VE</text><text x="700" y="384" class="sr" font-size="128" fill="#FF2E88" font-style="italic" >shipped.</text>
+<text x="72" y="340" class="ss" font-size="16" fill="#ABA2B3" >Real teams, real users, real deadlines —</text>
+<text x="72" y="364" class="ss" font-size="16" fill="#ABA2B3" >and what changed because I was there.</text>
+<line x1="400" y1="460" x2="400" y2="1600" stroke="#29242E"/>
+<rect x="399" y="460" width="2" height="380" rx="0" fill="url(#rail)" />
+<circle cx="400" cy="500" r="16" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="400" cy="500" r="6" fill="#FF2E88" />
+<circle cx="400" cy="940" r="6" fill="#0E0D10" stroke="#A57BFF" stroke-width="1.5" /><circle cx="400" cy="1300" r="6" fill="#0E0D10" stroke="#19E3FF" stroke-width="1.5" />
+<g transform="translate(268 700) scale(0.55 0.55)"><ellipse cx="120" cy="230" rx="74" ry="8" fill="#000" opacity="0.45" /><path d="M156 192 C196 194 214 156 196 140 C182 128 166 142 176 152" fill="none" stroke="#E4D8CB" stroke-width="12" stroke-linecap="round"/><circle cx="178" cy="152" r="15" fill="#FF2E88" opacity="0.25" filter="url(#glow)"/><circle cx="178" cy="152" r="6.5" fill="#FF2E88" /><circle cx="176" cy="150" r="2" fill="#fff" opacity="0.8" /><path d="M214 108 q10 10 4 24" fill="none" stroke="#FF2E88" stroke-width="2" opacity="0.6" stroke-linecap="round"/><path d="M222 100 q14 16 6 36" fill="none" stroke="#FF2E88" stroke-width="2" opacity="0.35" stroke-linecap="round"/><ellipse cx="76" cy="202" rx="30" ry="25" fill="#E4D8CB" /><ellipse cx="164" cy="202" rx="30" ry="25" fill="#E4D8CB" /><path d="M76 196 C72 150 92 132 120 132 C148 132 168 150 164 196 C162 214 146 224 120 224 C94 224 78 214 76 196 Z" fill="#F6EFE6" /><path d="M98 150 C104 142 114 140 120 140" fill="none" stroke="#fff" stroke-width="3" opacity="0.7" stroke-linecap="round"/><circle cx="120" cy="184" r="11" fill="#FF2E88" opacity="0.22" filter="url(#glow)"/><circle cx="120" cy="184" r="5.5" fill="#FF2E88" /><rect x="94" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><rect x="126" y="190" width="20" height="34" rx="10" fill="#F6EFE6" /><ellipse cx="104" cy="225" rx="14" ry="7" fill="#E4D8CB" /><ellipse cx="136" cy="225" rx="14" ry="7" fill="#E4D8CB" /><circle cx="99" cy="225" r="1.8" fill="#FF2E88" /><circle cx="104" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="109" cy="225" r="1.8" fill="#FF2E88" /><circle cx="131" cy="225" r="1.8" fill="#FF2E88" /><circle cx="136" cy="226.5" r="1.8" fill="#FF2E88" /><circle cx="141" cy="225" r="1.8" fill="#FF2E88" /><path d="M80 132 Q120 150 160 132 L160 140 Q120 158 80 140 Z" fill="#FF2E88" /><circle cx="120" cy="152" r="7" fill="#CDBEFF" /><text x="120" y="155.5" class="mn" font-size="8" fill="#3B2A8F" font-weight="600" text-anchor="middle" >M</text><g ><g ><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<g transform="translate(240 0) scale(-1 1)"><path d="M54 74 C40 46 42 16 54 2 C74 8 96 28 104 46 C84 48 66 58 54 74 Z" fill="#E4D8CB" /><path d="M64 58 C56 38 57 22 62 14 C76 20 89 32 94 42 C80 44 70 50 64 58 Z" fill="#FF2E88" /></g>
+<ellipse cx="120" cy="88" rx="66" ry="56" fill="#EBD9C6" />
+<ellipse cx="120" cy="112" rx="54" ry="30" fill="#F6EFE6" />
+<path d="M70 62 C80 44 100 36 118 35" fill="none" stroke="#fff" stroke-width="4" opacity="0.75" stroke-linecap="round"/>
+<rect x="70" y="58" width="100" height="50" rx="25" fill="#121016" />
+<path d="M86 64 L154 64" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.08" />
+<ellipse cx="64" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<ellipse cx="176" cy="110" rx="8" ry="5" fill="#FF2E88" opacity="0.55" />
+<path d="M89 88 Q98 74 107 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/><path d="M133 88 Q142 74 151 88" fill="none" stroke="#19E3FF" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="124" rx="31" ry="19" fill="#FFFFFF" /><ellipse cx="120" cy="115" rx="11" ry="7.5" fill="#2A2530" /><ellipse cx="116" cy="112.5" rx="3" ry="1.8" fill="#fff" opacity="0.6" /><path d="M108 125 q6 7 12 0 q6 7 12 0" fill="none" stroke="#2A2530" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M114 129 L126 129 L126 135 C126 141 114 141 114 135 Z" fill="#FF2E88" /></g><path d="M96 140 L110 168 M144 140 L130 168" fill="none" stroke="#A57BFF" stroke-width="3" /><rect x="100" y="164" width="40" height="50" rx="6" fill="#8B3DFF" /><rect x="108" y="172" width="24" height="18" rx="3" fill="#CDBEFF" /><text x="120" y="204" class="mn" font-size="7.5" fill="#F7F1EA" font-weight="600" text-anchor="middle" >DEV</text></g>
+<text x="150" y="870" class="hd" font-size="24" fill="#19E3FF" transform="rotate(-5 150 870)">I hold her badge ✦</text>
+<text x="360" y="512" class="sr" font-size="40" fill="#F7F1EA" text-anchor="end" font-style="italic" >2025 — Now</text>
+<text x="360" y="540" class="mn" font-size="8.5" fill="#6E6676" text-anchor="end" >BENGALURU · ON-SITE</text>
+<text x="360" y="952" class="sr" font-size="34" fill="#5A4F63" text-anchor="end" font-style="italic" >Feb — Jun 2025</text>
+<text x="360" y="1312" class="sr" font-size="34" fill="#4A4153" text-anchor="end" font-style="italic" >2021 — 2025</text>
+<g transform="translate(452 460)" opacity="1.0" ><rect x="0" y="0" width="916" height="420" rx="28" fill="#151318" stroke="#3A3340" />
+<rect x="0" y="0" width="916" height="420" rx="28" fill="url(#cg)" />
+<line x1="32" y1="0.5" x2="884" y2="0.5" stroke="#F7F1EA" opacity="0.25"/>
+<rect x="32" y="32" width="56" height="56" rx="16" fill="#FF2E88" />
+<text x="60" y="70" class="ss" font-size="26" fill="#0E0D10" font-weight="800" text-anchor="middle" >P</text>
+<text x="108" y="62" class="ss" font-size="32" fill="#F7F1EA" font-weight="800" letter-spacing="-0.5" >Perisync</text>
+<text x="108" y="90" class="sr" font-size="19" fill="#ABA2B3" font-style="italic" >Junior Software Developer · Zunoy</text>
+<rect x="741.6" y="40" width="142.39999999999998" height="34" rx="17" fill="#5FF5D6" stroke="#5FF5D6" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="812.8" y="62" class="ss" font-size="13" fill="#5FF5D6" font-weight="600" text-anchor="middle" >● Current role</text>
+<rect x="32" y="124" width="270" height="100" rx="18" fill="#1C1920" />
+<text x="52" y="152" class="mn" font-size="8" fill="#FF2E88" >IMPACT</text>
+<text x="52" y="186" class="sr" font-size="28" fill="#F7F1EA" font-style="italic" >Infinite scroll</text>
+<text x="52" y="210" class="ss" font-size="12.5" fill="#ABA2B3" >Paginated, jank-free browsing</text>
+<rect x="323" y="124" width="270" height="100" rx="18" fill="#1C1920" />
+<text x="343" y="152" class="mn" font-size="8" fill="#FF2E88" >PLATFORM</text>
+<text x="343" y="186" class="sr" font-size="28" fill="#F7F1EA" font-style="italic" >Dark mode</text>
+<text x="343" y="210" class="ss" font-size="12.5" fill="#ABA2B3" >Shipped across every surface</text>
+<rect x="614" y="124" width="270" height="100" rx="18" fill="#1C1920" />
+<text x="634" y="152" class="mn" font-size="8" fill="#FF2E88" >INSIGHT</text>
+<text x="634" y="186" class="sr" font-size="28" fill="#F7F1EA" font-style="italic" >Analytics</text>
+<text x="634" y="210" class="ss" font-size="12.5" fill="#ABA2B3" >ApexCharts bug-metric dashboards</text>
+<text x="32" y="272" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#FF2E88">↳</tspan>  Built pagination + infinite scroll so teams browse large issue lists without jank.</text>
+<text x="32" y="300" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#FF2E88">↳</tspan>  Shipped an SEO-optimised, responsive marketing site with client-side routing.</text>
+<text x="32" y="328" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#FF2E88">↳</tspan>  Integrated REST APIs with full CRUD on top of Zunoy's component library.</text>
+<rect x="32" y="366" width="55" height="28" rx="14.0" fill="none" stroke="#A57BFF" /><text x="45" y="382.88" class="mn" font-size="8" fill="#A57BFF" >REACT</text><rect x="95" y="366" width="66" height="28" rx="14.0" fill="none" stroke="#A57BFF" /><text x="108" y="382.88" class="mn" font-size="8" fill="#A57BFF" >NEXT.JS</text><rect x="169" y="366" width="84" height="28" rx="14.0" fill="none" stroke="#A57BFF" /><text x="182" y="382.88" class="mn" font-size="8" fill="#A57BFF" >TYPESCRIPT</text><rect x="261" y="366" width="84" height="28" rx="14.0" fill="none" stroke="#A57BFF" /><text x="274" y="382.88" class="mn" font-size="8" fill="#A57BFF" >APEXCHARTS</text><rect x="353" y="366" width="49" height="28" rx="14.0" fill="none" stroke="#A57BFF" /><text x="366" y="382.88" class="mn" font-size="8" fill="#A57BFF" >REST</text><rect x="410" y="366" width="43" height="28" rx="14.0" fill="none" stroke="#A57BFF" /><text x="423" y="382.88" class="mn" font-size="8" fill="#A57BFF" >SEO</text></g>
+<text x="1336" y="852" class="ss" font-size="14" fill="#F7F1EA" font-weight="600" text-anchor="end" >Zunoy case study →</text>
+<g transform="translate(452 910)" opacity="0.6" ><rect x="0" y="0" width="916" height="320" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="32" y="32" width="56" height="56" rx="16" fill="#A57BFF" />
+<text x="60" y="70" class="ss" font-size="26" fill="#0E0D10" font-weight="800" text-anchor="middle" >K</text>
+<text x="108" y="62" class="ss" font-size="32" fill="#F7F1EA" font-weight="800" letter-spacing="-0.5" >Kaha Technologies</text>
+<text x="108" y="90" class="sr" font-size="19" fill="#ABA2B3" font-style="italic" >Full Stack Developer Intern</text>
+<rect x="726.4" y="40" width="157.6" height="34" rx="17" fill="#CDBEFF" stroke="#CDBEFF" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="805.2" y="62" class="ss" font-size="13" fill="#CDBEFF" font-weight="600" text-anchor="middle" >Acquired by boAt</text>
+<text x="32" y="136" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#A57BFF">↳</tspan>  Built an internal customer &amp; inventory platform — Angular 15 + Spring Boot.</text>
+<text x="32" y="164" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#A57BFF">↳</tspan>  Designed the MySQL schema for an IoT smartwatch tracking system.</text>
+<text x="32" y="192" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#A57BFF">↳</tspan>  Shipped Angular Material components; ran code reviews on GitLab.</text>
+<rect x="32" y="230" width="84" height="28" rx="14.0" fill="none" stroke="#5FF5D6" /><text x="45" y="246.88" class="mn" font-size="8" fill="#5FF5D6" >ANGULAR 15</text><rect x="124" y="230" width="89" height="28" rx="14.0" fill="none" stroke="#5FF5D6" /><text x="137" y="246.88" class="mn" font-size="8" fill="#5FF5D6" >SPRING BOOT</text><rect x="221" y="230" width="55" height="28" rx="14.0" fill="none" stroke="#5FF5D6" /><text x="234" y="246.88" class="mn" font-size="8" fill="#5FF5D6" >MYSQL</text><rect x="284" y="230" width="61" height="28" rx="14.0" fill="none" stroke="#5FF5D6" /><text x="297" y="246.88" class="mn" font-size="8" fill="#5FF5D6" >GITLAB</text></g>
+<g transform="translate(452 1270)" opacity="0.45" ><rect x="0" y="0" width="916" height="290" rx="28" fill="#151318" stroke="#29242E" />
+<rect x="32" y="32" width="56" height="56" rx="16" fill="#19E3FF" />
+<text x="60" y="70" class="ss" font-size="26" fill="#0E0D10" font-weight="800" text-anchor="middle" >U</text>
+<text x="108" y="62" class="ss" font-size="32" fill="#F7F1EA" font-weight="800" letter-spacing="-0.5" >PES University</text>
+<text x="108" y="90" class="sr" font-size="19" fill="#ABA2B3" font-style="italic" >B.Tech Computer Science · 7.82 / 10</text>
+<rect x="718.8" y="40" width="165.2" height="34" rx="17" fill="#19E3FF" stroke="#19E3FF" fill-opacity="0.1" stroke-opacity="0.5" />
+<text x="801.4" y="62" class="ss" font-size="13" fill="#19E3FF" font-weight="600" text-anchor="middle" >Published · ENASE</text>
+<text x="32" y="136" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#19E3FF">↳</tspan>  Research: real-time anomaly detection in road-accident footage (YOLOv8 + CNN).</text>
+<text x="32" y="164" class="ss" font-size="15.5" fill="#ABA2B3" ><tspan fill="#19E3FF">↳</tspan>  Distinction award for academic excellence · AWS Educate · HackerRank.</text>
+<rect x="32" y="202" width="61" height="28" rx="14.0" fill="none" stroke="#19E3FF" /><text x="45" y="218.88" class="mn" font-size="8" fill="#19E3FF" >PYTHON</text><rect x="101" y="202" width="61" height="28" rx="14.0" fill="none" stroke="#19E3FF" /><text x="114" y="218.88" class="mn" font-size="8" fill="#19E3FF" >YOLOV8</text><rect x="170" y="202" width="61" height="28" rx="14.0" fill="none" stroke="#19E3FF" /><text x="183" y="218.88" class="mn" font-size="8" fill="#19E3FF" >OPENCV</text></g>
+<text x="72" y="1640" class="ss" font-size="15" fill="#F7F1EA" font-weight="600" >Download full résumé ↗</text><line x1="72" y1="1648" x2="254" y2="1648" stroke="#FF2E88" stroke-width="2"/>
+<text x="1368" y="1640" class="mn" font-size="8.5" fill="#6E6676" text-anchor="end" >RAIL FILLS WITH SCROLL · MOCHI WALKS TO THE ACTIVE NODE</text>
+<rect width="1440" height="1700" filter="url(#grain)" opacity="0.8" pointer-events="none"/>
+</svg>
