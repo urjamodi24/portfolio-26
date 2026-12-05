@@ -1,12 +1,13 @@
 import { profile } from "@/lib/content/profile";
 import { experiences } from "@/lib/content/experience";
-import { projects } from "@/lib/content/projects";
+import { getProject } from "@/lib/content/projects";
 import { skillGroups } from "@/lib/content/skills";
 import type { Visitor } from "./knowledge";
 
 type Rule = { test: RegExp; answer: (v?: Visitor) => string };
 
-const strongest = projects[0];
+const strongest = getProject("ai-conversation-coach")!;
+const chalkline = getProject("chalkline")!;
 
 const rules: Rule[] = [
   {
@@ -33,20 +34,24 @@ const rules: Rule[] = [
     answer: () => `At Kaha Technologies (acquired by boAt) she built an internal customer & inventory application with Angular 15 and Spring Boot, implemented product and customer CRUD, and worked on the MySQL design for an IoT smartwatch tracking system.`,
   },
   {
+    test: /(chalk|whiteboard|flashcard|tutor|yjs)/i,
+    answer: () => `${chalkline.name}: ${chalkline.description} It is live at ${chalkline.links.live} — case study at /work/${chalkline.slug}.`,
+  },
+  {
     test: /(coach|conversation|speaking)/i,
     answer: () => `${strongest.name}: ${strongest.description} The case study is at /work/${strongest.slug}.`,
   },
   {
     test: /(financ|peace|budget|money)/i,
     answer: () => {
-      const p = projects[1];
+      const p = getProject("financial-peace-india")!;
       return `${p.name}: ${p.description} Read more at /work/${p.slug}.`;
     },
   },
   {
     test: /(folio|resume builder|cms)/i,
     answer: () => {
-      const p = projects[3];
+      const p = getProject("folio-ai-resume-cms")!;
       return `${p.name}: ${p.description} Details at /work/${p.slug}.`;
     },
   },

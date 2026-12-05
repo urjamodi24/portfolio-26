@@ -17,7 +17,7 @@ const SUGGESTIONS: Record<string, string[]> = {
 
 /** Turns site paths and the email in Mochi's answers into links. */
 function Rich({ text }: { text: string }) {
-  const parts = text.split(/(\/(?:work|writing)\/[a-z0-9-]+|\/Urja-Modi-Resume\.pdf|[\w.+-]+@[\w-]+\.[\w.]+)/g);
+  const parts = text.split(/(\/(?:work|writing)\/[a-z0-9-]+|\/Urja-Modi-Resume(?:-SDE1)?\.pdf|[\w.+-]+@[\w-]+\.[\w.]+)/g);
   return (
     <>
       {parts.map((p, i) =>

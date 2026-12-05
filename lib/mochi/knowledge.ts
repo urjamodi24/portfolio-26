@@ -32,6 +32,7 @@ export function buildKnowledge(): string {
     lines.push(`### ${p.name} (/work/${p.slug}) — ${p.kicker}`);
     lines.push(p.description);
     lines.push(`Role: ${p.role}. Status: ${p.status}. Stack: ${p.stack.join(", ")}. Team: ${p.team}.`);
+    if (p.links.live || p.links.github) lines.push(`Links: ${[p.links.live && `live ${p.links.live}`, p.links.github && `source ${p.links.github}`].filter(Boolean).join(", ")}.`);
     lines.push(`Overview: ${cs.overview}`);
     lines.push(`Key decisions: ${cs.decisions.map((d) => `${d.decision} (why: ${d.why}; trade-off: ${d.tradeoff})`).join("; ")}.`);
     lines.push(`Lessons: ${cs.lessons.map((l) => `${l.title} ${l.body}`).join(" ")}`);

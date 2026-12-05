@@ -2,6 +2,7 @@ import { MOCK_SVG } from "@/lib/mocks";
 import type { MockKey } from "@/lib/content/projects";
 
 const LABEL: Record<MockKey, string> = {
+  chalk: "Chalkline — live whiteboard with a mind map, named cursors, a sticky note and the lesson-replay scrubber",
   coach: "AI Conversation Coach — live interview session with real-time tips and a clarity score",
   peace: "Financial Peace India — household overview with net worth, envelopes and debt snowball",
   zunoy: "Zunoy Bug Tracker — bug list with status chips and pagination",

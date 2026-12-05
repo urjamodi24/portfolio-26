@@ -2,8 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const SRC = "/urja-modi-resume.html";
-const PDF = "/Urja-Modi-Resume.pdf";
+// Current résumé (SDE-1). The previous version is kept at /urja-modi-resume.html and /Urja-Modi-Resume.pdf.
+const SRC = "/urja-modi-resume-sde1.html";
+const PDF = "/Urja-Modi-Resume-SDE1.pdf";
 const COLLAPSED = 760; // px shown before "Show full résumé"
 
 /**
@@ -75,7 +76,7 @@ export function ResumeEmbed() {
           {/* Real file download — works on phones, unlike window.print(). Regenerate the PDF whenever the HTML résumé changes. */}
           <a
             href={PDF}
-            download="Urja-Modi-Resume.pdf"
+            download="Urja-Modi-Resume-SDE1.pdf"
             className="inline-flex min-h-[44px] items-center rounded-full bg-pink px-5 text-[14px] font-bold text-bg transition-colors hover:bg-neon"
           >
             Download PDF

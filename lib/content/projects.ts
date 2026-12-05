@@ -1,6 +1,6 @@
 import type { Accent } from "./profile";
 
-export type MockKey = "coach" | "peace" | "zunoy" | "folio";
+export type MockKey = "chalk" | "coach" | "peace" | "zunoy" | "folio";
 export type Metric = { value: string; label: string; sample?: boolean };
 
 export type CaseStudy = {
@@ -39,8 +39,90 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "ai-conversation-coach",
+    slug: "chalkline",
     index: "01",
+    name: "Chalkline",
+    kicker: "EdTech · Live · 2026",
+    color: "neon",
+    mock: "chalk",
+    description:
+      "A free, real-time whiteboard for tutors and self-learners. Teach live on a shared board, replay every lesson stroke by stroke, then turn it into flashcards and study them with spaced repetition.",
+    role: "Solo — design to deploy",
+    stack: ["Next.js", "Yjs", "Node.js", "Supabase", "Playwright"],
+    year: "2026",
+    status: "Live on Vercel",
+    timeline: "Nov 2026 — Now",
+    team: "Solo build",
+    metrics: [
+      { value: "4×", label: "Stroke-by-stroke replay" },
+      { value: "SM-2", label: "Spaced-repetition decks" },
+    ],
+    links: { live: "https://chalkline-three.vercel.app/", github: "https://github.com/urjamodi24/chalkline" },
+    caseStudy: {
+      summary: "Teach on a shared whiteboard. Replay every stroke later.",
+      tldr: {
+        recruiter: [
+          "Solo, deployed product: real-time collaboration, auth, database and tests.",
+          "Live whiteboard, lesson replay, flashcards, quizzes and study streaks in one app.",
+          "Shipped with CI, unit tests and multi-browser Playwright end-to-end tests.",
+        ],
+        developer: [
+          "Each room is one Yjs doc synced through a Node.js WebSocket server (y-websocket).",
+          "Board state is an append-only, Zod-validated event log — the live board is replay at the end of time.",
+          "Private boards are enforced twice: Postgres row-level security and token checks on the sync server.",
+        ],
+        designer: [
+          "No sign-up to start: open a board, pick a name, share the link.",
+          "Named live cursors and in-progress strokes make presence obvious.",
+          "Keyboard-driven mind maps and ready templates (mind map, flowchart, pros and cons).",
+        ],
+      },
+      overview:
+        "Chalkline is a free learning app for any subject. A tutor and student (or a study group) draw on the same infinite board in real time. Because every change is recorded as a timestamped event, the whole lesson can be replayed later — and then turned into flashcard decks, quizzes and games for revision.",
+      problem: {
+        quote: "Missed a step? Rewind the board.",
+        who: "Chalkline's lesson-replay promise",
+        stats: [
+          { value: "1", label: "link to join a live board — guests just pick a name" },
+          { value: "1×/2×/4×", label: "replay speeds with a scrubber" },
+          { value: "4", label: "grades per card: Again, Hard, Good, Easy" },
+        ],
+      },
+      users: [
+        { name: "The Tutor", goal: "Teach a lesson live, remotely.", pain: "Screenshots lose the order of how an idea was built." },
+        { name: "The Student", goal: "Revise what was taught.", pain: "Notes miss the steps; can't rewind a whiteboard." },
+        { name: "The Self-learner", goal: "Study on their own board.", pain: "Needs flashcards and a streak to stay consistent." },
+      ],
+      architecture: [
+        { title: "Web · Next.js", lines: ["App Router · React", "Pressure-aware pen", "Infinite canvas"] },
+        { title: "Sync server", lines: ["Node.js · ws", "y-websocket rooms", "Token check for private rooms"], hot: true },
+        { title: "Shared logic", lines: ["Event log + Zod", "boardAt(events, t)", "SM-2 scheduler"] },
+        { title: "Supabase", lines: ["Email-link auth", "Postgres + RLS", "room_states snapshots"] },
+        { title: "Quality", lines: ["Playwright multi-browser e2e", "Node test runner", "GitHub Actions CI"] },
+      ],
+      architectureNote: "Live view and replay share one function: boardAt(events, t). The live board is just replay with no time limit.",
+      database: [],
+      decisions: [
+        { decision: "Append-only event log", why: "Replay comes for free; nothing is edited in place", tradeoff: "State has to be rebuilt from events" },
+        { decision: "Yjs CRDTs for sync", why: "Conflict-free concurrent drawing", tradeoff: "A separate WebSocket server to run" },
+        { decision: "Privacy enforced twice", why: "RLS in Postgres plus token checks on the sync server", tradeoff: "Two places to keep in step" },
+        { decision: "Supabase is optional", why: "Runs fully as guests with rooms saved to disk", tradeoff: "Two storage paths to test" },
+      ],
+      results: [
+        { value: "Live", label: "Deployed on Vercel" },
+        { value: "4×", label: "Max replay speed" },
+        { value: "SM-2", label: "Spaced-repetition scheduling" },
+        { value: "2–3", label: "Browsers per e2e live session" },
+      ],
+      lessons: [
+        { title: "Pick the data model for the feature you want later.", body: "Storing events instead of a snapshot is what made replay, undo-your-own-changes and auditing simple." },
+        { title: "Test collaboration with real browsers.", body: "Multi-browser Playwright sessions caught sync and access-rule bugs that unit tests could not." },
+      ],
+    },
+  },
+  {
+    slug: "ai-conversation-coach",
+    index: "02",
     name: "AI Conversation Coach",
     kicker: "AI product · 2026",
     color: "cyan",
@@ -118,7 +200,7 @@ export const projects: Project[] = [
   },
   {
     slug: "financial-peace-india",
-    index: "02",
+    index: "03",
     name: "Financial Peace India",
     kicker: "Fintech · 2026",
     color: "aqua",
@@ -190,7 +272,7 @@ export const projects: Project[] = [
   },
   {
     slug: "zunoy-bug-tracker",
-    index: "03",
+    index: "04",
     name: "Zunoy Bug Tracker",
     kicker: "B2B SaaS · Perisync",
     color: "violet",
@@ -257,7 +339,7 @@ export const projects: Project[] = [
   },
   {
     slug: "folio-ai-resume-cms",
-    index: "04",
+    index: "05",
     name: "Folio — AI Résumé CMS",
     kicker: "AI · Developer tools",
     color: "pink",
