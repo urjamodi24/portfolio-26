@@ -78,7 +78,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         <dl className="mt-14 grid grid-cols-2 gap-6 border-y border-line py-7 md:grid-cols-5">
           {[
             ["Role", p.role],
-            ["Timeline", `${p.timeline} · ${p.year}`],
+            ["Timeline", p.timeline.includes(p.year) ? p.timeline : `${p.timeline} · ${p.year}`],
             ["Team", p.team],
             ["Stack", p.stack.join(" · ")],
             ["Status", p.status],
@@ -121,7 +121,9 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
           <section id="overview" className="scroll-mt-28">
             <Label n={n("overview")}>Overview</Label>
-            <p className="mt-6 text-[clamp(22px,2.4vw,34px)] leading-[1.35] tracking-[-0.01em]">{cs.overview}</p>
+            {cs.overview.split("\n\n").map((para) => (
+              <p key={para} className="mt-6 text-[clamp(22px,2.4vw,34px)] leading-[1.35] tracking-[-0.01em]">{para}</p>
+            ))}
           </section>
 
           <section id="problem" className="scroll-mt-28">
@@ -143,7 +145,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
           <section id="users" className="scroll-mt-28">
             <Label n={n("users")}>Users</Label>
-            <h2 className="serif-it mt-4 text-[clamp(28px,3vw,40px)]">Three people, one job to be done.</h2>
+            <h2 className="serif-it mt-4 text-[clamp(28px,3vw,40px)]">{cs.usersHeading ?? "Three people, one job to be done."}</h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {cs.users.map((u, k) => (
                 <Reveal key={u.name} className="card p-6">

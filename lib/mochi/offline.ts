@@ -65,10 +65,10 @@ const rules: Rule[] = [
     test: /(project|best|strongest|start|recommend|show)/i,
     answer: (v) =>
       v === "developer"
-        ? `Start with the architecture of ${chalkline.name} at /work/${chalkline.slug} — a Yjs sync server and an append-only event log that powers lesson replay.`
+        ? `Start with the architecture of ${chalkline.name} at /work/${chalkline.slug} — a Yjs sync server and a timestamped event log that powers lesson replay.`
         : v === "designer"
         ? `Check the interaction details in ${chalkline.name} at /work/${chalkline.slug} — named live cursors, keyboard-driven mind maps and lesson replay.`
-        : `I'd start with ${chalkline.name} — she designed, built and deployed it solo. It's at /work/${chalkline.slug}.`,
+        : `I'd start with ${chalkline.name} — it was her own idea, taken from first plan to a live app. It's at /work/${chalkline.slug}.`,
   },
   {
     test: /(server component|rsc)/i,
