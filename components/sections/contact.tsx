@@ -3,10 +3,10 @@ import { MochiSection } from "@/components/mochi/mochi-provider";
 import { MaskLines, Reveal } from "@/components/motion/primitives";
 import { SectionHeader } from "@/components/ui";
 import { CopyEmail, LocalTime } from "@/components/ui/client";
-import { profile } from "@/lib/content/profile";
+import { SHOW_WRITING, profile } from "@/lib/content/profile";
 
 const LINKS = [
-  { label: "LinkedIn", sub: "/in/urjamodi", href: profile.socials.linkedin },
+  { label: "LinkedIn", sub: "View profile", href: profile.socials.linkedin },
   { label: "GitHub", sub: "@urjamodi24", href: profile.socials.github },
   { label: "Résumé", sub: "View · download PDF", href: profile.resumeUrl },
 ];
@@ -16,7 +16,7 @@ export function Contact() {
     <MochiSection id="contact" anchor="contact" className="dots relative overflow-hidden pt-16 md:pt-24" aria-labelledby="contact-title">
       <div aria-hidden className="pointer-events-none absolute -bottom-72 left-1/2 h-[1000px] w-[1400px] -translate-x-1/2 bg-[radial-gradient(closest-side,rgb(var(--pink)/0.2),transparent)]" />
       <div className="container-page relative">
-        <SectionHeader n="07" label="Contact" right="Replies within 24h · IST" />
+        <SectionHeader n={SHOW_WRITING ? "06" : "05"} label="Contact" right="Replies within 24h · IST" />
         <h2 id="contact-title" className="mt-14">
           <MaskLines>
             {[
@@ -35,7 +35,7 @@ export function Contact() {
             {LINKS.map((l) => (
               <li key={l.label}>
                 <a href={l.href} {...(l.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})} className="group block rounded-[22px] border border-line2 px-6 py-4 transition-colors hover:border-pink/60">
-                  <span className="serif-it block text-[26px] leading-tight group-hover:text-pink">{l.label} {l.href.startsWith("http") ? "↗" : "→"}</span>
+                  <span className="serif-it block text-[26px] leading-tight group-hover:text-pink-text">{l.label} {l.href.startsWith("http") ? "↗" : "→"}</span>
                   <span className="label">{l.sub}</span>
                 </a>
               </li>
@@ -49,13 +49,12 @@ export function Contact() {
         <div className="flex flex-wrap items-start justify-between gap-6">
           <div className="space-y-2">
             <p className="label">Designed &amp; built by Urja Modi — Next.js · Framer Motion · GSAP · Claude</p>
-            <p className="label !text-dim">Mochi is an AI guide — answers come from this site&apos;s content.</p>
           </div>
           <div className="space-y-2 text-right">
             <p className="label !text-fg">
               Bengaluru · <LocalTime />
             </p>
-            <Link href="#main" className="inline-block py-2.5 text-[14px] font-semibold hover:text-pink">Back to top ↑</Link>
+            <Link href="#main" className="inline-block py-2.5 text-[14px] font-semibold hover:text-pink-text">Back to top ↑</Link>
           </div>
         </div>
         <p aria-hidden className="caps mt-14 select-none whitespace-nowrap text-center text-[clamp(40px,9vw,140px)] text-fg/[0.05]">Urja Modi</p>

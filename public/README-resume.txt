@@ -1,6 +1,6 @@
-Drop your resume PDF in this /public folder named exactly:
+The site uses these two files. Update both together:
 
-    Urja-Modi-Resume.pdf
+    urja-modi-resume-dec2026.html
+    Urja-Modi-Resume-Dec2026.pdf
 
-The "Resume" buttons across the site link to /Urja-Modi-Resume.pdf.
-If you rename the file, update `resumeUrl` in lib/data.ts to match.
+If you rename them, update components/sections/resume-links.tsx to match.

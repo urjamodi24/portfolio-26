@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MochiSection } from "@/components/mochi/mochi-provider";
 import { MaskLines, Reveal } from "@/components/motion/primitives";
-import { ProductMock } from "@/components/sections/product-mock";
+import { ProjectGallery, ProjectVisual } from "@/components/sections/project-visual";
 import { Sample } from "@/components/ui";
 import { CompletionSentinel, ReadingProgress, Tldr, Toc } from "@/components/case/case-client";
 import { getProject, projects } from "@/lib/content/projects";
@@ -26,7 +26,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
 function Label({ n, children }: { n: number; children: React.ReactNode }) {
   return (
-    <p className="label !text-pink">
+    <p className="label !text-pink-text">
       {String(n).padStart(2, "0")} — {children}
     </p>
   );
@@ -37,7 +37,8 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
   if (!p) notFound();
   const cs = p.caseStudy;
   const i = projects.indexOf(p);
-  const next = projects[(i + 1) % projects.length];
+  // No "next" link while only one project is visible.
+  const next = projects.length > 1 ? projects[(i + 1) % projects.length] : null;
   const words = p.name.split(/\s+/);
   const last = words.pop()!;
 
@@ -57,18 +58,18 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
     <MochiSection id="case" as="article" className="pb-24">
       <ReadingProgress />
       <div className="container-page flex items-center justify-between pt-28 text-[14px]">
-        <Link href="/#work" className="font-semibold hover:text-pink">← All work</Link>
+        <Link href="/#work" className="font-semibold hover:text-pink-text">← All work</Link>
         <p className="label hidden sm:block">Case {p.index} / 0{projects.length} — {p.name}</p>
-        <Link href={`/work/${next.slug}`} className="font-semibold hover:text-pink">Next case →</Link>
+        {next && <Link href={`/work/${next.slug}`} className="font-semibold hover:text-pink-text">Next case →</Link>}
       </div>
 
       <header className="container-page mt-16">
         <p className={`label ${accentText[p.color]}`}>Case study — {p.kicker}</p>
         <h1 className="mt-6">
-          <MaskLines onLoad>
+          <MaskLines>
             {[
               <span key="a" className="caps block text-[clamp(22px,5.7vw,82px)]">{words.join(" ")}</span>,
-              <span key="b" className={`serif-it block text-[clamp(80px,13.9vw,200px)] leading-[0.95] ${accentText[p.color]}`}>{last}.</span>,
+              <span key="b" className={`serif-it block text-[clamp(56px,13.9vw,200px)] leading-[0.95] ${accentText[p.color]}`}>{last}.</span>,
             ]}
           </MaskLines>
         </h1>
@@ -93,10 +94,17 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       <Reveal className="container-page mt-14">
         <div className={`overflow-hidden rounded-card border bg-surface p-3 md:p-5 ${accentBorder[p.color]}`}>
           <div className="overflow-hidden rounded-[20px]">
-            <ProductMock kind={p.mock} />
+            <ProjectVisual project={p} wide priority />
           </div>
         </div>
       </Reveal>
+
+      {p.shots && (
+        <section className="container-page mt-16" aria-labelledby="screens-title">
+          <h2 id="screens-title" className="mb-6 text-[clamp(24px,2.4vw,32px)] font-semibold tracking-[-0.02em]">A closer look</h2>
+          <ProjectGallery shots={p.shots.gallery} />
+        </section>
+      )}
 
       <div className="container-page mt-24 grid gap-16 lg:grid-cols-12">
         <div className="hidden lg:col-span-4 lg:block xl:col-span-3">
@@ -138,8 +146,8 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <h2 className="serif-it mt-4 text-[clamp(28px,3vw,40px)]">Three people, one job to be done.</h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {cs.users.map((u, k) => (
-                <Reveal key={u.name} delay={k * 0.06} className="card p-6">
-                  <span className={`serif-it grid h-12 w-12 place-items-center rounded-full bg-line text-[24px] ${accentText[(["pink", "cyan", "aqua"] as const)[k % 3]]}`}>{"ABC"[k]}</span>
+                <Reveal key={u.name} className="card p-6">
+                  <span className={`serif-it grid h-12 w-12 place-items-center rounded-full bg-line text-[24px] ${accentText[(["pink", "cyan", "neutral"] as const)[k % 3]]}`}>{"ABC"[k]}</span>
                   <h3 className="mt-6 text-[19px] font-bold">{u.name}</h3>
                   <p className="label mt-4">Goal</p>
                   <p className="text-[14.5px] text-muted">{u.goal}</p>
@@ -155,9 +163,9 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <h2 className="serif-it mt-4 text-[clamp(28px,3vw,40px)]">How the pieces talk.</h2>
             <ol className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {cs.architecture.map((b, k) => (
-                <Reveal as="li" key={b.title} delay={k * 0.04} className={`relative rounded-[20px] border bg-surface p-5 ${b.hot ? "border-pink/60" : "border-line2"}`}>
+                <Reveal as="li" key={b.title} className={`relative rounded-[20px] border bg-surface p-5 ${b.hot ? "border-pink/60" : "border-line2"}`}>
                   <span className="label">{String(k + 1).padStart(2, "0")}</span>
-                  <h3 className={`mt-2 text-[17px] font-bold ${b.hot ? "text-pink" : ""}`}>{b.title}</h3>
+                  <h3 className={`mt-2 text-[17px] font-bold ${b.hot ? "text-pink-text" : ""}`}>{b.title}</h3>
                   <ul className="mt-3 space-y-1">
                     {b.lines.map((l) => (
                       <li key={l} className="font-mono text-[12px] uppercase tracking-[0.04em] text-muted">{l}</li>
@@ -179,7 +187,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
                     <p className="border-b border-line2 bg-surface2 px-4 py-3 font-mono text-[12px] font-semibold uppercase">{t.table}</p>
                     <ul className="space-y-2 px-4 py-4">
                       {t.cols.map((c) => (
-                        <li key={c} className={`font-mono text-[12px] uppercase ${c.includes("PK") ? "text-pink" : c.includes("→") ? "text-cyan" : "text-muted"}`}>{c}</li>
+                        <li key={c} className={`font-mono text-[12px] uppercase ${c.includes("PK") ? "text-pink-text" : c.includes("→") ? "text-cyan" : "text-muted"}`}>{c}</li>
                       ))}
                     </ul>
                   </div>
@@ -234,7 +242,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <ol className="mt-8 space-y-7">
               {cs.lessons.map((l, k) => (
                 <li key={l.title} className="flex gap-5">
-                  <span className="serif-it text-[40px] leading-none text-pink">{k + 1}.</span>
+                  <span className="serif-it text-[40px] leading-none text-pink-text">{k + 1}.</span>
                   <div>
                     <h3 className="text-[20px] font-bold">{l.title}</h3>
                     <p className="mt-1 text-[16px] text-muted">{l.body}</p>
@@ -248,13 +256,15 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </div>
       </div>
 
-      <Link href={`/work/${next.slug}`} className="container-page group mt-28 block border-t border-line2 pt-10" data-cursor="media" data-cursor-label="Next">
-        <p className={`label ${accentText[next.color]}`}>Next case — {next.index} / 0{projects.length}</p>
-        <p className="mt-6">
-          <span className="caps block text-[clamp(26px,6vw,86px)] transition-colors group-hover:text-pink">{next.name.split(" ").slice(0, -1).join(" ") || next.name}</span>
-          <span className={`serif-it text-[clamp(56px,7.6vw,110px)] leading-none ${accentText[next.color]}`}>{next.name.split(" ").slice(-1)} →</span>
-        </p>
-      </Link>
+      {next && (
+        <Link href={`/work/${next.slug}`} className="container-page group mt-28 block border-t border-line2 pt-10" data-cursor="media" data-cursor-label="Next">
+          <p className={`label ${accentText[next.color]}`}>Next case — {next.index} / 0{projects.length}</p>
+          <p className="mt-6">
+            <span className="caps block text-[clamp(26px,6vw,86px)] transition-colors group-hover:text-pink">{next.name.split(" ").slice(0, -1).join(" ") || next.name}</span>
+            <span className={`serif-it text-[clamp(56px,7.6vw,110px)] leading-none ${accentText[next.color]}`}>{next.name.split(" ").slice(-1)} →</span>
+          </p>
+        </Link>
+      )}
     </MochiSection>
   );
 }

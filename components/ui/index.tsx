@@ -23,8 +23,7 @@ function Anchor({ href, children, className, external }: BtnProps) {
 /** Primary pill — hot pink, arrow coin, magnetic. `tone` swaps to a project colour. */
 export function ButtonPrimary({ href, children, tone = "pink", className = "" }: BtnProps & { tone?: Accent }) {
   const bg: Record<Accent, string> = {
-    pink: "bg-pink hover:bg-neon", cyan: "bg-cyan", violet: "bg-violet", aqua: "bg-aqua",
-    magenta: "bg-magenta", royal: "bg-royal", lavender: "bg-lavender", neon: "bg-neon",
+    pink: "bg-pink-text hover:bg-neon", cyan: "bg-cyan", neutral: "bg-fg",
   };
   return (
     <Magnetic>
@@ -51,10 +50,9 @@ export function ButtonSecondary({ href, children, className = "" }: BtnProps) {
   );
 }
 
-export function TextLink({ href, children, className = "", color = "violet" }: BtnProps & { color?: Accent }) {
+export function TextLink({ href, children, className = "", color = "pink" }: BtnProps & { color?: Accent }) {
   const line: Record<Accent, string> = {
-    pink: "after:bg-pink", cyan: "after:bg-cyan", violet: "after:bg-violet", aqua: "after:bg-aqua",
-    magenta: "after:bg-magenta", royal: "after:bg-royal", lavender: "after:bg-lavender", neon: "after:bg-neon",
+    pink: "after:bg-pink", cyan: "after:bg-cyan", neutral: "after:bg-muted",
   };
   return (
     <Anchor
@@ -66,7 +64,7 @@ export function TextLink({ href, children, className = "", color = "violet" }: B
   );
 }
 
-export function Tag({ children, color = "violet" }: { children: ReactNode; color?: Accent }) {
+export function Tag({ children, color = "neutral" }: { children: ReactNode; color?: Accent }) {
   return (
     <span className={`inline-flex h-7 items-center rounded-full border px-3 font-mono text-[12px] uppercase tracking-[0.04em] ${accentBorder[color]} ${accentSoft[color]} ${accentText[color]}`}>
       {children}
@@ -78,11 +76,20 @@ export function SectionHeader({ n, label, right }: { n: string; label: string; r
   return (
     <div className="flex items-center justify-between border-t border-line pt-8">
       <p className="label">
-        <span className="mr-6 text-pink">N°{n}</span>
+        <span className="mr-6 text-pink-text">N°{n}</span>
         {label}
       </p>
       {right && <p className="label hidden sm:block">{right}</p>}
     </div>
+  );
+}
+
+/** Section heading: one calm line. The big two-weight headline is reserved for the hero and Contact. */
+export function SectionTitle({ id, children, as: H = "h2" }: { id?: string; children: ReactNode; as?: "h1" | "h2" }) {
+  return (
+    <H id={id} className="mt-10 text-[clamp(34px,4.4vw,60px)] font-semibold leading-[1.08] tracking-[-0.03em]">
+      {children}
+    </H>
   );
 }
 
@@ -94,13 +101,15 @@ export function HandNote({ children, className = "" }: { children: ReactNode; cl
 export function RingBadge({ text, className = "", size = 132 }: { text: string; className?: string; size?: number }) {
   const r = size / 2 - 10;
   const c = size / 2;
+  // Spread the text over exactly one lap so it never overlaps itself (mono glyphs are 0.6em wide).
+  const spacing = (2 * Math.PI * r) / text.length - 12 * 0.6;
   return (
     <div className={className} style={{ width: size, height: size }} aria-hidden>
       <svg viewBox={`0 0 ${size} ${size}`} className="absolute inset-0 animate-spin-slow">
         <defs>
           <path id={`ring-${size}`} d={`M${c - r} ${c} a${r} ${r} 0 1 1 ${2 * r} 0 a${r} ${r} 0 1 1 ${-2 * r} 0`} />
         </defs>
-        <text className="fill-fg font-mono text-[12px] uppercase" letterSpacing="3">
+        <text className="fill-fg font-mono text-[12px] uppercase" letterSpacing={spacing.toFixed(2)}>
           <textPath href={`#ring-${size}`}>{text}</textPath>
         </text>
       </svg>

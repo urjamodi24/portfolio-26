@@ -1,4 +1,4 @@
-import type { Accent } from "./profile";
+import { SHOW_WRITING, type Accent } from "./profile";
 
 export type Block =
   | { type: "p"; text: string; explain?: { term: string; simply: string } }
@@ -19,7 +19,7 @@ export type Post = {
   body: Block[];
 };
 
-export const posts: Post[] = [
+const allPosts: Post[] = [
   {
     slug: "streaming-llm-responses-with-server-components",
     title: "Streaming LLM responses with React Server Components",
@@ -63,7 +63,7 @@ export const posts: Post[] = [
     dek: "Models are probabilistic. Your interface shouldn't pretend otherwise.",
     date: "2026-08-22",
     tag: "AI · Design",
-    color: "violet",
+    color: "pink",
     minutes: 7,
     body: [
       { type: "p", text: "Traditional UI assumes a request either succeeds or fails. AI features live in between: partially right, confidently wrong, or slow and then brilliant. The interface has to carry that uncertainty honestly." },
@@ -106,6 +106,9 @@ export const posts: Post[] = [
     ],
   },
 ];
+
+/** Empty while Writing is hidden, so article pages 404 and leave the sitemap. */
+export const posts: Post[] = SHOW_WRITING ? allPosts : [];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
 

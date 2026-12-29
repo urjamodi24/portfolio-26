@@ -134,7 +134,7 @@ export function PromptToUI() {
       <div className="grid flex-1 place-items-center">
         {phase === "done" ? (
           <m.span key={i} initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ type: "spring", stiffness: 260, damping: 18 }}>
-            {p.variant === "glow" && <span className="inline-block rounded-full bg-pink px-7 py-3.5 text-[15px] font-bold text-bg shadow-[0_0_50px_-4px_rgb(var(--pink)/0.7)]">{p.label}</span>}
+            {p.variant === "glow" && <span className="inline-block rounded-full bg-pink-text px-7 py-3.5 text-[15px] font-bold text-bg shadow-[0_0_50px_-4px_rgb(var(--pink)/0.7)]">{p.label}</span>}
             {p.variant === "outline" && <span className="inline-block rounded-full border border-fg/50 px-7 py-3.5 text-[15px] font-semibold">{p.label}</span>}
             {p.variant === "chip" && <span className="inline-block rounded-full border border-cyan/60 bg-cyan/10 px-5 py-2.5 text-[14px] font-bold text-cyan">{p.label}</span>}
           </m.span>
@@ -143,7 +143,7 @@ export function PromptToUI() {
         )}
       </div>
       <code className="block rounded-xl bg-surface px-4 py-3 font-mono text-[12px] text-muted">
-        &lt;<span className="text-violet">Button</span> variant=<span className="text-pink">&quot;{p.variant}&quot;</span>&gt;{p.label}&lt;/<span className="text-violet">Button</span>&gt;
+        &lt;<span className="text-cyan">Button</span> variant=<span className="text-pink-text">&quot;{p.variant}&quot;</span>&gt;{p.label}&lt;/<span className="text-cyan">Button</span>&gt;
       </code>
     </div>
   );

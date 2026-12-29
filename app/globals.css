@@ -25,12 +25,6 @@
   --rose: 194 24 91;
   --neon: 255 92 200;
   --cyan: 25 227 255;
-  --aqua: 95 245 214;
-  --violet: 165 123 255;
-  --purple: 139 61 255;
-  --magenta: 230 43 208;
-  --royal: 111 134 255;
-  --lavender: 205 190 255;
   --grain-color: 255;
   --grain-opacity: 0.05;
   color-scheme: dark;
@@ -50,65 +44,19 @@
   --pink: 240 23 122;
   --pink-text: 184 15 92;
   --rose: 194 24 91;
-  --neon: 214 32 160;
+  --neon: 176 20 130; /* ≥4.5:1 with cream, as text and behind button labels */
   --cyan: 6 112 140;
-  --aqua: 4 120 95;
-  --violet: 107 43 224;
-  --purple: 107 43 224;
-  --magenta: 176 22 156;
-  --royal: 43 75 255;
-  --lavender: 107 43 224;
   --grain-color: 0;
   --grain-opacity: 0.045;
   color-scheme: light;
 }
 
-/* Formal: deep navy, calm blue accent, cool supporting colours. Same motion as the
-   other themes — only the palette, grain and type styling are quieter. */
-[data-theme="formal"] {
-  --bg: 11 17 32;
-  --bg-deep: 7 11 22;
-  --surface: 17 25 44;
-  --surface-2: 24 34 58;
-  --line: 36 48 74;
-  --line-2: 52 66 96;
-  --fg: 236 241 248;
-  --muted: 160 174 196;
-  --subtle: 120 136 162;
-  --dim: 64 78 106;
-  --pink: 96 165 250;
-  --pink-text: 96 165 250;
-  --rose: 59 130 246;
-  --neon: 147 197 253;
-  --cyan: 45 212 191;
-  --aqua: 94 234 212;
-  --violet: 129 140 248;
-  --purple: 79 70 229;
-  --magenta: 155 110 250;
-  --royal: 96 165 250;
-  --lavender: 165 180 252;
-  --grain-color: 255;
-  --grain-opacity: 0;
-  color-scheme: dark;
-}
-
-/* Accent picker: overrides only the main highlight colour (the "pink" token),
-   on top of whichever theme is active. Light theme gets darker text variants for contrast. */
-[data-accent="pink"] { --pink: 255 46 136; --pink-text: 255 46 136; --neon: 255 92 200; --rose: 194 24 91; }
-[data-accent="blue"] { --pink: 96 165 250; --pink-text: 96 165 250; --neon: 147 197 253; --rose: 59 130 246; }
-[data-accent="teal"] { --pink: 45 212 191; --pink-text: 45 212 191; --neon: 94 234 212; --rose: 13 148 136; }
-[data-accent="violet"] { --pink: 167 139 250; --pink-text: 167 139 250; --neon: 196 181 253; --rose: 124 58 237; }
-[data-accent="amber"] { --pink: 251 191 36; --pink-text: 251 191 36; --neon: 252 211 77; --rose: 217 119 6; }
-[data-theme="light"][data-accent="pink"] { --pink: 240 23 122; --pink-text: 184 15 92; --neon: 214 32 160; }
-[data-theme="light"][data-accent="blue"] { --pink: 37 99 235; --pink-text: 29 78 216; --neon: 59 130 246; }
-[data-theme="light"][data-accent="teal"] { --pink: 13 148 136; --pink-text: 15 118 110; --neon: 20 184 166; }
-[data-theme="light"][data-accent="violet"] { --pink: 124 58 237; --pink-text: 109 40 217; --neon: 139 92 246; }
-[data-theme="light"][data-accent="amber"] { --pink: 180 83 9; --pink-text: 146 64 14; --neon: 217 119 6; }
-
 @layer base {
   html {
     /* non-static so framer-motion useScroll can measure targets against the page */
     position: relative;
+    /* With this set, body clips decorative glows itself; otherwise they widen the layout on phones. */
+    overflow-x: clip;
     -webkit-text-size-adjust: 100%;
     text-rendering: optimizeLegibility;
   }
@@ -139,7 +87,7 @@
     color: rgb(var(--bg));
   }
   :focus-visible {
-    outline: 2px solid rgb(var(--violet));
+    outline: 2px solid rgb(var(--cyan));
     outline-offset: 3px;
     border-radius: 6px;
   }
@@ -261,9 +209,26 @@
   to { opacity: 1; }
 }
 
+/* ------------------------------------------------------------------ reveal on scroll
+   Visible by default; browsers with scroll timelines add a short fade and rise. No JavaScript, so a
+   failed script can never leave the page blank. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 160px;
+    }
+  }
+}
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: none; }
+}
+
 /* hero code pill: slowly drifting accent gradient */
 .hero-pill {
-  background: linear-gradient(120deg, rgb(var(--pink)), rgb(var(--purple)), rgb(var(--cyan)), rgb(var(--pink)));
+  background: linear-gradient(120deg, rgb(var(--pink)), rgb(var(--rose)), rgb(var(--pink)), rgb(var(--cyan)));
   background-size: 300% 100%;
   animation: pill-drift 9s ease-in-out infinite alternate;
 }
@@ -274,7 +239,7 @@
 
 /* dotted background used by hero + contact */
 .dots {
-  background-image: radial-gradient(rgb(var(--lavender) / 0.12) 1px, transparent 1.2px);
+  background-image: radial-gradient(rgb(var(--muted) / 0.16) 1px, transparent 1.2px);
   background-size: 22px 22px;
 }
 

@@ -7,15 +7,15 @@ import { AnimatePresence, m } from "framer-motion";
 import { ThemeToggle } from "@/components/ui/client";
 import { useMochi } from "@/components/mochi/mochi-provider";
 import { MochiSvg } from "@/components/mochi/mochi-svg";
-import { profile } from "@/lib/content/profile";
+import { SHOW_WRITING, profile } from "@/lib/content/profile";
 
-// Same order as the sections on the page.
+// Same order as the sections on the page. Lab has its own page.
 const LINKS = [
+  { href: "/#work", label: "Work", section: "work" },
   { href: "/#about", label: "About", section: "about" },
   { href: "/#experience", label: "Experience", section: "experience" },
-  { href: "/#work", label: "Work", section: "work" },
-  { href: "/#lab", label: "Lab", section: "lab" },
-  { href: "/#writing", label: "Writing", section: "writing" },
+  { href: "/lab", label: "Lab", section: "lab" },
+  ...(SHOW_WRITING ? [{ href: "/#writing", label: "Writing", section: "writing" }] : []),
   { href: "/#contact", label: "Contact", section: "contact" },
 ] as const;
 
@@ -24,7 +24,7 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const { section, setChatOpen, chatOpen, hidden, setHidden } = useMochi();
   const pathname = usePathname();
-  const active = pathname.startsWith("/work") ? "work" : pathname.startsWith("/writing") ? "writing" : section;
+  const active = pathname.startsWith("/work") ? "work" : pathname.startsWith("/writing") ? "writing" : pathname.startsWith("/lab") ? "lab" : section;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 120);
@@ -44,7 +44,7 @@ export function Nav() {
 
   return (
     <>
-      <a href="#main" className="sr-only z-[80] rounded-full bg-pink px-4 py-2 text-bg focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
+      <a href="#main" className="sr-only z-[80] rounded-full bg-pink-text px-4 py-2 text-bg focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
         Skip to content
       </a>
 
@@ -69,7 +69,7 @@ export function Nav() {
           </nav>
           <div className="flex items-center gap-2.5">
             <span className="hidden items-center gap-2 rounded-full border border-line2 px-4 py-1.5 text-[13px] font-medium xl:flex">
-              <span className="h-1.5 w-1.5 rounded-full bg-aqua" />
+              <span className="h-1.5 w-1.5 rounded-full bg-cyan" />
               {profile.available}
             </span>
             {/* Mochi disabled — uncomment to bring back the "Ask Mochi" button.
@@ -95,7 +95,7 @@ export function Nav() {
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: -80, opacity: 0 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-x-0 top-4 z-40 mx-auto flex w-fit items-center gap-1 rounded-full border border-line2 bg-surface/85 p-1.5 shadow-[0_20px_50px_-24px_rgba(0,0,0,0.6)] backdrop-blur-md"
+            className="fixed inset-x-0 top-4 z-40 mx-auto flex w-fit items-center gap-1 rounded-full border border-line2 bg-surface/95 p-1.5 shadow-[0_20px_50px_-24px_rgba(0,0,0,0.6)] backdrop-blur-md"
           >
             <Link href="/" aria-label="Home" className="grid h-9 w-9 place-items-center rounded-full bg-fg">
               <span className="serif-it text-[18px] font-semibold text-bg">u</span>
@@ -104,7 +104,7 @@ export function Nav() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`hidden rounded-full px-4 py-2 text-[13.5px] transition-colors md:block ${active === l.section ? "bg-pink font-bold text-bg" : "font-medium text-muted hover:text-fg"}`}
+                className={`hidden rounded-full px-4 py-2 text-[13.5px] transition-colors md:block ${active === l.section ? "bg-pink-text font-bold text-bg" : "font-medium text-muted hover:text-fg"}`}
               >
                 {l.label}
               </Link>
@@ -133,7 +133,7 @@ export function Nav() {
           >
             <div className="flex items-center justify-between">
               <span className="text-[17px] font-bold">Urja Modi</span>
-              <button type="button" onClick={() => setOpen(false)} aria-label="Close menu" className="grid h-10 w-12 place-items-center rounded-full bg-pink text-bg" autoFocus>
+              <button type="button" onClick={() => setOpen(false)} aria-label="Close menu" className="grid h-10 w-12 place-items-center rounded-full bg-pink-text text-bg" autoFocus>
                 ✕
               </button>
             </div>
@@ -141,7 +141,7 @@ export function Nav() {
               {LINKS.map((l, i) => (
                 <m.li key={l.href} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 + i * 0.05, duration: 0.6 }} className="border-b border-line">
                   <Link href={l.href} onClick={() => setOpen(false)} className="flex items-baseline gap-4 py-4">
-                    <span className="font-mono text-[12px] text-pink">0{i + 1}</span>
+                    <span className="font-mono text-[12px] text-pink-text">0{i + 1}</span>
                     <span className="serif-it text-[52px] leading-none">{l.label}</span>
                   </Link>
                 </m.li>

@@ -39,8 +39,8 @@ export const viewport: Viewport = {
   ],
 };
 
-// Runs before paint: no flash of the wrong theme/accent. Dark is the default theme.
-const themeScript = `(function(){var d=document.documentElement;try{var t=localStorage.getItem('theme');d.dataset.theme=(t==='light'||t==='formal')?t:'dark';var a=localStorage.getItem('accent');if(a&&/^(pink|blue|teal|violet|amber)$/.test(a))d.dataset.accent=a}catch(e){d.dataset.theme='dark'}})()`;
+// Runs before paint: no flash of the wrong theme. Dark is the default theme.
+const themeScript = `(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){d.dataset.theme='dark'}})()`;
 
 const jsonLd = {
   "@context": "https://schema.org",

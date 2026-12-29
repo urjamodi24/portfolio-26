@@ -6,8 +6,13 @@ import type { Visitor } from "./knowledge";
 
 type Rule = { test: RegExp; answer: (v?: Visitor) => string };
 
-const strongest = getProject("ai-conversation-coach")!;
 const chalkline = getProject("chalkline")!;
+
+/** Answers about a project, only while it is visible on the site. */
+function projectRule(test: RegExp, slug: string): Rule[] {
+  const p = getProject(slug);
+  return p ? [{ test, answer: () => `${p.name}: ${p.description} Read more at /work/${p.slug}.` }] : [];
+}
 
 const rules: Rule[] = [
   {
@@ -22,11 +27,13 @@ const rules: Rule[] = [
     test: /(resume|résumé|cv)/i,
     answer: () => `You can grab her résumé at ${profile.resumeUrl}. Want me to summarise her experience instead?`,
   },
+  ...projectRule(/job.?hunt/i, "job-hunt-dashboard"),
+  ...projectRule(/(eval.?gate|\brag\b|\bllm\b)/i, "evalgate"),
   {
     test: /(perisync|zunoy|current|job|work(s|ing)? at)/i,
     answer: () => {
       const e = experiences[0];
-      return `At Perisync she's a ${e.role} working across the Zunoy suite: a no-code form builder (Zunoy Forms), a bug tracker and an uptime monitor, plus The Water Firm's landing page. The bug-tracker case study is at /work/zunoy-bug-tracker.`;
+      return `At Perisync she's a ${e.role} working across the Zunoy suite: a no-code form builder (Zunoy Forms), a bug tracker and an uptime monitor, plus The Water Firm's landing page.${getProject("zunoy-bug-tracker") ? " More on the bug tracker at /work/zunoy-bug-tracker." : ""}`;
     },
   },
   {
@@ -37,24 +44,9 @@ const rules: Rule[] = [
     test: /(chalk|whiteboard|flashcard|tutor|yjs)/i,
     answer: () => `${chalkline.name}: ${chalkline.description} It is live at ${chalkline.links.live} — case study at /work/${chalkline.slug}.`,
   },
-  {
-    test: /(coach|conversation|speaking)/i,
-    answer: () => `${strongest.name}: ${strongest.description} The case study is at /work/${strongest.slug}.`,
-  },
-  {
-    test: /(financ|peace|budget|money)/i,
-    answer: () => {
-      const p = getProject("financial-peace-india")!;
-      return `${p.name}: ${p.description} Read more at /work/${p.slug}.`;
-    },
-  },
-  {
-    test: /(folio|resume builder|cms)/i,
-    answer: () => {
-      const p = getProject("folio-ai-resume-cms")!;
-      return `${p.name}: ${p.description} Details at /work/${p.slug}.`;
-    },
-  },
+  ...projectRule(/(coach|conversation|speaking)/i, "ai-conversation-coach"),
+  ...projectRule(/(financ|peace|budget|money)/i, "financial-peace-india"),
+  ...projectRule(/(\bfolio\b|resume builder|cms)/i, "folio-ai-resume-cms"),
   {
     test: /(research|paper|enase|yolo|anomaly)/i,
     answer: () => `She published research at ENASE on real-time anomaly detection in road-accident footage using YOLOv8 and a CNN, with licence-plate OCR and automated alerts.`,
@@ -62,8 +54,7 @@ const rules: Rule[] = [
   {
     test: /(skill|stack|tech|know|language|framework)/i,
     answer: () => {
-      const daily = skillGroups.flatMap((g) => g.items.filter((i) => i.level === 3).map((i) => i.name));
-      return `Daily drivers: ${Array.from(new Set(daily)).join(", ")}. On the backend she's worked with Spring Boot, Flask, MySQL and MongoDB. Scroll to the Skills section for the full list.`;
+      return `${skillGroups.map((g) => `${g.title}: ${g.items.join(", ")}`).join(". ")}. The full list is on the résumé.`;
     },
   },
   {
@@ -74,10 +65,10 @@ const rules: Rule[] = [
     test: /(project|best|strongest|start|recommend|show)/i,
     answer: (v) =>
       v === "developer"
-        ? `Start with the architecture of ${strongest.name} at /work/${strongest.slug} — streaming STT, an edge route and typed LLM output.`
+        ? `Start with the architecture of ${chalkline.name} at /work/${chalkline.slug} — a Yjs sync server and an append-only event log that powers lesson replay.`
         : v === "designer"
-        ? `Check the interaction details in ${strongest.name} at /work/${strongest.slug} — every AI tip shows its evidence.`
-        : `I'd start with ${strongest.name} — her strongest end-to-end build. It's at /work/${strongest.slug}.`,
+        ? `Check the interaction details in ${chalkline.name} at /work/${chalkline.slug} — named live cursors, keyboard-driven mind maps and lesson replay.`
+        : `I'd start with ${chalkline.name} — she designed, built and deployed it solo. It's at /work/${chalkline.slug}.`,
   },
   {
     test: /(server component|rsc)/i,
