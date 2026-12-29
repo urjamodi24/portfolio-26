@@ -11,7 +11,7 @@ import { profile } from "@/lib/content/profile";
 const SUGGESTIONS: Record<string, string[]> = {
   default: ["Who is Urja?", "Which project should I see first?", "What does she do at Perisync?"],
   recruiter: ["Summarise her experience", "Why is she a good frontend hire?", "How do I contact her?"],
-  developer: ["How is AI Coach architected?", "What's her tech stack?", "Explain Server Components simply"],
+  developer: ["How is Chalkline architected?", "What's her tech stack?", "Explain Server Components simply"],
   designer: ["What interaction details should I look at?", "How does she design AI features?", "Tell me about the dark mode work"],
 };
 
@@ -70,7 +70,7 @@ export function MochiChat() {
         <MochiSvg mood={mood} accessory={accessory} shadow={false} className="h-11 w-10" />
         <div className="flex-1">
           <p className="text-[15px] font-bold leading-tight">Mochi</p>
-          <p className="label !text-aqua">AI portfolio guide · online</p>
+          <p className="label !text-cyan">AI portfolio guide · online</p>
         </div>
         <button type="button" onClick={() => setChatOpen(false)} aria-label="Close chat" className="grid h-10 w-10 place-items-center rounded-full text-[20px] text-muted hover:bg-line hover:text-fg">
           ×

@@ -28,19 +28,19 @@ const TIPS: Partial<Record<Section, Record<Visitor | "default", string>>> = {
   about: {
     default: "This is Urja's story — four chapters, about a minute to read.",
     recruiter: "Quick version: CS grad, published researcher, now shipping production SaaS at Perisync.",
-    developer: "Her engineering philosophy is at the bottom — performance budgets included.",
+    developer: "Chapter three is the one to read — it covers what she builds at Perisync.",
     designer: "Watch the statement — the words light up as you scroll.",
   },
   experience: {
     default: "I'm wearing her developer badge. Three chapters, newest first.",
     recruiter: "Current role: Perisync, building Zunoy Forms, Bug Tracker and Uptime.",
-    developer: "The Zunoy card links to the technical case study.",
+    developer: "The Zunoy work covers a form builder, a bug tracker and an uptime monitor.",
     designer: "At Zunoy she built one bug data model rendered as table, Kanban and card views.",
   },
   work: {
-    default: "Laptop out! These are her four featured products.",
-    recruiter: "Start with AI Conversation Coach — her strongest end-to-end build.",
-    developer: "Every case study has architecture, schema and trade-offs.",
+    default: "Laptop out! Here is what she has built.",
+    recruiter: "Start with Chalkline — designed, built and deployed solo.",
+    developer: "The Chalkline page covers its architecture and trade-offs.",
     designer: "Each project has wireframes and the interaction decisions behind them.",
   },
   skills: {
@@ -154,7 +154,7 @@ export function MochiProvider({ children }: { children: React.ReactNode }) {
       setGreeted(true);
       write("mochi:visitor", v);
       const intro: Record<Visitor, string> = {
-        recruiter: "Recruiter mode on ✦ Start with AI Conversation Coach — her strongest end-to-end build.",
+        recruiter: "Recruiter mode on ✦ Start with Chalkline — designed, built and deployed solo.",
         developer: "Developer mode ✦ I'll point you at architecture and trade-offs. The case studies are the good stuff.",
         designer: "Designer mode ✦ Watch the type and motion details — I'll show you the interaction decisions.",
       };

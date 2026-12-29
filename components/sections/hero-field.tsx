@@ -25,7 +25,7 @@ export function HeroField() {
 
     const css = getComputedStyle(document.documentElement);
     const rgb = (v: string) => css.getPropertyValue(v).trim().split(/\s+/).join(",");
-    let base = rgb("--lavender");
+    let base = rgb("--muted");
     let pink = rgb("--pink");
     let cyan = rgb("--cyan");
 
@@ -88,7 +88,7 @@ export function HeroField() {
     const mo = new MutationObserver(() => {
       const c2 = getComputedStyle(document.documentElement);
       const f = (v: string) => c2.getPropertyValue(v).trim().split(/\s+/).join(",");
-      base = f("--lavender");
+      base = f("--muted");
       pink = f("--pink");
       cyan = f("--cyan");
       if (reduce) draw();
@@ -105,7 +105,7 @@ export function HeroField() {
       draw();
       io.observe(canvas);
     });
-    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-accent"] });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     window.addEventListener("resize", onResize);
     if (!reduce) window.addEventListener("pointermove", onMove, { passive: true });
     return () => {

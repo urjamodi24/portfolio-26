@@ -1,3 +1,6 @@
+/** Set to true to bring back the Writing section, its nav tab and the article pages. */
+export const SHOW_WRITING: boolean = false;
+
 export const profile = {
   name: "Urja Modi",
   firstName: "Urja",
@@ -9,7 +12,7 @@ export const profile = {
   location: "Bengaluru, India",
   timezone: "Asia/Kolkata",
   email: "urja7112@gmail.com",
-  // Points at the embedded résumé on the home page (the HTML résumé, rendered in place).
+  // Points at the résumé row on the home page (view / download links).
   resumeUrl: "/#resume",
   siteUrl: "https://urja-portfolio.netlify.app",
   available: "Open to SDE roles",
@@ -55,7 +58,7 @@ export const story = {
       n: "02",
       title: "The craft",
       year: "2025",
-      color: "violet",
+      color: "neutral",
       body: "Interned at Kaha Technologies (acquired by boAt) — Angular, Spring Boot, real users, real inventory. Great UX starts in the data model.",
     },
     {
@@ -69,34 +72,17 @@ export const story = {
       n: "04",
       title: "What's next",
       year: "2027",
-      color: "aqua",
+      color: "neutral",
       body: "An SDE role on a product team: owning features end to end, from API contract to UI, and growing deeper in backend and system design.",
     },
   ],
-  philosophy: [
-    { n: "i", caps: "Ship the", serif: "smallest true thing.", body: "Prototype in the browser, put it in front of people, then sweat the details.", color: "pink" },
-    { n: "ii", caps: "Performance", serif: "is a feature.", body: "Every 100ms is UX. I budget JavaScript like I budget money.", color: "cyan" },
-    { n: "iii", caps: "Accessible", serif: "by default.", body: "Keyboard, screen readers, reduced motion — from the first commit.", color: "violet" },
-    { n: "iv", caps: "AI should", serif: "feel like craft.", body: "Latency, uncertainty and trust are design problems, not footnotes.", color: "aqua" },
-  ],
 };
 
-export type Accent = "pink" | "cyan" | "violet" | "aqua" | "magenta" | "royal" | "lavender" | "neon";
+/** Two accents only. pink = primary; cyan = secondary / "live now"; neutral = everything else. */
+export type Accent = "pink" | "cyan" | "neutral";
 
 /** Literal class maps so Tailwind can see every class at build time. */
-export const accentText: Record<Accent, string> = {
-  pink: "text-pink", cyan: "text-cyan", violet: "text-violet", aqua: "text-aqua",
-  magenta: "text-magenta", royal: "text-royal", lavender: "text-lavender", neon: "text-neon",
-};
-export const accentBg: Record<Accent, string> = {
-  pink: "bg-pink", cyan: "bg-cyan", violet: "bg-violet", aqua: "bg-aqua",
-  magenta: "bg-magenta", royal: "bg-royal", lavender: "bg-lavender", neon: "bg-neon",
-};
-export const accentBorder: Record<Accent, string> = {
-  pink: "border-pink/50", cyan: "border-cyan/50", violet: "border-violet/50", aqua: "border-aqua/50",
-  magenta: "border-magenta/50", royal: "border-royal/50", lavender: "border-lavender/50", neon: "border-neon/50",
-};
-export const accentSoft: Record<Accent, string> = {
-  pink: "bg-pink/10", cyan: "bg-cyan/10", violet: "bg-violet/10", aqua: "bg-aqua/10",
-  magenta: "bg-magenta/10", royal: "bg-royal/10", lavender: "bg-lavender/10", neon: "bg-neon/10",
-};
+export const accentText: Record<Accent, string> = { pink: "text-pink-text", cyan: "text-cyan", neutral: "text-muted" };
+export const accentBg: Record<Accent, string> = { pink: "bg-pink", cyan: "bg-cyan", neutral: "bg-muted" };
+export const accentBorder: Record<Accent, string> = { pink: "border-pink/50", cyan: "border-cyan/50", neutral: "border-line2" };
+export const accentSoft: Record<Accent, string> = { pink: "bg-pink/10", cyan: "bg-cyan/10", neutral: "bg-surface2" };

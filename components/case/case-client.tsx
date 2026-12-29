@@ -34,7 +34,7 @@ export function Toc({ items }: { items: { id: string; label: string }[] }) {
           <li key={it.id}>
             <a href={`#${it.id}`} className={`flex items-center gap-3 text-[14px] transition-colors ${active === it.id ? "text-fg" : "text-muted hover:text-fg"}`}>
               <span className={`h-px transition-all ${active === it.id ? "w-5 bg-pink" : "w-0"}`} />
-              <span className={`font-mono text-[12px] ${active === it.id ? "text-pink" : "text-subtle"}`}>{String(i + 1).padStart(2, "0")}</span>
+              <span className={`font-mono text-[12px] ${active === it.id ? "text-pink-text" : "text-subtle"}`}>{String(i + 1).padStart(2, "0")}</span>
               {it.label}
             </a>
           </li>
@@ -117,7 +117,7 @@ export function CompletionSentinel() {
       <div className="relative flex flex-col items-start gap-8 md:flex-row md:items-center">
         <MochiSvg mood="happy" accessory="party" wag shadow={false} className="w-[150px] shrink-0" aria-hidden />
         <div>
-          <p className="label !text-pink">Case complete ✦ Mochi celebrates</p>
+          <p className="label !text-pink-text">Case complete ✦ Mochi celebrates</p>
           <p className="serif-it mt-3 text-[clamp(32px,4vw,48px)] leading-tight">You read the whole thing!</p>
           <p className="mt-3 max-w-[560px] text-[16px] text-muted">Want the 60-second version for your team? Ask Mochi to summarise it — or head to the next project.</p>
         </div>
@@ -128,7 +128,7 @@ export function CompletionSentinel() {
 
 function Confetti() {
   const pieces = Array.from({ length: 44 }, (_, i) => i);
-  const colors = ["bg-pink", "bg-cyan", "bg-aqua", "bg-violet", "bg-neon", "bg-lavender"];
+  const colors = ["bg-pink", "bg-cyan"];
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
       {pieces.map((i) => (

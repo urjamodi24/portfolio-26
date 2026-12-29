@@ -35,7 +35,7 @@ export function Hero() {
           Soft glows are radial gradients, not `filter: blur()` — same look, nearly free to paint. */}
       <div aria-hidden className="pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_bottom,black_65%,transparent)]">
         <div className="absolute -right-[22%] -top-[25%] h-[860px] w-[860px] bg-[radial-gradient(closest-side,rgb(var(--pink)/0.2),transparent)]" />
-        <div className="absolute -bottom-[40%] -left-[22%] h-[900px] w-[900px] bg-[radial-gradient(closest-side,rgb(var(--purple)/0.2),transparent)]" />
+        <div className="absolute -bottom-[40%] -left-[22%] h-[900px] w-[900px] bg-[radial-gradient(closest-side,rgb(var(--pink)/0.1),transparent)]" />
         <div className="absolute -bottom-[22%] right-[0%] h-[520px] w-[520px] bg-[radial-gradient(closest-side,rgb(var(--cyan)/0.1),transparent)]" />
         <HeroField />
       </div>
@@ -43,7 +43,7 @@ export function Hero() {
       <div className="container-page relative flex flex-1 flex-col">
         <div className="flex items-center justify-between border-b border-line pb-4 pt-6">
           <p className="label">
-            <span className="mr-5 text-pink">●</span>Software Engineer — Full-stack &amp; Frontend
+            <span className="mr-5 text-pink-text">●</span>Software Engineer — Full-stack &amp; Frontend
           </p>
           <p className="label hidden sm:block">
             Bengaluru 12.97°N — <span className="text-fg"><LocalTime /></span>
@@ -86,7 +86,7 @@ export function Hero() {
         </div>
 
         <div className="flex items-center justify-between border-t border-line py-6">
-          <a href="#about" className="flex items-center gap-3">
+          <a href="#work" className="flex items-center gap-3">
             <span className="relative h-[30px] w-[18px] rounded-full border border-subtle">
               <span className="absolute left-1/2 top-1.5 h-1.5 w-1.5 -translate-x-1/2 animate-float rounded-full bg-pink" />
             </span>

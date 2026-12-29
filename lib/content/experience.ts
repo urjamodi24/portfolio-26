@@ -26,7 +26,7 @@ export const experiences: Experience[] = [
     period: "Aug 2025 — Now",
     location: "Bengaluru, Karnataka",
     badge: "Current role",
-    badgeColor: "aqua",
+    badgeColor: "cyan",
     color: "pink",
     current: true,
     impacts: [
@@ -52,8 +52,8 @@ export const experiences: Experience[] = [
     period: "Feb — Jun 2025",
     location: "Hybrid",
     badge: "Acquired by boAt",
-    badgeColor: "lavender",
-    color: "violet",
+    badgeColor: "neutral",
+    color: "neutral",
     points: [
       "Built an internal application for tracking customer data and product inventory with Angular 15 and Spring Boot.",
       "Implemented CRUD for product and customer management, including tracking which customer owns which product.",
@@ -71,7 +71,7 @@ export const experiences: Experience[] = [
     location: "Bengaluru",
     badge: "Published · ENASE",
     badgeColor: "cyan",
-    color: "cyan",
+    color: "neutral",
     points: [
       "Research: real-time anomaly detection in road-accident footage (YOLOv8 + CNN), with licence-plate OCR and automated alerts.",
       "Distinction award for academic excellence (7.75+ SGPA) · AWS Educate.",

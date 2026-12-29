@@ -35,7 +35,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
     <MochiSection id="article" as="article" className="pb-24">
       <ReadingProgress />
       <div className="container-page pt-28">
-        <Link href="/#writing" className="text-[14px] font-semibold hover:text-pink">← All writing</Link>
+        <Link href="/#writing" className="text-[14px] font-semibold hover:text-pink-text">← All writing</Link>
       </div>
 
       <div className="container-page mt-16 grid gap-12 lg:grid-cols-12">
@@ -56,7 +56,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           </h1>
           <p className="mt-6 text-[20px] leading-relaxed text-muted">{post.dek}</p>
           <div className="mt-8 flex items-center gap-3 border-y border-line py-5">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-[linear-gradient(135deg,rgb(var(--pink)),rgb(var(--purple)))] text-[14px] font-bold text-white">U</span>
+            <span className="grid h-10 w-10 place-items-center rounded-full bg-[linear-gradient(135deg,rgb(var(--pink)),rgb(var(--rose)))] text-[14px] font-bold text-white">U</span>
             <div>
               <p className="text-[14px] font-semibold">{profile.name}</p>
               <p className="label">{profile.role}</p>
@@ -95,7 +95,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     <ul key={i} className="space-y-2">
                       {b.items.map((it) => (
                         <li key={it} className="flex gap-3">
-                          <span className="text-pink" aria-hidden>—</span>
+                          <span className="text-pink-text" aria-hidden>—</span>
                           {it}
                         </li>
                       ))}
@@ -112,7 +112,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 <li key={o.slug}>
                   <Link href={`/writing/${o.slug}`} className="card group block h-full p-6">
                     <p className="label">{formatDate(o.date)} · {o.minutes} min</p>
-                    <p className="serif-it mt-3 text-[24px] leading-tight group-hover:text-pink">{o.title}</p>
+                    <p className="serif-it mt-3 text-[24px] leading-tight group-hover:text-pink-text">{o.title}</p>
                   </Link>
                 </li>
               ))}
