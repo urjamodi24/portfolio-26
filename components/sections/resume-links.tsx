@@ -1,4 +1,4 @@
-// Current résumé (Dec 2026). Older versions are kept at /urja-modi-resume-sde1.html and /urja-modi-resume.html (plus their PDFs).
+// Current résumé (Dec 2026).
 const SRC = "/urja-modi-resume-dec2026.html";
 const PDF = "/Urja-Modi-Resume-Dec2026.pdf";
 

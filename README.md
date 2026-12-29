@@ -34,14 +34,14 @@ All text lives in `lib/content/`:
 | `profile.ts` | Name, intro, links, story chapters, philosophy |
 | `experience.ts` | Timeline cards |
 | `projects.ts` | Featured projects and full case studies (figures with `sample: true` show a `*`) |
-| `skills.ts` | Skill groups and levels (1 familiar · 2 often · 3 daily) |
+| `skills.ts` | Short skill list, in three groups |
 | `writing.ts` | Articles (typed blocks; `explain` adds a Mochi tooltip) |
 
 Mochi's tips per section live in `components/mochi/mochi-provider.tsx`.
 
 ## Before launch
 
-1. Add `public/Urja-Modi-Resume.pdf`.
+1. Keep `public/Urja-Modi-Resume-Dec2026.pdf` in step with `public/urja-modi-resume-dec2026.html`.
 2. Add a portrait at `public/portrait.jpg` and swap the placeholder SVGs in `components/sections/hero.tsx` and `about.tsx` (comments mark the spots).
 3. Replace every sample metric (`sample: true`) with real numbers, or remove it.
 4. Add real `links.live` / `links.github` per project.
