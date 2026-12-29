@@ -37,7 +37,7 @@ export function Writing() {
 
         <ol className="lg:col-span-5">
           {rest.map((p, i) => (
-            <Reveal as="li" key={p.slug} delay={i * 0.06}>
+            <Reveal as="li" key={p.slug}>
               <Link href={`/writing/${p.slug}`} className="group relative block border-t border-line py-7">
                 <span className="absolute -top-px left-0 h-0.5 w-0 bg-pink transition-all duration-500 ease-out-expo group-hover:w-full" />
                 <div className="flex items-center justify-between">

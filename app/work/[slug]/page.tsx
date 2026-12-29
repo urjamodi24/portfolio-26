@@ -66,7 +66,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       <header className="container-page mt-16">
         <p className={`label ${accentText[p.color]}`}>Case study — {p.kicker}</p>
         <h1 className="mt-6">
-          <MaskLines onLoad>
+          <MaskLines>
             {[
               <span key="a" className="caps block text-[clamp(22px,5.7vw,82px)]">{words.join(" ")}</span>,
               <span key="b" className={`serif-it block text-[clamp(56px,13.9vw,200px)] leading-[0.95] ${accentText[p.color]}`}>{last}.</span>,
@@ -146,7 +146,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <h2 className="serif-it mt-4 text-[clamp(28px,3vw,40px)]">Three people, one job to be done.</h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {cs.users.map((u, k) => (
-                <Reveal key={u.name} delay={k * 0.06} className="card p-6">
+                <Reveal key={u.name} className="card p-6">
                   <span className={`serif-it grid h-12 w-12 place-items-center rounded-full bg-line text-[24px] ${accentText[(["pink", "cyan", "neutral"] as const)[k % 3]]}`}>{"ABC"[k]}</span>
                   <h3 className="mt-6 text-[19px] font-bold">{u.name}</h3>
                   <p className="label mt-4">Goal</p>
@@ -163,7 +163,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
             <h2 className="serif-it mt-4 text-[clamp(28px,3vw,40px)]">How the pieces talk.</h2>
             <ol className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {cs.architecture.map((b, k) => (
-                <Reveal as="li" key={b.title} delay={k * 0.04} className={`relative rounded-[20px] border bg-surface p-5 ${b.hot ? "border-pink/60" : "border-line2"}`}>
+                <Reveal as="li" key={b.title} className={`relative rounded-[20px] border bg-surface p-5 ${b.hot ? "border-pink/60" : "border-line2"}`}>
                   <span className="label">{String(k + 1).padStart(2, "0")}</span>
                   <h3 className={`mt-2 text-[17px] font-bold ${b.hot ? "text-pink-text" : ""}`}>{b.title}</h3>
                   <ul className="mt-3 space-y-1">

@@ -2,47 +2,25 @@
 
 import { m, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
 import { useRef, type ReactNode } from "react";
-import { EASE_OUT_EXPO } from "./motion-provider";
 
-/** Fade + rise when scrolled into view (once). */
-export function Reveal({ children, delay = 0, y = 28, className, as = "div" }: { children: ReactNode; delay?: number; y?: number; className?: string; as?: "div" | "li" | "section" | "span" }) {
-  const Comp = m[as];
-  return (
-    <Comp
-      className={className}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-10% 0px" }}
-      transition={{ duration: 0.9, delay, ease: EASE_OUT_EXPO }}
-    >
-      {children}
-    </Comp>
-  );
+/** Fade + rise as it scrolls in. CSS only (`.reveal` in globals.css), so content never depends on JavaScript to appear. */
+export function Reveal({ children, className = "", as: Tag = "div" }: { children: ReactNode; className?: string; as?: "div" | "li" }) {
+  return <Tag className={`reveal ${className}`}>{children}</Tag>;
 }
 
-/** Each line rises out of a mask. The mask wrapper is what we observe — the line itself starts clipped. */
-export function MaskLines({ children, className, delay = 0, stagger = 0.08, onLoad = false }: { children: ReactNode[]; className?: string; delay?: number; stagger?: number; onLoad?: boolean }) {
+/** Each line rises into place on load. CSS only, and the text is never fully hidden. */
+export function MaskLines({ children }: { children: ReactNode[] }) {
   return (
-    <span className={className}>
+    <>
       {children.map((line, i) => (
-        <m.span
-          key={i}
-          className="block overflow-hidden"
-          initial="hidden"
-          {...(onLoad ? { animate: "show" } : { whileInView: "show", viewport: { once: true, margin: "0px 0px -8% 0px" } })}
-        >
-          <m.span
-            // Padding goes on the line itself so `em` matches the heading size —
-            // leaves room for descenders (g, y, p) inside the mask.
-            className="block [&>*]:pb-[0.14em]"
-            variants={{ hidden: { y: "110%" }, show: { y: "0%" } }}
-            transition={{ duration: 1.1, delay: delay + i * stagger, ease: EASE_OUT_EXPO }}
-          >
+        <span key={i} className="block overflow-hidden">
+          {/* Padding goes on the line itself so `em` matches the heading size: room for g, y, p inside the mask. */}
+          <span className="hero-rise block [&>*]:pb-[0.14em]" style={{ animationDelay: `${i * 80}ms` }}>
             {line}
-          </m.span>
-        </m.span>
+          </span>
+        </span>
       ))}
-    </span>
+    </>
   );
 }
 

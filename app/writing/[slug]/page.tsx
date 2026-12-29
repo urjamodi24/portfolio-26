@@ -52,7 +52,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             <p className="label">{formatDate(post.date)} · {post.minutes} min read</p>
           </div>
           <h1 className="mt-6 text-balance">
-            <MaskLines onLoad>{[<span key="t" className="serif-it block text-[clamp(40px,5vw,68px)] leading-[1.05]">{post.title}</span>]}</MaskLines>
+            <MaskLines>{[<span key="t" className="serif-it block text-[clamp(40px,5vw,68px)] leading-[1.05]">{post.title}</span>]}</MaskLines>
           </h1>
           <p className="mt-6 text-[20px] leading-relaxed text-muted">{post.dek}</p>
           <div className="mt-8 flex items-center gap-3 border-y border-line py-5">

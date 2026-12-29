@@ -33,7 +33,7 @@ export function Work() {
                 </Link>
               </Reveal>
 
-              <Reveal delay={0.1} className={`lg:col-span-4 ${flip ? "lg:order-1" : ""}`}>
+              <Reveal className={`lg:col-span-4 ${flip ? "lg:order-1" : ""}`}>
                 <div className="flex items-start gap-5">
                   <span className={`serif-it text-[96px] leading-[0.8] ${accentText[p.color]}`}>{p.index}</span>
                   <div className="pt-2">

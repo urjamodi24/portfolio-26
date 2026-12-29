@@ -52,7 +52,7 @@ export function About() {
 
         <ol className="lg:col-span-8 lg:pl-10">
           {story.chapters.map((c, i) => (
-            <Reveal as="li" key={c.n} delay={i * 0.05} className="relative grid grid-cols-[72px_1fr_auto] gap-x-4 border-t border-line py-8 md:grid-cols-[100px_1fr_auto]">
+            <Reveal as="li" key={c.n} className="relative grid grid-cols-[72px_1fr_auto] gap-x-4 border-t border-line py-8 md:grid-cols-[100px_1fr_auto]">
               {i === 0 && <span className="absolute -top-px left-0 h-0.5 w-48 bg-pink" />}
               <span className={`serif-it text-[56px] leading-none md:text-[64px] ${accentText[c.color as Accent]}`}>{c.n}</span>
               <div>

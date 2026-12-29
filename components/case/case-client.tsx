@@ -84,10 +84,10 @@ export function Tldr({ tldr }: { tldr: CaseStudy["tldr"] }) {
       </div>
       <ul className="mt-5 space-y-3" role="tabpanel">
         {tldr[aud].map((t) => (
-          <m.li key={aud + t} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="flex gap-2.5 text-[14.5px] leading-snug">
+          <li key={aud + t} className="hero-in flex gap-2.5 text-[14.5px] leading-snug">
             <span className="text-cyan" aria-hidden>✦</span>
             {t}
-          </m.li>
+          </li>
         ))}
       </ul>
     </aside>

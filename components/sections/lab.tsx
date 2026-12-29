@@ -70,7 +70,7 @@ export function Lab() {
             <WhenVisible className="h-[380px]"><NeuralField /></WhenVisible>
           </LabCard>
         </Reveal>
-        <Reveal delay={0.08} className="lg:col-span-5">
+        <Reveal className="lg:col-span-5">
           <LabCard title="Prompt → UI" tags="AI · structured output · shadcn" className="h-full">
             <WhenVisible className="h-[380px]"><PromptToUI /></WhenVisible>
           </LabCard>
@@ -80,12 +80,12 @@ export function Lab() {
             <WhenVisible className="h-[280px]"><MagneticType /></WhenVisible>
           </LabCard>
         </Reveal>
-        <Reveal delay={0.06} className="lg:col-span-4">
+        <Reveal className="lg:col-span-4">
           <LabCard title="Token Stream" tags="AI · logprobs · visualisation" className="h-full">
             <WhenVisible className="h-[280px]"><TokenStream /></WhenVisible>
           </LabCard>
         </Reveal>
-        <Reveal delay={0.12} className="lg:col-span-4">
+        <Reveal className="lg:col-span-4">
           <LabCard title="Spring Lab" tags="Motion · physics · framer" className="h-full">
             <WhenVisible className="h-[280px]"><SpringLab /></WhenVisible>
           </LabCard>
