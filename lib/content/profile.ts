@@ -20,7 +20,7 @@ export const profile = {
   exploring: "System design, AI-powered UIs",
   socials: {
     github: "https://github.com/urjamodi24",
-    linkedin: "https://linkedin.com/in/urjamodi",
+    linkedin: "https://www.linkedin.com/in/urja-modi-52b682230/",
   },
   education: {
     degree: "B.Tech, Computer Science & Engineering",

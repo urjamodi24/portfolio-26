@@ -6,7 +6,7 @@ import { CopyEmail, LocalTime } from "@/components/ui/client";
 import { SHOW_WRITING, profile } from "@/lib/content/profile";
 
 const LINKS = [
-  { label: "LinkedIn", sub: "/in/urjamodi", href: profile.socials.linkedin },
+  { label: "LinkedIn", sub: "View profile", href: profile.socials.linkedin },
   { label: "GitHub", sub: "@urjamodi24", href: profile.socials.github },
   { label: "Résumé", sub: "View · download PDF", href: profile.resumeUrl },
 ];
