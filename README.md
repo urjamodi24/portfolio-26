@@ -1,6 +1,6 @@
 # Urja Modi — Portfolio '26
 
-"Midnight, with a pulse." An editorial portfolio for an AI-focused frontend engineer, guided by **Mochi**, an AI robot-shiba companion.
+"Midnight, with a pulse." An editorial portfolio for an AI-focused frontend engineer, guided by **Mochi**, an AI companion drawn as a cartoon of Urja.
 
 - Design source: [`design/`](design/) (22 SVG sheets)
 - Plan and progress: [`ACTION-PLAN.md`](ACTION-PLAN.md)
