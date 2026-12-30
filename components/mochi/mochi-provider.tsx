@@ -39,7 +39,7 @@ const TIPS: Partial<Record<Section, Record<Visitor | "default", string>>> = {
   },
   work: {
     default: "Laptop out! Here is what she has built.",
-    recruiter: "Start with Chalkline — designed, built and deployed solo.",
+    recruiter: "Start with Chalkline — her own idea, from first plan to live app.",
     developer: "The Chalkline page covers its architecture and trade-offs.",
     designer: "Each project has wireframes and the interaction decisions behind them.",
   },
@@ -154,7 +154,7 @@ export function MochiProvider({ children }: { children: React.ReactNode }) {
       setGreeted(true);
       write("mochi:visitor", v);
       const intro: Record<Visitor, string> = {
-        recruiter: "Recruiter mode on ✦ Start with Chalkline — designed, built and deployed solo.",
+        recruiter: "Recruiter mode on ✦ Start with Chalkline — her own idea, from first plan to live app.",
         developer: "Developer mode ✦ I'll point you at architecture and trade-offs. The case studies are the good stuff.",
         designer: "Designer mode ✦ Watch the type and motion details — I'll show you the interaction decisions.",
       };

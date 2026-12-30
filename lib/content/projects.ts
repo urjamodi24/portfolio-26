@@ -9,8 +9,10 @@ export type Shot = { src: string; w: number; h: number; alt: string; caption?: s
 export type CaseStudy = {
   summary: string;
   tldr: { recruiter: string[]; developer: string[]; designer: string[] };
+  /** A blank line (\n\n) starts a new paragraph. */
   overview: string;
   problem: { quote: string; who: string; stats: Metric[] };
+  usersHeading?: string;
   users: { name: string; goal: string; pain: string }[];
   architecture: { title: string; lines: string[]; hot?: boolean }[];
   architectureNote: string;
@@ -63,13 +65,13 @@ const allProjects: Project[] = [
       ],
     },
     description:
-      "A free, real-time whiteboard for tutors and self-learners. Teach live on a shared board, replay every lesson stroke by stroke, then turn it into flashcards and study them with spaced repetition.",
-    role: "Solo — design to deploy",
+      "A free, real-time whiteboard for tutors and self-learners. Teach live on a shared board, replay every lesson stroke by stroke, and revise with flashcards, study games and quizzes.",
+    role: "Idea, product and design direction, testing and launch",
     stack: ["Next.js", "Yjs", "Node.js", "Supabase", "Playwright"],
     year: "2026",
     status: "Live on Vercel",
-    timeline: "Nov 2026 — Now",
-    team: "Solo build",
+    timeline: "Nov 2026 (planning) to now",
+    team: "Solo project, built with AI-assisted development",
     metrics: [
       { value: "4×", label: "Stroke-by-stroke replay" },
       { value: "SM-2", label: "Spaced-repetition decks" },
@@ -79,23 +81,23 @@ const allProjects: Project[] = [
       summary: "Teach on a shared whiteboard. Replay every stroke later.",
       tldr: {
         recruiter: [
-          "Solo, deployed product: real-time collaboration, auth, database and tests.",
+          "My own idea, taken from first plan to a deployed app: live whiteboard, accounts, database and tests.",
           "Live whiteboard, lesson replay, flashcards, quizzes and study streaks in one app.",
-          "Shipped with CI, unit tests and multi-browser Playwright end-to-end tests.",
+          "158 unit tests, plus Playwright tests that act as two or three users at once.",
         ],
         developer: [
-          "Each room is one Yjs doc synced through a Node.js WebSocket server (y-websocket).",
-          "Board state is an append-only, Zod-validated event log — the live board is replay at the end of time.",
-          "Private boards are enforced twice: Postgres row-level security and token checks on the sync server.",
+          "Each room is one Yjs document, synced through a custom Node.js server that speaks the y-websocket protocol.",
+          "The board is a list of timestamped events, checked with Zod. The live board is replay with no end time.",
+          "Private boards are checked twice: row level security in Postgres and token checks on the sync server.",
         ],
         designer: [
           "No sign-up to start: open a board, pick a name, share the link.",
-          "Named live cursors and in-progress strokes make presence obvious.",
-          "Keyboard-driven mind maps and ready templates (mind map, flowchart, pros and cons).",
+          "Named live cursors and strokes that appear while they are being drawn show who is here.",
+          "Mind maps you can build from the keyboard, and five board templates: mind map, flowchart, pros and cons, brainstorm and lesson plan.",
         ],
       },
       overview:
-        "Chalkline is a free learning app for any subject. A tutor and student (or a study group) draw on the same infinite board in real time. Because every change is recorded as a timestamped event, the whole lesson can be replayed later — and then turned into flashcard decks, quizzes and games for revision.",
+        "Chalkline is a free learning app for any subject. A tutor and student (or a study group) draw on the same infinite board in real time. Every change is saved as a timestamped event, so the whole lesson can be replayed later. The same app also has flashcards, study games and quizzes for revision.\n\nI love learning from people, and a whiteboard is an easy way to do that. That is where the idea came from.",
       problem: {
         quote: "Missed a step? Rewind the board.",
         who: "Chalkline's lesson-replay promise",
@@ -105,35 +107,36 @@ const allProjects: Project[] = [
           { value: "4", label: "grades per card: Again, Hard, Good, Easy" },
         ],
       },
+      usersHeading: "The three people I designed for.",
       users: [
         { name: "The Tutor", goal: "Teach a lesson live, remotely.", pain: "Screenshots lose the order of how an idea was built." },
-        { name: "The Student", goal: "Revise what was taught.", pain: "Notes miss the steps; can't rewind a whiteboard." },
-        { name: "The Self-learner", goal: "Study on their own board.", pain: "Needs flashcards and a streak to stay consistent." },
+        { name: "The Student", goal: "Revise what was taught.", pain: "Notes miss the steps, and a normal whiteboard can't be rewound." },
+        { name: "The Self-learner", goal: "Study on their own board.", pain: "It is hard to stay consistent without cards and a streak." },
       ],
       architecture: [
         { title: "Web · Next.js", lines: ["App Router · React", "Pressure-aware pen", "Infinite canvas"] },
-        { title: "Sync server", lines: ["Node.js · ws", "y-websocket rooms", "Token check for private rooms"], hot: true },
+        { title: "Sync server", lines: ["Node.js · ws", "y-websocket protocol, one Yjs document per room", "Token check for private rooms"], hot: true },
         { title: "Shared logic", lines: ["Event log + Zod", "boardAt(events, t)", "SM-2 scheduler"] },
         { title: "Supabase", lines: ["Email-link auth", "Postgres + RLS", "room_states snapshots"] },
-        { title: "Quality", lines: ["Playwright multi-browser e2e", "Node test runner", "GitHub Actions CI"] },
+        { title: "Quality", lines: ["Playwright multi-user e2e", "Node test runner", "GitHub Actions CI"] },
       ],
       architectureNote: "Live view and replay share one function: boardAt(events, t). The live board is just replay with no time limit.",
       database: [],
       decisions: [
-        { decision: "Append-only event log", why: "Replay comes for free; nothing is edited in place", tradeoff: "State has to be rebuilt from events" },
+        { decision: "Timestamped event log", why: "Replay uses the same events as the live board", tradeoff: "The board is rebuilt from events, and undo removes one" },
         { decision: "Yjs CRDTs for sync", why: "Conflict-free concurrent drawing", tradeoff: "A separate WebSocket server to run" },
         { decision: "Privacy enforced twice", why: "RLS in Postgres plus token checks on the sync server", tradeoff: "Two places to keep in step" },
-        { decision: "Supabase is optional", why: "Runs fully as guests with rooms saved to disk", tradeoff: "Two storage paths to test" },
+        { decision: "Sync server on Render's free plan", why: "No hosting bill, so the app can stay free", tradeoff: "It sleeps when idle, and waking can take up to a minute" },
       ],
       results: [
-        { value: "Live", label: "Deployed on Vercel" },
-        { value: "4×", label: "Max replay speed" },
-        { value: "SM-2", label: "Spaced-repetition scheduling" },
-        { value: "2–3", label: "Browsers per e2e live session" },
+        { value: "158", label: "Unit tests passing" },
+        { value: "33", label: "Phone checks passing, on 360 and 390 px screens" },
+        { value: "21", label: "Bugs found in a review and marked fixed" },
+        { value: "7", label: "Study games from one flashcard deck" },
       ],
       lessons: [
-        { title: "Pick the data model for the feature you want later.", body: "Storing events instead of a snapshot is what made replay, undo-your-own-changes and auditing simple." },
-        { title: "Test collaboration with real browsers.", body: "Multi-browser Playwright sessions caught sync and access-rule bugs that unit tests could not." },
+        { title: "Pick the data model for the feature you want later.", body: "Storing every change as an event is what made replay simple. The live board and the replay use the same function." },
+        { title: "Keep live state on the server.", body: "The live quiz first ran in the tutor's browser tab, so one refresh lost every answer. Moving it to the sync server fixed that." },
       ],
     },
   },
