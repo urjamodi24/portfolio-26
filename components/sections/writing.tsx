@@ -9,7 +9,7 @@ export function Writing() {
   const rest = posts.filter((p) => p !== featured);
   return (
     <MochiSection id="writing" anchor="writing" className="container-page py-16 md:py-24" aria-labelledby="writing-title">
-      <SectionHeader n="05" label="Writing" right={`${posts.length} essays`} />
+      <SectionHeader n="06" label="Writing" right={`${posts.length} essays`} />
       <SectionTitle id="writing-title">Notes on the web.</SectionTitle>
 
       <div className="mt-16 grid gap-8 lg:grid-cols-12">

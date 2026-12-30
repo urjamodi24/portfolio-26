@@ -18,9 +18,9 @@ export function Experience({ projectSlugs }: { projectSlugs: string[] }) {
 
   return (
     <MochiSection id="experience" anchor="experience" className="container-page py-16 md:py-24" aria-labelledby="exp-title">
-      <SectionHeader n="03" label="Experience" right="3 chapters · 2021 → now" />
-      <SectionTitle id="exp-title">Where I&apos;ve shipped.</SectionTitle>
-      <p className="mt-4 text-[16px] text-muted">Real teams, real users, real deadlines — and what changed because I was there.</p>
+      <SectionHeader n="03" label="Experience" right="2 roles · 2025 → now" />
+      <SectionTitle id="exp-title">Where I&apos;ve worked.</SectionTitle>
+      <p className="mt-4 text-[16px] text-muted">What I worked on with my teams, and what I learned along the way.</p>
 
       <div ref={railRef} className="relative mt-16 md:pl-[260px] lg:pl-[330px]">
         {/* rail */}

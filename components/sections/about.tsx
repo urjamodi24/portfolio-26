@@ -33,10 +33,11 @@ export function About() {
             <dl className="relative mt-7 space-y-4">
               {[
                 ["Now", "Junior Software Developer @ Perisync"],
-                ["Looking for", "SDE · Full-stack · Frontend roles"],
-                ["Education", `${profile.education.degree} — ${profile.education.school}, ${profile.education.gpa}`],
+                ["Looking for", "Entry-level SDE · Full-stack · Frontend roles"],
+                ["Education", `${profile.education.degree}, ${profile.education.school} · CGPA ${profile.education.gpa}`],
                 ["Research", "Published at ENASE — road-accident anomaly detection"],
                 ["Core stack", "React · Next.js · TypeScript · Redux · Spring Boot · MySQL"],
+                ["Outside work", `${profile.hobbies.map((h, i) => (i ? h.toLowerCase() : h)).join(", ")}, and learning whatever I get curious about`],
               ].map(([k, v]) => (
                 <div key={k} className="border-t border-line pt-4">
                   <dt className="label">{k}</dt>

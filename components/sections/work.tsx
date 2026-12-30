@@ -14,8 +14,8 @@ export function Work() {
   return (
     <MochiSection id="work" anchor="work" className="container-page py-16 md:py-24" aria-labelledby="work-title">
       <SectionHeader n="01" label="Selected work" right={`0${projects.length} featured · 0${archive.length} archived`} />
-      <SectionTitle id="work-title">Products, launched.</SectionTitle>
-      <p className="mt-4 text-[16px] text-muted">Each one shipped like a product: a problem, a point of view, and proof.</p>
+      <SectionTitle id="work-title">Things I&apos;ve built.</SectionTitle>
+      <p className="mt-4 text-[16px] text-muted">Each one started with a real problem. Here is how I approached it and what I learned.</p>
 
       <div className="mt-14 space-y-20 md:space-y-28">
         {projects.map((p, i) => {

@@ -12,19 +12,19 @@ import { profile } from "@/lib/content/profile";
 export function Hero() {
   const lines = [
     <span key="1" className="flex items-center gap-[2vw]">
-      <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">I craft</span>
+      <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">Curious</span>
       {/* Code mark pill — animated gradient, no photo needed */}
       <span className="hero-pill relative inline-grid h-[clamp(34px,7.2vw,104px)] w-[clamp(80px,18.7vw,270px)] place-items-center overflow-hidden rounded-full ring-1 ring-fg/15">
         <span className="font-mono text-[clamp(16px,3.6vw,52px)] font-semibold leading-none tracking-[-0.04em] text-white">&lt;/&gt;</span>
       </span>
     </span>,
     <span key="2" className="relative block">
-      <span className="caps block text-[clamp(30px,9.15vw,132px)]">Products</span>
+      <span className="caps block text-[clamp(30px,9.15vw,132px)]">Builder,</span>
     </span>,
     <span key="3" className="flex items-baseline gap-[2.2vw]">
-      <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">that</span>
+      <span className="serif-it text-[clamp(44px,10.4vw,150px)] leading-[0.95] tracking-[-0.02em]">still</span>
       <span className="caps whitespace-nowrap text-[clamp(30px,9.15vw,132px)] text-pink">
-        Think<span className="ml-1 inline-block h-[0.18em] w-[0.18em] rounded-full bg-cyan align-baseline" />
+        Learning<span className="ml-1 inline-block h-[0.18em] w-[0.18em] rounded-full bg-cyan align-baseline" />
       </span>
     </span>,
   ];
@@ -50,7 +50,7 @@ export function Hero() {
           </p>
         </div>
 
-        <h1 className="relative mt-8 flex-1 md:mt-10" aria-label="I craft products that think.">
+        <h1 className="relative mt-8 flex-1 md:mt-10" aria-label="Curious builder, still learning.">
           <span aria-hidden className="block">
             {lines.map((line, i) => (
               <span key={i} className="block overflow-hidden">
@@ -60,13 +60,13 @@ export function Hero() {
               </span>
             ))}
           </span>
-          <RingBadge text={`${profile.available} ✦ ${profile.available} ✦ `} className="absolute bottom-[4%] right-[4%] hidden xl:block" size={140} />
+          <RingBadge text={`${profile.available} ✦ `} className="absolute bottom-[4%] right-[4%] hidden xl:block" size={140} />
         </h1>
 
         <div className="mt-10 grid gap-8 pb-8 md:grid-cols-12 md:items-center">
           <p className="hero-in max-w-[440px] text-[17px] leading-relaxed text-muted md:col-span-4">
-            <span className="font-semibold text-fg">I&apos;m Urja — a software engineer in Bengaluru.</span> I build full-stack web products: React, Next.js and
-            TypeScript on the front, Spring Boot and REST APIs behind them.
+            <span className="font-semibold text-fg">I&apos;m Urja, a software engineer in Bengaluru.</span> I build full-stack web apps with React, Next.js and
+            TypeScript, and Spring Boot APIs behind them. I like learning how things work, and I&apos;m learning more with every project.
           </p>
           <div className="hero-in flex flex-wrap items-center gap-3 md:col-span-5" style={{ animationDelay: "60ms" }}>
             <ButtonPrimary href="/#work">View projects</ButtonPrimary>

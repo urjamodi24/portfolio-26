@@ -6,8 +6,8 @@ import { skillGroups } from "@/lib/content/skills";
 export function Skills() {
   return (
     <MochiSection id="skills" anchor="skills" className="container-page py-16 md:py-24" aria-labelledby="skills-title">
-      <SectionHeader n="04" label="Skills" />
-      <SectionTitle id="skills-title">Tools I think with.</SectionTitle>
+      <SectionHeader n="05" label="Skills" />
+      <SectionTitle id="skills-title">Tools I use.</SectionTitle>
 
       <Reveal className="mt-12">
         <dl className="border-b border-line">

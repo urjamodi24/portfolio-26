@@ -62,20 +62,4 @@ export const experiences: Experience[] = [
     ],
     tech: ["Angular 15", "Spring Boot", "MySQL", "Angular Material", "GitLab"],
   },
-  {
-    id: "pes",
-    company: "PES University",
-    logo: "U",
-    role: "B.Tech Computer Science · 7.82 / 10",
-    period: "2021 — 2025",
-    location: "Bengaluru",
-    badge: "Published · ENASE",
-    badgeColor: "cyan",
-    color: "neutral",
-    points: [
-      "Research: real-time anomaly detection in road-accident footage (YOLOv8 + CNN), with licence-plate OCR and automated alerts.",
-      "Distinction award for academic excellence (7.75+ SGPA) · AWS Educate.",
-    ],
-    tech: ["Python", "PyTorch", "YOLOv8", "OpenCV"],
-  },
 ];

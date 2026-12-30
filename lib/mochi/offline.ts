@@ -58,8 +58,12 @@ const rules: Rule[] = [
     },
   },
   {
-    test: /(education|degree|college|university|gpa)/i,
-    answer: () => `${profile.education.degree} from ${profile.education.school} (${profile.education.period}), GPA ${profile.education.gpa}.`,
+    test: /(hobb|free time|outside work|weekend|paint|swim|\bgames?\b|gaming)/i,
+    answer: () => `Outside work, Urja enjoys ${profile.hobbies.join(", ").toLowerCase()}. She's curious by nature and likes picking up new things.`,
+  },
+  {
+    test: /(education|degree|college|university|gpa|school|dps|fountainhead|class 1[02])/i,
+    answer: () => `${profile.education.degree} from ${profile.education.school} (${profile.education.period}), CGPA ${profile.education.gpa}. Before that, Delhi Public School Surat (Class 12: 88%, Class 10: 89%) and Fountainhead School. The Education section has more.`,
   },
   {
     test: /(project|best|strongest|start|recommend|show)/i,

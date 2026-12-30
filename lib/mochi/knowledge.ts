@@ -1,5 +1,6 @@
 import { profile, story } from "@/lib/content/profile";
 import { experiences } from "@/lib/content/experience";
+import { education } from "@/lib/content/education";
 import { projects, archive } from "@/lib/content/projects";
 import { skillGroups } from "@/lib/content/skills";
 import { posts } from "@/lib/content/writing";
@@ -13,7 +14,13 @@ export function buildKnowledge(): string {
   lines.push(`${profile.focus} based in ${profile.location}. ${profile.intro}`);
   lines.push(`Availability: ${profile.available}. Now: ${profile.now}. Exploring: ${profile.exploring}.`);
   lines.push(`Email: ${profile.email}. GitHub: ${profile.socials.github}. LinkedIn: ${profile.socials.linkedin}. Résumé: ${profile.resumeUrl}`);
-  lines.push(`Education: ${profile.education.degree}, ${profile.education.school} (${profile.education.period}), GPA ${profile.education.gpa}.`);
+  lines.push(`Hobbies: ${profile.hobbies.join(", ")}. She is curious and enjoys learning new things.`);
+  lines.push("\n## Education");
+  education.forEach((e) => {
+    lines.push(`### ${e.school}${e.place ? `, ${e.place}` : ""} — ${e.qualification} (${e.period})`);
+    e.scores.forEach((s) => lines.push(`- ${s.label}: ${s.value}`));
+    e.points.forEach((p) => lines.push(`- ${p}`));
+  });
   lines.push(`Certifications: ${profile.certifications.join("; ")}.`);
   lines.push("\n## Story");
   story.chapters.forEach((c) => lines.push(`- ${c.title} (${c.year}): ${c.body}`));

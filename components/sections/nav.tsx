@@ -14,6 +14,7 @@ const LINKS = [
   { href: "/#work", label: "Work", section: "work" },
   { href: "/#about", label: "About", section: "about" },
   { href: "/#experience", label: "Experience", section: "experience" },
+  { href: "/#education", label: "Education", section: "education" },
   { href: "/lab", label: "Lab", section: "lab" },
   ...(SHOW_WRITING ? [{ href: "/#writing", label: "Writing", section: "writing" }] : []),
   { href: "/#contact", label: "Contact", section: "contact" },

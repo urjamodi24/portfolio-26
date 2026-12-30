@@ -4,13 +4,14 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { MochiAccessory, MochiMood, MochiPose } from "./mochi-svg";
 import type { Visitor } from "@/lib/mochi/knowledge";
 
-export type Section = "hero" | "about" | "experience" | "work" | "skills" | "lab" | "writing" | "contact" | "case" | "article" | "other";
+export type Section = "hero" | "about" | "experience" | "education" | "work" | "skills" | "lab" | "writing" | "contact" | "case" | "article" | "other";
 export type ChatMessage = { role: "user" | "assistant"; content: string };
 
 const ACCESSORY: Record<Section, MochiAccessory> = {
   hero: "glasses",
   about: "none",
   experience: "badge",
+  education: "glasses",
   work: "laptop",
   skills: "helmet",
   lab: "none",
@@ -27,15 +28,21 @@ const MOOD: Partial<Record<Section, MochiMood>> = { lab: "curious", writing: "th
 const TIPS: Partial<Record<Section, Record<Visitor | "default", string>>> = {
   about: {
     default: "This is Urja's story — four chapters, about a minute to read.",
-    recruiter: "Quick version: CS grad, published researcher, now shipping production SaaS at Perisync.",
+    recruiter: "Quick version: CS grad with a published paper, now building SaaS products at Perisync.",
     developer: "Chapter three is the one to read — it covers what she builds at Perisync.",
     designer: "Watch the statement — the words light up as you scroll.",
   },
   experience: {
-    default: "I'm wearing her developer badge. Three chapters, newest first.",
+    default: "I'm wearing her developer badge. Two roles, newest first.",
     recruiter: "Current role: Perisync, building Zunoy Forms, Bug Tracker and Uptime.",
     developer: "The Zunoy work covers a form builder, a bug tracker and an uptime monitor.",
     designer: "At Zunoy she built one bug data model rendered as table, Kanban and card views.",
+  },
+  education: {
+    default: "Her school years, from learning by doing to a CS degree.",
+    recruiter: "B.Tech in CS from PES University, CGPA 7.82, with a paper published at ENASE.",
+    developer: "Her final-year research used YOLOv8 and a CNN to spot road accidents in video.",
+    designer: "Fountainhead taught her to learn visually, by seeing and doing.",
   },
   work: {
     default: "Laptop out! Here is what she has built.",

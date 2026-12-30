@@ -16,7 +16,7 @@ export function Contact() {
     <MochiSection id="contact" anchor="contact" className="dots relative overflow-hidden pt-16 md:pt-24" aria-labelledby="contact-title">
       <div aria-hidden className="pointer-events-none absolute -bottom-72 left-1/2 h-[1000px] w-[1400px] -translate-x-1/2 bg-[radial-gradient(closest-side,rgb(var(--pink)/0.2),transparent)]" />
       <div className="container-page relative">
-        <SectionHeader n={SHOW_WRITING ? "06" : "05"} label="Contact" right="Replies within 24h · IST" />
+        <SectionHeader n={SHOW_WRITING ? "07" : "06"} label="Contact" right="Replies within 24h · IST" />
         <h2 id="contact-title" className="mt-14">
           <MaskLines>
             {[
