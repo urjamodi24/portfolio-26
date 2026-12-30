@@ -85,7 +85,7 @@ export function NeuralField() {
         type="button"
         onClick={() => {
           setFound(true);
-          say("You found me! 🐾 Easter egg #1 of 3 — keep looking around.", 5000);
+          say("You found me! ✨ Easter egg #1 of 3 — keep looking around.", 5000);
         }}
         aria-label="A hidden Mochi — click to find"
         className="absolute bottom-0 right-[14%] w-[64px] translate-y-[38%] transition-transform hover:translate-y-[22%]"

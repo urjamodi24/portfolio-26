@@ -79,8 +79,8 @@ const rules: Rule[] = [
     answer: () => `${profile.intro} Right now: ${profile.now.toLowerCase()}.`,
   },
   {
-    test: /(mochi|you|dog)/i,
-    answer: () => `I'm Mochi — a robot shiba Urja built to guide visitors around her work. I get sleepy if you stop scrolling.`,
+    test: /(mochi|you|dog|avatar|cartoon)/i,
+    answer: () => `I'm Mochi — a cartoon, AI version of Urja she built to guide visitors around her work. I'm not Urja herself, so for anything personal, email her. I get sleepy if you stop scrolling.`,
   },
 ];
 
